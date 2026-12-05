@@ -8,7 +8,7 @@
   - **b:** "2 quintal short" → finds the earlier slip → Hindi dispute with the slip attached.
   - **c:** vague voice note → goes to the human.
 - **Approval flow:** approve / edit / reject. A send can only happen after approval, and sending writes to `data/outbox.jsonl`. `munshi/api.py`, `munshi/sender.py`.
-- **Dashboard:** trips, feed with candidate bars, approval queue. `dashboard/*`. The page loads; it has not been tried by a real user.
+- **Dashboard:** trips, feed with candidate bars, approval queue. Now the Next.js app at `../frontend/` (the old static `dashboard/` was removed). The page loads; it has not been tried by a real user.
 - **Twilio webhook route** accepts a form post and runs the pipeline. Tested with a fake form, not with Twilio.
 - **Detention re-calculation:** a newer invoice supersedes the old one (M14 → M17).
 - **Eval script** scores the pipeline against labels. `eval/run_eval.py`. Fixture score on 18 messages: right trip and right action on all 18.

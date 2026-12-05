@@ -1,9 +1,21 @@
+# Python
 .env
 __pycache__/
 *.pyc
 .pytest_cache/
-data/*.db
-data/outbox.jsonl
-data/media/inbound/
-# data/cache/ IS committed before the demo (offline replay). Uncomment to ignore while iterating:
-# data/cache/
+.venv/
+backend/data/*.db
+backend/data/outbox.jsonl
+backend/data/media/inbound/
+# backend/data/cache/ IS committed before the demo (offline replay). Uncomment to ignore while iterating:
+# backend/data/cache/
+
+# Node / Next.js (frontend/)
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+frontend/.env*.local
+
+# Re-created automatically by `next dev` in Next 16; root CLAUDE.md is the single agent guide.
+frontend/AGENTS.md

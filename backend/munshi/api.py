@@ -1,14 +1,17 @@
-"""FastAPI app: webhook + simulator + dashboard API. Owner: Member A (routes), Member C (dashboard).
+"""FastAPI backend: webhook + simulator + dashboard API.
 
-Run:  python -m uvicorn munshi.api:app --reload --port 8000   (or `make run`)
+Run from backend/:  python -m uvicorn munshi.api:app --reload --port 8000   (or `make run`)
+The Next.js frontend lives in ../frontend and calls this app at /api and /media.
 """
 from __future__ import annotations
 
 import json
+import os
 from datetime import datetime, timezone
 
 from fastapi import FastAPI, HTTPException, Request
-from fastapi.responses import FileResponse, PlainTextResponse
+from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import PlainTextResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
@@ -16,14 +19,22 @@ from munshi import config, db, pipeline, sender
 from munshi.ingest import intake
 from munshi.schemas import ApprovalEvent, Message
 
-app = FastAPI(title="Trip Munshi")
+app = FastAPI(title="Trip Munshi API")
+
+# The UI is a separate Next.js app (default http://localhost:3000). Set CORS_ORIGINS
+# to a comma-separated list when the frontend is hosted elsewhere.
+_origins = [o.strip() for o in os.getenv(
+    "CORS_ORIGINS", "http://localhost:3000,http://127.0.0.1:3000"
+).split(",") if o.strip()]
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=_origins,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
+# Slips/receipts live in backend/data/media and are displayed by the frontend.
 app.mount("/media", StaticFiles(directory=config.MEDIA, check_dir=False), name="media")
-app.mount("/static", StaticFiles(directory=config.ROOT / "dashboard"), name="static")
-
-
-@app.get("/")
-def index():
-    return FileResponse(config.ROOT / "dashboard" / "index.html")
 
 
 @app.get("/api/health")

@@ -1,31 +1,26 @@
-PY ?= python
+.PHONY: install test replay eval seed backend frontend
 
-.PHONY: install seed run replay test eval baseline media tunnel
-
+# Install both halves of the app.
 install:
-	$(PY) -m pip install -r requirements.txt
+	$(MAKE) -C backend install
+	cd frontend && bun install
 
+# Backend helpers (see backend/Makefile for the full list).
 seed:
-	$(PY) -m scripts.seed
-
-run: seed
-	$(PY) -m uvicorn munshi.api:app --reload --port 8000
-
-replay:
-	$(PY) -m scripts.replay
+	$(MAKE) -C backend seed
 
 test:
-	$(PY) -m pytest -q
+	$(MAKE) -C backend test
+
+replay:
+	$(MAKE) -C backend replay
 
 eval:
-	$(PY) -m eval.run_eval --system munshi
+	$(MAKE) -C backend eval
 
-baseline:
-	$(PY) -m eval.run_eval --system claude_only
+# Run the two dev servers in separate terminals.
+backend:
+	$(MAKE) -C backend run
 
-media:
-	$(PY) -m scripts.make_media
-
-# expose localhost for the Twilio webhook (needs ngrok or cloudflared installed)
-tunnel:
-	ngrok http 8000
+frontend:
+	cd frontend && bun run dev
