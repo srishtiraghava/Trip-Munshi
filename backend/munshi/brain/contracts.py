@@ -5,7 +5,7 @@ from __future__ import annotations
 
 from datetime import datetime, timedelta
 
-from munshi.schemas import Contract, Trip
+from munshi.core.schemas import Contract, Trip
 
 
 def hours(a: datetime, b: datetime) -> float:

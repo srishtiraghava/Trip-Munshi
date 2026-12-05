@@ -11,9 +11,9 @@ from __future__ import annotations
 import math
 from datetime import datetime
 
-from munshi import db
-from munshi.clients import sie
-from munshi.schemas import Classification, ExtractedFields, MatchCandidate, MatchResult, Message, Trip
+from munshi.adapters import database as db
+from munshi.adapters import sie
+from munshi.core.schemas import Classification, ExtractedFields, MatchCandidate, MatchResult, Message, Trip
 
 W_FEATURES, W_RERANK = 0.65, 0.35
 

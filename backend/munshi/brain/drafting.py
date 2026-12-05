@@ -5,8 +5,8 @@ Templates are also the fallback when the LLM is unreachable during the demo.
 """
 from __future__ import annotations
 
-from munshi.clients import llm
-from munshi.schemas import Party
+from munshi.adapters import llm
+from munshi.core.schemas import Party
 
 TEMPLATES = {
     "consignee_warning": {

@@ -6,7 +6,7 @@ Member C writes these alongside the labels (they are the "perfect STT/OCR" stand
 import json
 from functools import lru_cache
 
-from munshi import config
+from munshi.core import config
 
 
 @lru_cache(maxsize=1)

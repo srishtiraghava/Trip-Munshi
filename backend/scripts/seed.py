@@ -5,8 +5,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from munshi import config, db  # noqa: E402
-from munshi.schemas import Contract, Party, Trip  # noqa: E402
+from munshi.core import config
+from munshi.adapters import database as db  # noqa: E402
+from munshi.core.schemas import Contract, Party, Trip  # noqa: E402
 
 
 def seed(world: str = "data/seed/world.json") -> None:

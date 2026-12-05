@@ -9,7 +9,7 @@ seed:
 	$(PY) -m scripts.seed
 
 run: seed
-	$(PY) -m uvicorn munshi.api:app --reload --port 8000
+	$(PY) -m uvicorn munshi.app:app --reload --port 8000
 
 replay:
 	$(PY) -m scripts.replay

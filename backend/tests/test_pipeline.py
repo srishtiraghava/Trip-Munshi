@@ -5,8 +5,10 @@ import os
 os.environ["MUNSHI_MODE"] = "fixture"
 os.environ["MUNSHI_DB"] = "data/test.db"
 
-from munshi import config, db, pipeline  # noqa: E402
-from munshi.ingest import intake  # noqa: E402
+from munshi.core import config
+from munshi.adapters import database as db
+from munshi import pipeline  # noqa: E402
+from munshi.channels import intake  # noqa: E402
 from scripts.seed import seed  # noqa: E402
 
 

@@ -7,9 +7,9 @@ from __future__ import annotations
 
 import re
 
-from munshi import config
-from munshi.clients import sie
-from munshi.schemas import Action, Classification, ExtractedFields, MatchResult
+from munshi.core import config
+from munshi.adapters import sie
+from munshi.core.schemas import Action, Classification, ExtractedFields, MatchResult
 
 MONEY_TYPES = {"detention_invoice", "shortage_dispute", "payment_followup"}
 

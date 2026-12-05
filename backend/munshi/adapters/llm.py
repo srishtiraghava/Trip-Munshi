@@ -7,8 +7,8 @@ from __future__ import annotations
 
 import time
 
-from munshi import config
-from munshi.clients.cache import cached
+from munshi.core import config
+from munshi.adapters.cache import cached
 
 USAGE: list[dict] = []  # {"op","input_tokens","output_tokens","ms"}
 _client = None

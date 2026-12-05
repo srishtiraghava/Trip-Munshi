@@ -1,6 +1,6 @@
 # Shared contracts
 
-The source of truth is **`munshi/schemas.py`** (pydantic). This file is the readable copy. Change both in the same commit and ping the team.
+The source of truth is **`munshi/core/schemas.py`** (pydantic). This file is the readable copy. Change both in the same commit and ping the team.
 All times are ISO-8601 with offset (`+05:30`). Money is INR (float). Weights are kg. Phones are E.164.
 
 ## Master data
@@ -68,12 +68,12 @@ brain.gate.score(cls, fields, match, action_type, input_conf) -> (conf, reasons)
 brain.gate.guardrails(action, facts) -> list[str]
 pipeline.process(msg) -> PipelineResult
 sender.send(action, text) -> str                                    # SID or "simulated"
-clients.sie.{transcribe, ocr, translate, classify, extract_entities, extract_schema, embed, rerank, guard}
-clients.llm.complete_json(system, user, schema, op, effort) -> dict | None
+adapters.sie.{transcribe, ocr, translate, classify, extract_entities, extract_schema, embed, rerank, guard}
+adapters.llm.complete_json(system, user, schema, op, effort) -> dict | None
 ```
 Rule: **every stage must return something valid even when its model call fails** (fixture or heuristic fallback). `pipeline.process` never raises.
 
-## HTTP API (FastAPI, `munshi/api.py`)
+## HTTP API (FastAPI, `munshi/app.py` + `munshi/api/`)
 | Method | Path | Body / query | Returns |
 |---|---|---|---|
 | POST | `/webhook/twilio` | Twilio form (`MessageSid, From, Body, NumMedia, MediaUrl0, MediaContentType0`) | empty TwiML |
@@ -92,7 +92,7 @@ Rule: **every stage must return something valid even when its model call fails**
 - `Trip.cargo_rate_per_kg: float`: used to value a shortage (C adds it to world.json)
 - `Correction {id, action_id, kind: alias|trip_fix|wording, key_text, value, at}` (B, learning)
 - Label row gets `category`: `normal | wrong_truck_no | other_phone | sarcasm | mixed_script | two_trucks | unknown_sender | junk` (C)
-- New endpoints: `POST /api/tick?to=<iso>` and `GET /api/money` (B, `routes_brain.py`); `GET /api/pack/{action_id}` (C, `routes_product.py`)
+- New endpoints: `POST /api/tick?to=<iso>` and `GET /api/money` (B, `munshi/api/brain.py`); `GET /api/pack/{action_id}` (C, `munshi/api/product.py`)
 
 ## Files C owns that the code reads
 - `data/seed/world.json`: parties, contracts, trips

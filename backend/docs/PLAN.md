@@ -41,11 +41,11 @@ SDK: `pip install sie-sdk` → `SIEClient(base_url=None, api_key=...)`. Four pri
 ## 2. Roles: one owner per file, no shared files except `schemas.py`
 | | **A: Ingestion & understanding** | **B: Trip brain & eval** | **C: Product, data & story** |
 |---|---|---|---|
-| Owns | `munshi/ingest/*`, `munshi/understand/*`, `munshi/clients/sie.py`, `munshi/sender.py`, `munshi/api.py` (routes), Twilio | `munshi/brain/*`, `munshi/pipeline.py`, `munshi/db.py`, `munshi/clients/llm.py`, `eval/*`, `tests/*` | `data/seed/*`, `data/labels/*`, `data/media/*`, `dashboard/*`, `scripts/make_media.py`, `docs/SUBMISSION.md`, video, deck |
+| Owns | `munshi/channels/*`, `munshi/understanding/*`, `munshi/adapters/sie.py`, `munshi/channels/sender.py`, `munshi/app.py` + `munshi/api/` (routes), Twilio | `munshi/brain/*`, `munshi/pipeline/processor.py`, `munshi/adapters/database.py`, `munshi/adapters/llm.py`, `eval/*`, `tests/*` | `data/seed/*`, `data/labels/*`, `data/media/*`, `dashboard/*`, `scripts/make_media.py`, `docs/SUBMISSION.md`, video, deck |
 | Delivers | Real transcript, OCR text, type, language and fields, each with a score | Trip match with candidates, contract maths, actions, gate, drafts, accuracy numbers | 60 realistic messages with labels, a dashboard that sells it, the 3-minute video, the submission |
 | Never touches | brain logic | dashboard / data | Python pipeline (except `stub_outputs.json`) |
 
-`munshi/schemas.py` and `docs/CONTRACTS.md`: any change needs a ping in the team chat, in the same commit as the code.
+`munshi/core/schemas.py` and `docs/CONTRACTS.md`: any change needs a ping in the team chat, in the same commit as the code.
 
 ## 3. Hour-by-hour (H = hours from kickoff)
 
@@ -53,7 +53,7 @@ SDK: `pip install sie-sdk` → `SIEClient(base_url=None, api_key=...)`. Four pri
 | H | Task | Est | Done when |
 |---|---|---|---|
 | 0–1 | Clone, `make install`, `make test` green. Get an SIE key. Create the Twilio sandbox and join it from 2 phones. | 1h | `make replay` prints 18 lines; the sandbox echoes a message |
-| 1–3 | **SIE smoke script**: one real call per row of §1 table (STT, OCR, classify, NER, rerank, translate, guard). Fix the response parsing in `clients/sie.py`. | 2h | `MUNSHI_MODE=live python -m scripts.replay` runs with no exceptions; cache files appear in `data/cache/` |
+| 1–3 | **SIE smoke script**: one real call per row of §1 table (STT, OCR, classify, NER, rerank, translate, guard). Fix the response parsing in `munshi/adapters/sie.py`. | 2h | `MUNSHI_MODE=live python -m scripts.replay` runs with no exceptions; cache files appear in `data/cache/` |
 | 3–5 | Transcription on C's first 6 real clips (hi/mr/Hinglish). Try `language=` hints. Record CER per clip. | 2h | A CER table in the team chat, plus a decision: Whisper alone, or Whisper plus IndicWhisper fallback |
 | 5–6 | **Checkpoint 1** with B and C | — | see §5 |
 | 6–9 | OCR on C's slip photos. Regex-plus-OCR for gross/tare/net/slip no. Handle rotated and blurry images. | 3h | ≥90% field accuracy on slips in `make eval` |

@@ -5,9 +5,10 @@ fixture    : data/seed/stub_outputs.json.
 """
 from __future__ import annotations
 
-from munshi import config, fixtures
-from munshi.clients import sie
-from munshi.schemas import Message, Transcript
+from munshi.core import config
+from munshi import fixtures
+from munshi.adapters import sie
+from munshi.core.schemas import Message, Transcript
 
 
 def transcribe(msg: Message) -> Transcript | None:

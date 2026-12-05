@@ -11,8 +11,8 @@ from typing import Iterable, Type, TypeVar
 
 from pydantic import BaseModel
 
-from munshi import config
-from munshi.schemas import Action, ApprovalEvent, Contract, Party, PipelineResult, Trip
+from munshi.core import config
+from munshi.core.schemas import Action, ApprovalEvent, Contract, Party, PipelineResult, Trip
 
 T = TypeVar("T", bound=BaseModel)
 

@@ -89,8 +89,8 @@ For a separately hosted frontend, set `CORS_ORIGINS` in `backend/.env` and
 
 | Path | What |
 |---|---|
-| `backend/munshi/ingest/`, `understand/`, `clients/sie.py`, `api.py`, `sender.py` | intake, STT, OCR, classify, extract, routes, Twilio |
-| `backend/munshi/brain/`, `pipeline.py`, `db.py`, `clients/llm.py`, `eval/`, `tests/` | matching, contracts, actions, gate, drafting, eval |
+| `backend/munshi/app.py`, `api/`, `channels/`, `understanding/` | app factory, one router per resource, WhatsApp in/out, STT/OCR, classify, extract |
+| `backend/munshi/brain/`, `pipeline/`, `adapters/`, `core/`, `eval/`, `tests/` | matching, contracts, actions, gate, drafting, orchestration, SIE/Claude/SQLite/cache, shared contracts, eval |
 | `backend/data/`, `scripts/make_media.py` | mock world, messages, labels, media |
 | `backend/docs/` | [STATUS](backend/docs/STATUS.md) · [PLAN_V2](backend/docs/PLAN_V2.md) · [SCOPE_V2](backend/docs/SCOPE_V2.md) · [old PLAN](backend/docs/PLAN.md) · [CONTRACTS](backend/docs/CONTRACTS.md) · [EVAL](backend/docs/EVAL.md) · [SUBMISSION](backend/docs/SUBMISSION.md) · [RISKS](backend/docs/RISKS.md) |
 

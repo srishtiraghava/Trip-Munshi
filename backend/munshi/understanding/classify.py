@@ -9,9 +9,9 @@ from __future__ import annotations
 
 import re
 
-from munshi import config
-from munshi.clients import sie
-from munshi.schemas import Classification, Message, MsgType
+from munshi.core import config
+from munshi.adapters import sie
+from munshi.core.schemas import Classification, Message, MsgType
 
 # Label descriptions sent to the zero-shot classifier (descriptions beat bare labels).
 LABELS: dict[MsgType, str] = {

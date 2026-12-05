@@ -5,9 +5,10 @@ fixture    : data/seed/stub_outputs.json["ocr"].
 """
 from __future__ import annotations
 
-from munshi import config, fixtures
-from munshi.clients import sie
-from munshi.schemas import Message, OCRResult
+from munshi.core import config
+from munshi import fixtures
+from munshi.adapters import sie
+from munshi.core.schemas import Message, OCRResult
 
 
 def read_image(msg: Message) -> OCRResult | None:

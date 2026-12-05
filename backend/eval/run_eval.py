@@ -16,7 +16,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8")
 
-from munshi import config  # noqa: E402
+from munshi.core import config  # noqa: E402
 
 OUTBOUND = {"consignee_warning", "detention_invoice", "shortage_dispute", "payment_followup"}
 
@@ -95,8 +95,8 @@ def score(preds: dict[str, dict], labels: list[dict]) -> dict:
 
 def run_munshi() -> tuple[dict, dict]:
     from munshi import pipeline
-    from munshi.clients import llm, sie
-    from munshi.ingest import intake
+    from munshi.adapters import llm, sie
+    from munshi.channels import intake
     from scripts.seed import seed
     seed()
     sie.USAGE.clear(); llm.USAGE.clear()
@@ -109,7 +109,7 @@ def run_munshi() -> tuple[dict, dict]:
             "fields": {k: v.value for k, v in r.fields.fields.items()},
         }
     # re-read actions after the run so supersessions are reflected
-    from munshi import db
+    from munshi.adapters import database as db
     for mid in preds:
         preds[mid]["action"] = primary_action([a.model_dump(mode="json") for a in db.actions() if a.message_id == mid])
     meta = {"wall_s": round(time.perf_counter() - t0, 1), "sie_calls": len(sie.USAGE), "llm_calls": len(llm.USAGE),

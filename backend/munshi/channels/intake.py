@@ -10,8 +10,8 @@ from __future__ import annotations
 import mimetypes
 from datetime import datetime, timezone
 
-from munshi import config
-from munshi.schemas import Message
+from munshi.core import config
+from munshi.core.schemas import Message
 
 
 def kind_for(content_type: str | None, text: str | None) -> str:

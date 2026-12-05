@@ -7,11 +7,12 @@ from __future__ import annotations
 
 import time
 
-from munshi import db, fixtures
+from munshi.adapters import database as db
+from munshi import fixtures
 from munshi.brain import actions, matcher
-from munshi.ingest import ocr, transcribe
-from munshi.schemas import (Action, Classification, ExtractedFields, MatchResult, Message, PipelineResult)
-from munshi.understand import classify, extract
+from munshi.channels import ocr, transcribe
+from munshi.core.schemas import (Action, Classification, ExtractedFields, MatchResult, Message, PipelineResult)
+from munshi.understanding import classify, extract
 
 
 def process(msg: Message) -> PipelineResult:

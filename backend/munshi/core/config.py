@@ -13,7 +13,7 @@ try:
 except ImportError:  # dotenv optional
     pass
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]  # backend/
 DATA = ROOT / "data"
 CACHE = DATA / "cache"
 SEED = DATA / "seed"

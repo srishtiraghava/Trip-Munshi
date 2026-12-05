@@ -1,13 +1,13 @@
 # Status (5 Dec 2026, before kickoff)
 
 ## 1. Done and tested (works on fixture data)
-- **Whole pipeline runs end to end, offline.** `make test` (6 tests) and `make replay` (18 messages) pass. Code: `munshi/pipeline.py`.
+- **Whole pipeline runs end to end, offline.** `make test` (6 tests) and `make replay` (18 messages) pass. Code: `munshi/pipeline/processor.py`.
 - **Contract maths:** detention, shortage vs slip, payment overdue, delay exposure. 5 unit tests. `munshi/brain/contracts.py`, `tests/test_contracts.py`.
 - **Three hero scenarios** are produced correctly and checked in `tests/test_pipeline.py`:
   - **a:** brake fail near Dhule → trip T3 → Marathi warning.
   - **b:** "2 quintal short" → finds the earlier slip → Hindi dispute with the slip attached.
   - **c:** vague voice note → goes to the human.
-- **Approval flow:** approve / edit / reject. A send can only happen after approval, and sending writes to `data/outbox.jsonl`. `munshi/api.py`, `munshi/sender.py`.
+- **Approval flow:** approve / edit / reject. A send can only happen after approval, and sending writes to `data/outbox.jsonl`. `munshi/app.py` + `munshi/api/`, `munshi/channels/sender.py`.
 - **Dashboard:** trips, feed with candidate bars, approval queue. Now the Next.js app at `../frontend/` (the old static `dashboard/` was removed). The page loads; it has not been tried by a real user.
 - **Twilio webhook route** accepts a form post and runs the pipeline. Tested with a fake form, not with Twilio.
 - **Detention re-calculation:** a newer invoice supersedes the old one (M14 → M17).
@@ -16,7 +16,7 @@
 
 ## 2. Stubbed (looks like it works but uses fake data)
 - **Transcripts and OCR** come from `data/seed/stub_outputs.json`, which we typed ourselves. **There are no audio files** in `data/media/audio/`.
-- **Message type** is decided by **keywords**, and **fields** by **regex** (`understand/classify.py`, `understand/extract.py`). The SIE calls are wired in but have never run.
+- **Message type** is decided by **keywords**, and **fields** by **regex** (`munshi/understanding/classify.py`, `munshi/understanding/extract.py`). The SIE calls are wired in but have never run.
 - **Trip matching** uses hand-tuned rules (`brain/matcher.py`). The SIE rerank step has never run.
 - **Drafts** come from **templates** (`brain/drafting.py`). Claude has never been called.
 - **Slip and receipt photos** are plain rendered text images (`scripts/make_media.py`), not real photos.
@@ -24,7 +24,7 @@
 - **Confidence numbers** are made-up formulas, not calibrated.
 
 ## 3. Unverified (marked "to verify" in code)
-- **SIE audio:** what `extract()` with Whisper returns (`data` keys); whether the `/v1/audio/transcriptions` fallback works; the `language` option. `clients/sie.py`
+- **SIE audio:** what `extract()` with Whisper returns (`data` keys); whether the `/v1/audio/transcriptions` fallback works; the `language` option. `munshi/adapters/sie.py`
 - **SIE guard model:** the prompt format for `granite-guardian` and how to read its answer (we guess "No" = safe).
 - **SIE translate:** whether MADLAD accepts the `<2en>` prefix through `generate`.
 - **SIE GLiNER2 schema mode:** the schema format.

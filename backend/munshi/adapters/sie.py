@@ -22,8 +22,8 @@ import time
 from pathlib import Path
 from typing import Any
 
-from munshi import config
-from munshi.clients.cache import cached
+from munshi.core import config
+from munshi.adapters.cache import cached
 
 _client = None
 USAGE: list[dict] = []  # appended per real call: {"op", "model", "ms"} - eval harness reads this

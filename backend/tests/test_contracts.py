@@ -1,7 +1,7 @@
 from datetime import datetime, timedelta, timezone
 
 from munshi.brain import contracts
-from munshi.schemas import Contract, Trip, TripEvent
+from munshi.core.schemas import Contract, Trip, TripEvent
 
 IST = timezone(timedelta(hours=5, minutes=30))
 T0 = datetime(2026, 12, 4, 8, 0, tzinfo=IST)

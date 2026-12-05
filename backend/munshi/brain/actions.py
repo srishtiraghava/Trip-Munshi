@@ -7,9 +7,9 @@ from __future__ import annotations
 import uuid
 from datetime import datetime, timedelta
 
-from munshi import db
+from munshi.adapters import database as db
 from munshi.brain import contracts, drafting, gate
-from munshi.schemas import (Action, Classification, Evidence, ExtractedFields, MatchResult, Message,
+from munshi.core.schemas import (Action, Classification, Evidence, ExtractedFields, MatchResult, Message,
                             PipelineResult, Trip, TripEvent)
 
 

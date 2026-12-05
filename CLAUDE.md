@@ -12,14 +12,14 @@ tokens, or user accounts. The dashboard is a single internal operator view.
 
 ## Backend (`backend/`)
 
-Run every backend command **from `backend/`** — `munshi/config.py` sets `ROOT`
+Run every backend command **from `backend/`** — `munshi/core/config.py` sets `ROOT`
 to that directory, so seed/media/db paths are relative to it.
 
 ```bash
 cd backend
 python -m venv .venv && source .venv/bin/activate   # once
 pip install -r requirements.txt
-make run       # seed + uvicorn munshi.api:app on http://localhost:8000
+make run       # seed + uvicorn munshi.app:app on http://localhost:8000
 make test      # pytest
 make replay    # push the 18 seed messages through the pipeline
 make eval      # accuracy vs data/labels/labels.json
@@ -29,12 +29,15 @@ Layout:
 
 | Path | What |
 |---|---|
-| `munshi/api.py` | FastAPI app (health, messages, replay, trips/parties/feed/actions, approval decisions, reset). CORS allows the Next.js origin. |
+| `munshi/app.py`, `munshi/api/` | App factory (CORS, `/media`) and one router per resource. `api/brain.py` and `api/product.py` are the B/C extension points, already wired in. |
 | `main.py` | Thin `uvicorn main:app` entry point. |
-| `munshi/config.py` | `.env` settings and all path roots. |
-| `munshi/schemas.py` | Pydantic contracts — mirror changes in `frontend/lib/types.ts`. |
-| `munshi/{ingest,understand,brain,clients}/` | STT/OCR → classify/extract → match/contract/actions/gate → LLM/Twilio clients. |
-| `munshi/{pipeline,db,sender,fixtures}.py` | Orchestration, SQLite state, outbound sends, fixture stubs. |
+| `munshi/core/config.py` | `.env` settings and all path roots. |
+| `munshi/core/schemas.py` | Pydantic contracts — mirror changes in `frontend/lib/types.ts`. |
+| `munshi/channels/`, `munshi/understanding/` | STT/OCR and WhatsApp in/out (A) → message type, language, field extraction (A). |
+| `munshi/brain/`, `munshi/adapters/` | Match/contract/actions/gate (B) → SIE, Claude, SQLite, disk cache (external I/O only). |
+| `munshi/pipeline/` | Orchestration: one message in → one `PipelineResult` out. |
+| `munshi/core/logging.py`, `pyproject.toml` | Shared logging setup; package metadata and dependency groups. |
+| `munshi/fixtures.py` | Offline stub transcripts and OCR text. |
 | `data/` | Seed world/messages, labels, media, cache, SQLite DB. |
 | `scripts/` | `seed`, `replay`, `make_media`. |
 | `tests/`, `eval/`, `docs/` | Pytest suites, scoring harness, design docs. |
@@ -78,6 +81,6 @@ the backend under `/media/...` (see `mediaUrl` in the dashboard component).
   `dashboard/` (plain HTML/CSS/JS) was removed — the UI lives in `frontend/`.
 - The FastAPI app serves JSON and `/media` only; it does not serve HTML.
 - Update `frontend/lib/types.ts` whenever a Pydantic schema in
-  `munshi/schemas.py` changes.
+  `munshi/core/schemas.py` changes.
 - Prefer `bun` for all frontend dependency and script commands.
 - Keep all data paths under `backend/`; never point `config.ROOT` at the repo root.

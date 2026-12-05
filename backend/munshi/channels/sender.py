@@ -10,8 +10,8 @@ from __future__ import annotations
 import json
 from datetime import datetime, timezone
 
-from munshi import config
-from munshi.schemas import Action
+from munshi.core import config
+from munshi.core.schemas import Action
 
 
 def send(a: Action, text: str) -> str:

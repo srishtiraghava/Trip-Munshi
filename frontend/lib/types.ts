@@ -1,4 +1,4 @@
-/** Mirror of backend/munshi/schemas.py — the FastAPI JSON contracts. */
+/** Mirror of backend/munshi/core/schemas.py — the FastAPI JSON contracts. */
 
 export type Lang = "hi" | "mr" | "hinglish" | "en" | "unknown";
 export type MessageKind = "text" | "audio" | "image";

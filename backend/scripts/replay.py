@@ -13,8 +13,10 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8")  # Windows console + Devanagari
 
-from munshi import config, db, pipeline  # noqa: E402
-from munshi.ingest import intake  # noqa: E402
+from munshi.core import config
+from munshi.adapters import database as db
+from munshi import pipeline  # noqa: E402
+from munshi.channels import intake  # noqa: E402
 from scripts.seed import seed  # noqa: E402
 
 

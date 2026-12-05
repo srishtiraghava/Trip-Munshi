@@ -6,8 +6,8 @@ Why each feature made the cut: `docs/SCOPE_V2.md`. What exists today: `docs/STAT
 
 ## Rules (read once)
 - **Git:** three branches, `a-channels`, `b-brain`, `c-product`. Merge into `main` only at a checkpoint, with `make test` green. Pull `main` into your branch after each merge.
-- **Never edit another member's files without asking.** Shared files: `munshi/schemas.py` and `docs/CONTRACTS.md`. Change them only after a message in the team chat.
-- **API routes:** A owns `munshi/api.py`. In hour 1, A adds two empty router files so nobody fights over it: `munshi/routes_brain.py` (B) and `munshi/routes_product.py` (C).
+- **Never edit another member's files without asking.** Shared files: `munshi/core/schemas.py` and `docs/CONTRACTS.md`. Change them only after a message in the team chat.
+- **API routes:** A owns `munshi/app.py` + `munshi/api/`. Nobody edits another person's router: B owns `munshi/api/brain.py`, C owns `munshi/api/product.py`. Both are already created and wired into `munshi/api/__init__.py` — just add routes.
 - **`make test` must stay green on `main`.** Fixture mode must always work with no network.
 - **Claude Code habit:** start each task with *"Read docs/CONTRACTS.md and <my files>. Then …"*. End each task with *"add a test and run make test"*.
 - **Time:** H0 = kickoff, H36 = submitted. Everyone sleeps H16–H21.
@@ -20,10 +20,10 @@ Why each feature made the cut: `docs/SCOPE_V2.md`. What exists today: `docs/STAT
 ---
 
 ## A: Understanding and channels
-**Owns:** `munshi/ingest/*`, `munshi/understand/*`, `munshi/clients/sie.py`, `munshi/api.py`, `munshi/sender.py`, `scripts/warmup.py` (new), `data/cache/`
+**Owns:** `munshi/channels/*`, `munshi/understanding/*`, `munshi/adapters/sie.py`, `munshi/app.py` + `munshi/api/`, `munshi/channels/sender.py`, `scripts/warmup.py` (new), `data/cache/`
 
-- [ ] **H0–2 SIE smoke test.** Get a US-region SIE key. Call every model in `clients/sie.py` once and fix the response parsing.
-  *Claude Code:* "Write scripts/sie_smoke.py that calls each function in munshi/clients/sie.py on one sample and prints the raw result; then fix the parsing to match."
+- [ ] **H0–2 SIE smoke test.** Get a US-region SIE key. Call every model in `munshi/adapters/sie.py` once and fix the response parsing.
+  *Claude Code:* "Write scripts/sie_smoke.py that calls each function in munshi/adapters/sie.py on one sample and prints the raw result; then fix the parsing to match."
   *Done when:* each SIE call returns real output and is saved in `data/cache/`.
 - [ ] **H2–5 Real voice notes.** Transcribe C's first recordings and measure the error rate per language. Try the `language` hint.
   *Claude Code:* "Run transcribe on data/media/audio/*, compare to labels.json transcripts, print CER per language."
@@ -48,7 +48,7 @@ Why each feature made the cut: `docs/SCOPE_V2.md`. What exists today: `docs/STAT
 ---
 
 ## B: Brain and proof
-**Owns:** `munshi/brain/*`, `munshi/pipeline.py`, `munshi/db.py`, `munshi/clients/llm.py`, `munshi/routes_brain.py`, `munshi/clock.py` (new), `eval/*`, `tests/*`
+**Owns:** `munshi/brain/*`, `munshi/pipeline/processor.py`, `munshi/adapters/database.py`, `munshi/adapters/llm.py`, `munshi/api/brain.py`, `munshi/clock.py` (new), `eval/*`, `tests/*`
 
 - [ ] **H0–3 Better matching.** Add "driver's last known place" and "trip stage". Stop flagging routine updates. Turn on SIE rerank when A's smoke test works.
   *Claude Code:* "Read brain/matcher.py and gate.py; reduce false red flags on status updates without causing any silent wrong trip; run make eval."
@@ -72,7 +72,7 @@ Why each feature made the cut: `docs/SCOPE_V2.md`. What exists today: `docs/STAT
 ---
 
 ## C: Product and story
-**Owns:** `data/seed/*`, `data/labels/*`, `data/media/*`, `dashboard/*`, `munshi/routes_product.py`, `munshi/pack.py` (new), `scripts/make_media.py`, `docs/SUBMISSION.md`, video, PPT
+**Owns:** `data/seed/*`, `data/labels/*`, `data/media/*`, `dashboard/*`, `munshi/api/product.py`, `munshi/pack.py` (new), `scripts/make_media.py`, `docs/SUBMISSION.md`, video, PPT
 
 - [ ] **H0–2 First recordings.** Record the 6 hero and core voice notes on a real phone (WhatsApp, some background noise). Paste the hackathon form fields into `SUBMISSION.md`.
   *Done when:* the `.ogg` files are in `data/media/audio/` and handed to A.
@@ -142,8 +142,8 @@ Why each feature made the cut: `docs/SCOPE_V2.md`. What exists today: `docs/STAT
 **A**
 - [ ] `git checkout -b a-channels`; `make install`; `make test` is green
 - [ ] Sign up at console.superlinked.com, get a **US-region** key, put it in `.env` (copy from `.env.example`)
-- [ ] Create empty `munshi/routes_brain.py` and `munshi/routes_product.py` routers, include them in `api.py`, push to `main`
-- [ ] Ask Claude Code to write `scripts/sie_smoke.py`; run it with `MUNSHI_MODE=live`; fix the parsing in `clients/sie.py`
+- [ ] Confirm `munshi/api/brain.py` and `munshi/api/product.py` exist and are wired into `munshi/api/__init__.py`; push `main`
+- [ ] Ask Claude Code to write `scripts/sie_smoke.py`; run it with `MUNSHI_MODE=live`; fix the parsing in `munshi/adapters/sie.py`
 - [ ] Start the Twilio sandbox signup in the background (only if the SIE smoke test is going well)
 
 **B**

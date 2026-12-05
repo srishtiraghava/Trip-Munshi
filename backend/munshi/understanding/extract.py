@@ -9,9 +9,9 @@ from __future__ import annotations
 
 import re
 
-from munshi import config
-from munshi.clients import sie
-from munshi.schemas import Classification, ExtractedFields, FieldValue, Message
+from munshi.core import config
+from munshi.adapters import sie
+from munshi.core.schemas import Classification, ExtractedFields, FieldValue, Message
 
 NER_LABELS = ["location", "city", "truck number", "vehicle problem", "person", "company",
               "money amount", "weight", "goods"]

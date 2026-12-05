@@ -8,7 +8,7 @@ import hashlib
 import json
 from typing import Any, Callable
 
-from munshi import config
+from munshi.core import config
 
 
 def _key(namespace: str, payload: Any) -> str:

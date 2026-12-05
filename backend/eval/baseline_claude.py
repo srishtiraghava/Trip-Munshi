@@ -11,9 +11,10 @@ import json
 import time
 from pathlib import Path
 
-from munshi import config, fixtures
-from munshi.clients import llm
-from munshi.schemas import ActionType, MsgType  # noqa: F401  (keeps enums in sync)
+from munshi.core import config
+from munshi import fixtures
+from munshi.adapters import llm
+from munshi.core.schemas import ActionType, MsgType  # noqa: F401  (keeps enums in sync)
 
 SCHEMA = {
     "type": "object",
