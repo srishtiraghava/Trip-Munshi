@@ -1,0 +1,20 @@
+[
+  {"id": "M01", "sender_phone": "+919000000034", "received_at": "2026-12-03T09:10:00+05:30", "kind": "image", "text": null, "media_path": "data/media/images/M01_slip_T4.jpg", "media_content_type": "image/jpeg"},
+  {"id": "M02", "sender_phone": "+919000000033", "received_at": "2026-12-05T05:20:00+05:30", "kind": "image", "text": "kaanta parchi", "media_path": "data/media/images/M02_slip_T3.jpg", "media_content_type": "image/jpeg"},
+  {"id": "M03", "sender_phone": "+919000000031", "received_at": "2026-12-05T06:40:00+05:30", "kind": "audio", "text": null, "media_path": "data/media/audio/M03.ogg", "media_content_type": "audio/ogg"},
+  {"id": "M04", "sender_phone": "+919000000034", "received_at": "2026-12-05T07:15:00+05:30", "kind": "text", "text": "Indore pahunch gaye, Sharma traders pe khali ho gaya. Sab theek."},
+  {"id": "M05", "sender_phone": "+919000000031", "received_at": "2026-12-05T07:30:00+05:30", "kind": "text", "text": "Good morning sahab 🙏"},
+  {"id": "M06", "sender_phone": "+919000000035", "received_at": "2026-12-05T08:05:00+05:30", "kind": "text", "text": "Bhai Ahmednagar cross kiya, Aurangabad ki taraf ja rahe"},
+  {"id": "M07", "sender_phone": "+919000000033", "received_at": "2026-12-05T08:30:00+05:30", "kind": "audio", "text": null, "media_path": "data/media/audio/M07.ogg", "media_content_type": "audio/ogg"},
+  {"id": "M08", "sender_phone": "+919000000021", "received_at": "2026-12-05T09:20:00+05:30", "kind": "text", "text": "नमस्ते, कल वाली सोयाबीन की गाड़ी में 2 क्विंटल माल कम आया है। हमारे कांटे पर कम निकला। हिसाब में काट रहे हैं।"},
+  {"id": "M09", "sender_phone": "+919000000035", "received_at": "2026-12-05T10:05:00+05:30", "kind": "image", "text": "diesel", "media_path": "data/media/images/M09_diesel_T5.jpg", "media_content_type": "image/jpeg"},
+  {"id": "M10", "sender_phone": "+919000000031", "received_at": "2026-12-05T10:40:00+05:30", "kind": "audio", "text": null, "media_path": "data/media/audio/M10.ogg", "media_content_type": "audio/ogg"},
+  {"id": "M11", "sender_phone": "+919000000099", "received_at": "2026-12-05T11:30:00+05:30", "kind": "audio", "text": null, "media_path": "data/media/audio/M11.ogg", "media_content_type": "audio/ogg"},
+  {"id": "M12", "sender_phone": "+919000000032", "received_at": "2026-12-05T12:10:00+05:30", "kind": "text", "text": "साहेब, सुरतच्या ट्रिपचे पैसे आले का? मला ॲडव्हान्स हवा आहे."},
+  {"id": "M13", "sender_phone": "+919000000035", "received_at": "2026-12-05T13:00:00+05:30", "kind": "text", "text": "Jalna ke aage 2 ghante se jam hai bhai, police ne road band kiya"},
+  {"id": "M14", "sender_phone": "+919000000036", "received_at": "2026-12-05T14:00:00+05:30", "kind": "audio", "text": null, "media_path": "data/media/audio/M14.ogg", "media_content_type": "audio/ogg"},
+  {"id": "M15", "sender_phone": "+919000000099", "received_at": "2026-12-05T15:10:00+05:30", "kind": "audio", "text": null, "media_path": "data/media/audio/M15.ogg", "media_content_type": "audio/ogg"},
+  {"id": "M16", "sender_phone": "+919000000031", "received_at": "2026-12-05T16:20:00+05:30", "kind": "image", "text": null, "media_path": "data/media/images/M16_toll_T1.jpg", "media_content_type": "image/jpeg"},
+  {"id": "M17", "sender_phone": "+919000000025", "received_at": "2026-12-05T17:45:00+05:30", "kind": "text", "text": "Unloading of MH12RS6677 will start tomorrow morning only, no labour today."},
+  {"id": "M18", "sender_phone": "+919000000077", "received_at": "2026-12-05T18:30:00+05:30", "kind": "text", "text": "Bhai MH15 wali gaadi kahan hai? Kab tak aayegi?"}
+]

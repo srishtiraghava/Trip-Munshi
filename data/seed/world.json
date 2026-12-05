@@ -1,0 +1,76 @@
+{
+  "parties": [
+    {"id": "P-MAHA", "name": "Mahalaxmi Agro Traders", "role": "customer", "phone": "+919000000011", "language": "hi", "tone": "warm", "city": "Nashik"},
+    {"id": "P-PATIL", "name": "Patil Onion Company", "role": "customer", "phone": "+919000000012", "language": "mr", "tone": "warm", "city": "Lasalgaon"},
+    {"id": "P-DECCAN", "name": "Deccan Steel Pvt Ltd", "role": "customer", "phone": "+919000000013", "language": "en", "tone": "formal", "city": "Pune"},
+
+    {"id": "P-SHARMA", "name": "Sharma Traders", "role": "consignee", "phone": "+919000000021", "language": "hi", "tone": "formal", "city": "Indore"},
+    {"id": "P-KHAN", "name": "Khan Brothers", "role": "consignee", "phone": "+919000000022", "language": "hi", "tone": "formal", "city": "Surat"},
+    {"id": "P-MAHAJAN", "name": "Mahajan Cold Storage", "role": "consignee", "phone": "+919000000023", "language": "mr", "tone": "formal", "city": "Jalgaon"},
+    {"id": "P-VIDARBHA", "name": "Vidarbha Infra Projects", "role": "consignee", "phone": "+919000000024", "language": "mr", "tone": "formal", "city": "Nagpur"},
+    {"id": "P-BHIWANDI", "name": "Bhiwandi Warehousing", "role": "consignee", "phone": "+919000000025", "language": "en", "tone": "formal", "city": "Bhiwandi"},
+
+    {"id": "D-RAMESH", "name": "Ramesh Yadav", "role": "driver", "phone": "+919000000031", "language": "hi"},
+    {"id": "D-SUNIL", "name": "Sunil Pawar", "role": "driver", "phone": "+919000000032", "language": "mr"},
+    {"id": "D-GANESH", "name": "Ganesh Shinde", "role": "driver", "phone": "+919000000033", "language": "mr"},
+    {"id": "D-MOHAN", "name": "Mohan Lal", "role": "driver", "phone": "+919000000034", "language": "hi"},
+    {"id": "D-IMRAN", "name": "Imran Shaikh", "role": "driver", "phone": "+919000000035", "language": "hinglish"},
+    {"id": "D-BALU", "name": "Balu Jadhav", "role": "driver", "phone": "+919000000036", "language": "mr"},
+
+    {"id": "P-RAJU", "name": "Raju (fleet supervisor)", "role": "owner", "phone": "+919000000099", "language": "hi"}
+  ],
+
+  "contracts": [
+    {"id": "K-MAHA", "customer_id": "P-MAHA", "free_waiting_hours": 24, "detention_rate_per_day": 1500, "credit_days": 21,
+     "shortage_tolerance_pct": 0.5, "late_grace_hours": 12, "late_penalty_per_day": 1000,
+     "notes": "Old relationship (8 yrs). Seth prefers phone calls; munshi sends WhatsApp in Hindi."},
+    {"id": "K-PATIL", "customer_id": "P-PATIL", "free_waiting_hours": 24, "detention_rate_per_day": 1200, "credit_days": 30,
+     "shortage_tolerance_pct": 1.0, "late_grace_hours": 24, "late_penalty_per_day": 0,
+     "notes": "Seasonal onion loads. Pays late but always pays. Marathi only."},
+    {"id": "K-DECCAN", "customer_id": "P-DECCAN", "free_waiting_hours": 12, "detention_rate_per_day": 2400, "credit_days": 45,
+     "shortage_tolerance_pct": 0.2, "late_grace_hours": 6, "late_penalty_per_day": 2000,
+     "notes": "Corporate. Written English, invoice numbers required, strict penalties both ways."}
+  ],
+
+  "trips": [
+    {"id": "T1", "truck_no": "MH15GH4521", "driver_id": "D-RAMESH", "customer_id": "P-MAHA", "consignee_id": "P-SHARMA", "contract_id": "K-MAHA",
+     "origin": "Nashik", "destination": "Indore", "route": ["Nashik", "Malegaon", "Dhule", "Shirpur", "Sendhwa", "Indore"],
+     "cargo": "onion", "loaded_net_kg": 18000, "freight_inr": 42000, "advance_inr": 15000,
+     "loaded_at": "2026-12-04T22:00:00+05:30", "eta": "2026-12-06T10:00:00+05:30", "status": "in_transit",
+     "events": [{"at": "2026-12-04T22:00:00+05:30", "kind": "loaded", "detail": "Nashik APMC"}]},
+
+    {"id": "T2", "truck_no": "MH41AK7788", "driver_id": "D-SUNIL", "customer_id": "P-PATIL", "consignee_id": "P-KHAN", "contract_id": "K-PATIL",
+     "origin": "Lasalgaon", "destination": "Surat", "route": ["Lasalgaon", "Nashik", "Saputara", "Surat"],
+     "cargo": "onion", "loaded_net_kg": 16000, "freight_inr": 38000, "advance_inr": 10000,
+     "loaded_at": "2026-10-25T06:00:00+05:30", "eta": "2026-10-26T08:00:00+05:30", "status": "delivered",
+     "invoice_date": "2026-10-28T10:00:00+05:30",
+     "events": [{"at": "2026-10-25T06:00:00+05:30", "kind": "loaded"},
+                {"at": "2026-10-26T07:30:00+05:30", "kind": "arrived"},
+                {"at": "2026-10-26T13:00:00+05:30", "kind": "unloaded"}]},
+
+    {"id": "T3", "truck_no": "MH15JK9034", "driver_id": "D-GANESH", "customer_id": "P-MAHA", "consignee_id": "P-MAHAJAN", "contract_id": "K-MAHA",
+     "origin": "Nashik", "destination": "Jalgaon", "route": ["Nashik", "Malegaon", "Dhule", "Jalgaon"],
+     "cargo": "pomegranate", "loaded_net_kg": null, "freight_inr": 26000, "advance_inr": 8000,
+     "loaded_at": "2026-12-05T05:00:00+05:30", "eta": "2026-12-05T18:00:00+05:30", "status": "in_transit",
+     "events": [{"at": "2026-12-05T05:00:00+05:30", "kind": "loaded", "detail": "Pimpalgaon pack-house"}]},
+
+    {"id": "T4", "truck_no": "MH15EF2210", "driver_id": "D-MOHAN", "customer_id": "P-MAHA", "consignee_id": "P-SHARMA", "contract_id": "K-MAHA",
+     "origin": "Nashik", "destination": "Indore", "route": ["Nashik", "Malegaon", "Dhule", "Shirpur", "Sendhwa", "Indore"],
+     "cargo": "soybean", "loaded_net_kg": null, "freight_inr": 45000, "advance_inr": 15000,
+     "loaded_at": "2026-12-03T08:30:00+05:30", "eta": "2026-12-04T20:00:00+05:30", "status": "in_transit",
+     "events": [{"at": "2026-12-03T08:30:00+05:30", "kind": "loaded"}]},
+
+    {"id": "T5", "truck_no": "MH12PQ3345", "driver_id": "D-IMRAN", "customer_id": "P-DECCAN", "consignee_id": "P-VIDARBHA", "contract_id": "K-DECCAN",
+     "origin": "Pune", "destination": "Nagpur", "route": ["Pune", "Ahmednagar", "Aurangabad", "Jalna", "Amravati", "Nagpur"],
+     "cargo": "steel rods", "loaded_net_kg": 21000, "freight_inr": 55000, "advance_inr": 20000,
+     "loaded_at": "2026-12-04T20:00:00+05:30", "eta": "2026-12-06T12:00:00+05:30", "status": "in_transit",
+     "events": [{"at": "2026-12-04T20:00:00+05:30", "kind": "loaded"}]},
+
+    {"id": "T6", "truck_no": "MH12RS6677", "driver_id": "D-BALU", "customer_id": "P-DECCAN", "consignee_id": "P-BHIWANDI", "contract_id": "K-DECCAN",
+     "origin": "Pune", "destination": "Bhiwandi", "route": ["Pune", "Lonavala", "Panvel", "Bhiwandi"],
+     "cargo": "steel coils", "loaded_net_kg": 24000, "freight_inr": 30000, "advance_inr": 10000,
+     "loaded_at": "2026-12-03T18:00:00+05:30", "eta": "2026-12-04T08:00:00+05:30", "status": "at_unloading",
+     "events": [{"at": "2026-12-03T18:00:00+05:30", "kind": "loaded"},
+                {"at": "2026-12-04T08:00:00+05:30", "kind": "arrived", "detail": "Bhiwandi Warehousing gate 3"}]}
+  ]
+}

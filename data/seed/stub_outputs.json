@@ -1,0 +1,15 @@
+{
+  "_comment": "Perfect-STT/OCR stand-ins used in fixture mode and as fallback. Member C keeps in sync with data/labels/labels.json.",
+  "M01": {"ocr": "SHREE DHARAM KANTA, NASHIK\nSlip No: 4471\nVehicle No: MH15EF2210\nMaterial: Soybean\nGross Wt: 34,600 kg\nTare Wt: 9,750 kg\nNet Wt: 24,850 kg\nDate: 03/12/2026 08:52"},
+  "M02": {"ocr": "KRISHNA WEIGHBRIDGE, PIMPALGAON\nSlip No: 1182\nVehicle No: MH15JK9034\nMaterial: Pomegranate crates\nGross Wt: 17,450 kg\nTare Wt: 8,250 kg\nNet Wt: 9,200 kg\nDate: 05/12/2026 05:05"},
+  "M03": {"transcript": "भाई, नाशिक से निकल गए हैं, मालेगांव पार कर लिया, शाम तक धुले के आगे पहुंच जाएंगे।", "transcript_en": "Brother, we left Nashik, crossed Malegaon, will be beyond Dhule by evening.", "language": "hi"},
+  "M07": {"transcript": "साहेब, मालेगाव सोडलं, धुळ्याकडे निघालो आहे.", "transcript_en": "Sir, left Malegaon, heading towards Dhule.", "language": "mr"},
+  "M08": {"text_en": "Hello, yesterday's soybean truck came 2 quintals short. It weighed less on our weighbridge. We are deducting it from the account."},
+  "M09": {"ocr": "HP PETROL PUMP, AHMEDNAGAR\nBill No: 88213\nVehicle: MH12PQ3345\nProduct: Diesel\nQty: 120.00 L  Rate: 94.00\nAmount: Rs. 11,280.00"},
+  "M10": {"transcript": "धुले पहुंच गए, खाना खा के निकलेंगे।", "transcript_en": "Reached Dhule, will move on after eating.", "language": "hi"},
+  "M11": {"transcript": "धुले के पास गणेश की गाड़ी का ब्रेक फेल हो गया है, जलगांव वाला अनार का माल है, मिस्त्री बुलाया है, कल तक पहुंचेगी।", "transcript_en": "Ganesh's truck had a brake failure near Dhule, it is the Jalgaon pomegranate load, mechanic called, will reach by tomorrow.", "language": "hi"},
+  "M12": {"text_en": "Sir, has the money for the Surat trip come? I need an advance."},
+  "M14": {"transcript": "साहेब, काल सकाळपासून भिवंडीला उभा आहे, अजून माल खाली झाला नाही.", "transcript_en": "Sir, standing at Bhiwandi since yesterday morning, goods still not emptied.", "language": "mr"},
+  "M15": {"transcript": "गाड़ी खड़ी है, माल अभी तक उतरा नहीं, क्या करें?", "transcript_en": "The truck is standing, goods not taken off yet, what should we do?", "language": "hi"},
+  "M16": {"ocr": "SENDHWA TOLL PLAZA NH-52\nVehicle: MH15GH4521\nClass: 3-Axle\nAmount: ₹785\nDate: 05/12/2026 16:02"}
+}

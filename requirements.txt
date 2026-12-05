@@ -1,0 +1,16 @@
+# Core (fixture mode needs only these)
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
+python-dotenv>=1.0
+httpx>=0.27
+python-multipart>=0.0.9   # Twilio webhook form parsing
+pytest>=8
+
+# Live mode
+sie-sdk                   # Superlinked SIE. Docs say Python 3.12+ for the SDK - verify on 3.14
+anthropic                 # Claude drafting + baseline
+twilio>=9                 # WhatsApp sandbox send
+
+# Mock data generation (Member C)
+pillow>=10                # render fake weighbridge slips / receipts

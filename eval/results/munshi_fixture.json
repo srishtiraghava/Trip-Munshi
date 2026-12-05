@@ -1,0 +1,657 @@
+{
+ "summary": {
+  "system": "munshi",
+  "mode": "fixture",
+  "wall_s": 0.7,
+  "sie_calls": 0,
+  "llm_calls": 0,
+  "llm_in_tokens": 0,
+  "llm_out_tokens": 0,
+  "n": 18,
+  "language_acc": 94.4,
+  "msg_type_acc": 94.4,
+  "field_acc": 87.0,
+  "trip_acc": 100.0,
+  "action_acc": 100.0,
+  "amount_exact": 100.0,
+  "mean_cer": 0.0,
+  "human_precision": 28.6,
+  "human_recall": 100.0,
+  "silent_wrong_trip": 0,
+  "errors": []
+ },
+ "preds": {
+  "M01": {
+   "language": "en",
+   "msg_type": "weighbridge_slip",
+   "trip_id": "T4",
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH15EF2210",
+    "gross_weight_kg": 34600.0,
+    "tare_weight_kg": 9750.0,
+    "net_weight_kg": 24850.0,
+    "slip_no": "4471",
+    "location": "Nashik"
+   },
+   "action": {
+    "id": "A-fcba1868",
+    "trip_id": "T4",
+    "message_id": "M01",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "Slip filed: net 24850.0 kg",
+    "amount_inr": null,
+    "evidence": [
+     {
+      "message_id": "M01",
+      "kind": "slip",
+      "summary": "SHREE DHARAM KANTA, NASHIK\nSlip No: 4471\nVehicle No: MH15EF2210\nMaterial: Soybean\nGross Wt: 34,600 kg\nTare Wt: 9,750 kg\nNet Wt: 24,850 kg\nDate: 03/12/2026 08:52",
+      "media_path": "data/media/images/M01_slip_T4.jpg"
+     }
+    ],
+    "confidence": 0.9,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-03T09:10:00+05:30"
+   }
+  },
+  "M02": {
+   "language": "en",
+   "msg_type": "weighbridge_slip",
+   "trip_id": "T3",
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH15JK9034",
+    "gross_weight_kg": 17450.0,
+    "tare_weight_kg": 8250.0,
+    "net_weight_kg": 9200.0,
+    "slip_no": "1182",
+    "location": "Pimpalgaon"
+   },
+   "action": {
+    "id": "A-ab6d61aa",
+    "trip_id": "T3",
+    "message_id": "M02",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "Slip filed: net 9200.0 kg",
+    "amount_inr": null,
+    "evidence": [
+     {
+      "message_id": "M02",
+      "kind": "slip",
+      "summary": "kaanta parchi KRISHNA WEIGHBRIDGE, PIMPALGAON\nSlip No: 1182\nVehicle No: MH15JK9034\nMaterial: Pomegranate crates\nGross Wt: 17,450 kg\nTare Wt: 8,250 kg\nNet Wt: 9,",
+      "media_path": "data/media/images/M02_slip_T3.jpg"
+     }
+    ],
+    "confidence": 0.9,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-05T05:20:00+05:30"
+   }
+  },
+  "M03": {
+   "language": "hi",
+   "msg_type": "status_update",
+   "trip_id": "T1",
+   "transcript": "भाई, नाशिक से निकल गए हैं, मालेगांव पार कर लिया, शाम तक धुले के आगे पहुंच जाएंगे।",
+   "fields": {
+    "location": "Nashik"
+   },
+   "action": {
+    "id": "A-4db8f27d",
+    "trip_id": "T1",
+    "message_id": "M03",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Nashik",
+    "amount_inr": null,
+    "evidence": [
+     {
+      "message_id": "M03",
+      "kind": "voice_note",
+      "summary": "भाई, नाशिक से निकल गए हैं, मालेगांव पार कर लिया, शाम तक धुले के आगे पहुंच जाएंगे।",
+      "media_path": "data/media/audio/M03.ogg"
+     }
+    ],
+    "confidence": 0.71,
+    "gate_reasons": [
+     "low trip confidence (0.71)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-05T06:40:00+05:30"
+   }
+  },
+  "M04": {
+   "language": "hinglish",
+   "msg_type": "arrival_unloading",
+   "trip_id": "T4",
+   "transcript": null,
+   "fields": {
+    "location": "Indore"
+   },
+   "action": {
+    "id": "A-e84e5036",
+    "trip_id": "T4",
+    "message_id": "M04",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "Arrival recorded.",
+    "amount_inr": null,
+    "evidence": [
+     {
+      "message_id": "M04",
+      "kind": "text",
+      "summary": "Indore pahunch gaye, Sharma traders pe khali ho gaya. Sab theek.",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.75,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-05T07:15:00+05:30"
+   }
+  },
+  "M05": {
+   "language": "en",
+   "msg_type": "other",
+   "trip_id": "T1",
+   "transcript": null,
+   "fields": {},
+   "action": {
+    "id": "A-18e2210a",
+    "trip_id": "T1",
+    "message_id": "M05",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "other",
+    "amount_inr": null,
+    "evidence": [
+     {
+      "message_id": "M05",
+      "kind": "text",
+      "summary": "Good morning sahab 🙏",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.52,
+    "gate_reasons": [
+     "low type confidence (0.52)",
+     "low trip confidence (0.63)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-05T07:30:00+05:30"
+   }
+  },
+  "M06": {
+   "language": "mr",
+   "msg_type": "status_update",
+   "trip_id": "T5",
+   "transcript": null,
+   "fields": {
+    "location": "Aurangabad"
+   },
+   "action": {
+    "id": "A-4819a0ca",
+    "trip_id": "T5",
+    "message_id": "M06",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Aurangabad",
+    "amount_inr": null,
+    "evidence": [
+     {
+      "message_id": "M06",
+      "kind": "text",
+      "summary": "Bhai Ahmednagar cross kiya, Aurangabad ki taraf ja rahe",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.845,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-05T08:05:00+05:30"
+   }
+  },
+  "M07": {
+   "language": "mr",
+   "msg_type": "status_update",
+   "trip_id": "T3",
+   "transcript": "साहेब, मालेगाव सोडलं, धुळ्याकडे निघालो आहे.",
+   "fields": {
+    "location": "Dhule"
+   },
+   "action": {
+    "id": "A-e35561b1",
+    "trip_id": "T3",
+    "message_id": "M07",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Dhule",
+    "amount_inr": null,
+    "evidence": [
+     {
+      "message_id": "M07",
+      "kind": "voice_note",
+      "summary": "साहेब, मालेगाव सोडलं, धुळ्याकडे निघालो आहे.",
+      "media_path": "data/media/audio/M07.ogg"
+     }
+    ],
+    "confidence": 0.71,
+    "gate_reasons": [
+     "low trip confidence (0.71)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-05T08:30:00+05:30"
+   }
+  },
+  "M08": {
+   "language": "hi",
+   "msg_type": "shortage_claim",
+   "trip_id": "T4",
+   "transcript": null,
+   "fields": {
+    "shortage_kg": 200.0
+   },
+   "action": {
+    "id": "A-132bbfc8",
+    "trip_id": "T4",
+    "message_id": "M08",
+    "type": "shortage_dispute",
+    "to_party_id": "P-SHARMA",
+    "to_phone": "+919000000021",
+    "language": "hi",
+    "draft_text": "नमस्ते Sharma Traders जी, गाड़ी MH15EF2210 में 200 किलो कमी की बात पर: लोडिंग के समय सरकारी कांटे की पर्ची (स्लिप नं. 4471) पर नेट वज़न 24850 किलो दर्ज है, पर्ची संलग्न है। कृपया अपना कांटा दोबारा जांच लें, कटौती न करें। - Shree Sai Roadlines, Nashik",
+    "amount_inr": null,
+    "evidence": [
+     {
+      "message_id": "M08",
+      "kind": "text",
+      "summary": "नमस्ते, कल वाली सोयाबीन की गाड़ी में 2 क्विंटल माल कम आया है। हमारे कांटे पर कम निकला। हिसाब में काट रहे हैं।",
+      "media_path": null
+     },
+     {
+      "message_id": "M01",
+      "kind": "slip",
+      "summary": "weighbridge slip: net 24850 kg",
+      "media_path": "data/media/images/M01_slip_T4.jpg"
+     }
+    ],
+    "confidence": 0.7,
+    "gate_reasons": [
+     "low trip confidence (0.70)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-05T09:20:00+05:30"
+   }
+  },
+  "M09": {
+   "language": "en",
+   "msg_type": "expense_receipt",
+   "trip_id": "T5",
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH12PQ3345",
+    "amount_inr": 11280.0,
+    "location": "Ahmednagar"
+   },
+   "action": {
+    "id": "A-cd5d7b76",
+    "trip_id": "T5",
+    "message_id": "M09",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "expense receipt @ Ahmednagar, INR 11280.0",
+    "amount_inr": null,
+    "evidence": [
+     {
+      "message_id": "M09",
+      "kind": "receipt",
+      "summary": "diesel HP PETROL PUMP, AHMEDNAGAR\nBill No: 88213\nVehicle: MH12PQ3345\nProduct: Diesel\nQty: 120.00 L  Rate: 94.00\nAmount: Rs. 11,280.00",
+      "media_path": "data/media/images/M09_diesel_T5.jpg"
+     }
+    ],
+    "confidence": 0.9,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-05T10:05:00+05:30"
+   }
+  },
+  "M10": {
+   "language": "hi",
+   "msg_type": "arrival_unloading",
+   "trip_id": "T1",
+   "transcript": "धुले पहुंच गए, खाना खा के निकलेंगे।",
+   "fields": {
+    "location": "Dhule"
+   },
+   "action": {
+    "id": "A-0bfddc6d",
+    "trip_id": "T1",
+    "message_id": "M10",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "location update @ Dhule",
+    "amount_inr": null,
+    "evidence": [
+     {
+      "message_id": "M10",
+      "kind": "voice_note",
+      "summary": "धुले पहुंच गए, खाना खा के निकलेंगे।",
+      "media_path": "data/media/audio/M10.ogg"
+     }
+    ],
+    "confidence": 0.71,
+    "gate_reasons": [
+     "low trip confidence (0.71)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-05T10:40:00+05:30"
+   }
+  },
+  "M11": {
+   "language": "hi",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T3",
+   "transcript": "धुले के पास गणेश की गाड़ी का ब्रेक फेल हो गया है, जलगांव वाला अनार का माल है, मिस्त्री बुलाया है, कल तक पहुंचेगी।",
+   "fields": {
+    "issue": "brake failure",
+    "location": "Dhule"
+   },
+   "action": {
+    "id": "A-003d5187",
+    "trip_id": "T3",
+    "message_id": "M11",
+    "type": "consignee_warning",
+    "to_party_id": "P-MAHAJAN",
+    "to_phone": "+919000000023",
+    "language": "mr",
+    "draft_text": "नमस्कार Mahajan Cold Storage, गाडी MH15JK9034 (pomegranate) Dhule जवळ brake failure मुळे थांबली आहे. नवीन अंदाजे वेळ: 06 Dec 06:00 PM. गैरसोयीबद्दल क्षमस्व. - Shree Sai Roadlines, Nashik",
+    "amount_inr": null,
+    "evidence": [
+     {
+      "message_id": "M11",
+      "kind": "voice_note",
+      "summary": "धुले के पास गणेश की गाड़ी का ब्रेक फेल हो गया है, जलगांव वाला अनार का माल है, मिस्त्री बुलाया है, कल तक पहुंचेगी।",
+      "media_path": "data/media/audio/M11.ogg"
+     },
+     {
+      "message_id": "M11",
+      "kind": "computed",
+      "summary": "ETA 2026-12-05T18:00 -> 2026-12-06T18:00, 24.0h late, penalty exposure INR 500",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.78,
+    "gate_reasons": [],
+    "status": "pending_approval",
+    "created_at": "2026-12-05T11:30:00+05:30"
+   }
+  },
+  "M12": {
+   "language": "mr",
+   "msg_type": "payment_query",
+   "trip_id": "T2",
+   "transcript": null,
+   "fields": {
+    "location": "Surat"
+   },
+   "action": {
+    "id": "A-416709fa",
+    "trip_id": "T2",
+    "message_id": "M12",
+    "type": "payment_followup",
+    "to_party_id": "P-PATIL",
+    "to_phone": "+919000000012",
+    "language": "mr",
+    "draft_text": "नमस्कार Patil Onion Company, ट्रिप T2 (MH41AK7788) चे बाकी ₹28000 2026-11-27 रोजी देय होते, आता 8 दिवस उलटले आहेत. कृपया पेमेंट करावे. धन्यवाद. - Shree Sai Roadlines, Nashik",
+    "amount_inr": 28000.0,
+    "evidence": [
+     {
+      "message_id": "M12",
+      "kind": "text",
+      "summary": "साहेब, सुरतच्या ट्रिपचे पैसे आले का? मला ॲडव्हान्स हवा आहे.",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.845,
+    "gate_reasons": [],
+    "status": "pending_approval",
+    "created_at": "2026-12-05T12:10:00+05:30"
+   }
+  },
+  "M13": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T5",
+   "transcript": null,
+   "fields": {
+    "issue": "traffic jam",
+    "location": "Jalna"
+   },
+   "action": {
+    "id": "A-2785a999",
+    "trip_id": "T5",
+    "message_id": "M13",
+    "type": "consignee_warning",
+    "to_party_id": "P-VIDARBHA",
+    "to_phone": "+919000000024",
+    "language": "mr",
+    "draft_text": "नमस्कार Vidarbha Infra Projects, गाडी MH12PQ3345 (steel rods) Jalna जवळ traffic jam मुळे थांबली आहे. नवीन अंदाजे वेळ: 06 Dec 08:00 PM. गैरसोयीबद्दल क्षमस्व. - Shree Sai Roadlines, Nashik",
+    "amount_inr": null,
+    "evidence": [
+     {
+      "message_id": "M13",
+      "kind": "text",
+      "summary": "Jalna ke aage 2 ghante se jam hai bhai, police ne road band kiya",
+      "media_path": null
+     },
+     {
+      "message_id": "M13",
+      "kind": "computed",
+      "summary": "ETA 2026-12-06T12:00 -> 2026-12-06T20:00, 8.0h late, penalty exposure INR 167",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.91,
+    "gate_reasons": [],
+    "status": "pending_approval",
+    "created_at": "2026-12-05T13:00:00+05:30"
+   }
+  },
+  "M14": {
+   "language": "mr",
+   "msg_type": "arrival_unloading",
+   "trip_id": "T6",
+   "transcript": "साहेब, काल सकाळपासून भिवंडीला उभा आहे, अजून माल खाली झाला नाही.",
+   "fields": {
+    "location": "Bhiwandi"
+   },
+   "action": {
+    "id": "A-e68b5517",
+    "trip_id": "T6",
+    "message_id": "M14",
+    "type": "detention_invoice",
+    "to_party_id": "P-DECCAN",
+    "to_phone": "+919000000013",
+    "language": "en",
+    "draft_text": "Dear Deccan Steel Pvt Ltd, truck MH12RS6677 has been waiting to unload since 2026-12-04 08:00. Per our terms (12.0 free hours), detention of 18.0 h = INR 1800 applies. Please expedite unloading. - Shree Sai Roadlines, Nashik",
+    "amount_inr": 1800.0,
+    "evidence": [
+     {
+      "message_id": "M14",
+      "kind": "voice_note",
+      "summary": "साहेब, काल सकाळपासून भिवंडीला उभा आहे, अजून माल खाली झाला नाही.",
+      "media_path": "data/media/audio/M14.ogg"
+     },
+     {
+      "message_id": "M14",
+      "kind": "computed",
+      "summary": "waited 30.0h, free 12.0h, billable 18.0h x INR 2400.0/day",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.9,
+    "gate_reasons": [],
+    "status": "superseded",
+    "created_at": "2026-12-05T14:00:00+05:30"
+   }
+  },
+  "M15": {
+   "language": "hi",
+   "msg_type": "arrival_unloading",
+   "trip_id": null,
+   "transcript": "गाड़ी खड़ी है, माल अभी तक उतरा नहीं, क्या करें?",
+   "fields": {},
+   "action": {
+    "id": "A-03ff5b39",
+    "trip_id": null,
+    "message_id": "M15",
+    "type": "ask_human",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "Could not match this message to a trip.",
+    "amount_inr": null,
+    "evidence": [
+     {
+      "message_id": "M15",
+      "kind": "voice_note",
+      "summary": "गाड़ी खड़ी है, माल अभी तक उतरा नहीं, क्या करें?",
+      "media_path": "data/media/audio/M15.ogg"
+     }
+    ],
+    "confidence": 0.0,
+    "gate_reasons": [
+     "no trip matched"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-05T15:10:00+05:30"
+   }
+  },
+  "M16": {
+   "language": "en",
+   "msg_type": "expense_receipt",
+   "trip_id": "T1",
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH15GH4521",
+    "amount_inr": 785.0,
+    "location": "Sendhwa"
+   },
+   "action": {
+    "id": "A-10f7e042",
+    "trip_id": "T1",
+    "message_id": "M16",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "expense receipt @ Sendhwa, INR 785.0",
+    "amount_inr": null,
+    "evidence": [
+     {
+      "message_id": "M16",
+      "kind": "receipt",
+      "summary": "SENDHWA TOLL PLAZA NH-52\nVehicle: MH15GH4521\nClass: 3-Axle\nAmount: ₹785\nDate: 05/12/2026 16:02",
+      "media_path": "data/media/images/M16_toll_T1.jpg"
+     }
+    ],
+    "confidence": 0.845,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-05T16:20:00+05:30"
+   }
+  },
+  "M17": {
+   "language": "en",
+   "msg_type": "arrival_unloading",
+   "trip_id": "T6",
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH12RS6677",
+    "amount_inr": 6677.0
+   },
+   "action": {
+    "id": "A-6bb0178e",
+    "trip_id": "T6",
+    "message_id": "M17",
+    "type": "detention_invoice",
+    "to_party_id": "P-DECCAN",
+    "to_phone": "+919000000013",
+    "language": "en",
+    "draft_text": "Dear Deccan Steel Pvt Ltd, truck MH12RS6677 has been waiting to unload since 2026-12-04 08:00. Per our terms (12.0 free hours), detention of 21.8 h = INR 2175 applies. Please expedite unloading. - Shree Sai Roadlines, Nashik",
+    "amount_inr": 2175.0,
+    "evidence": [
+     {
+      "message_id": "M17",
+      "kind": "text",
+      "summary": "Unloading of MH12RS6677 will start tomorrow morning only, no labour today.",
+      "media_path": null
+     },
+     {
+      "message_id": "M17",
+      "kind": "computed",
+      "summary": "waited 33.8h, free 12.0h, billable 21.8h x INR 2400.0/day",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.9,
+    "gate_reasons": [],
+    "status": "pending_approval",
+    "created_at": "2026-12-05T17:45:00+05:30"
+   }
+  },
+  "M18": {
+   "language": "hinglish",
+   "msg_type": "other",
+   "trip_id": null,
+   "transcript": null,
+   "fields": {},
+   "action": {
+    "id": "A-f8f614f1",
+    "trip_id": null,
+    "message_id": "M18",
+    "type": "ask_human",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "Could not match this message to a trip.",
+    "amount_inr": null,
+    "evidence": [
+     {
+      "message_id": "M18",
+      "kind": "text",
+      "summary": "Bhai MH15 wali gaadi kahan hai? Kab tak aayegi?",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.0,
+    "gate_reasons": [
+     "no trip matched"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-05T18:30:00+05:30"
+   }
+  }
+ }
+}
