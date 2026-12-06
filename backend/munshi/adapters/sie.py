@@ -82,7 +82,7 @@ def extract_entities(text: str, labels: list[str], model: str | None = None) -> 
 
 
 def extract_schema(text: str, output_schema: dict, model: str | None = None) -> dict | None:
-    """GLiNER2 schema mode -> ExtractResult['data']. Exact schema dialect TO VERIFY on day 1."""
+    """GLiNER2 schema mode -> ExtractResult['data']. Schema must be {"type":"object","properties":{name:{"type":"string"}}} (verified live)."""
     model = model or config.SIE_MODELS["schema_extract"]
     res = cached("sie_schema", [model, text, output_schema], lambda: _timed(
         "extract", model, lambda: client().extract(model, _item(text=text), output_schema=output_schema)))
@@ -164,8 +164,15 @@ def rerank(query: str, docs: dict[str, str], instruction: str | None = None,
 def guard(text: str, model: str | None = None) -> dict | None:
     """Safety check on an outbound draft via granite-guardian (generate). Prompt format TO VERIFY."""
     model = model or config.SIE_MODELS["guard"]
-    res = cached("sie_guard", [model, text], lambda: _timed(
-        "guard", model, lambda: client().generate(model, text, max_new_tokens=8, temperature=0.0)))
+    def call():
+        try:
+            return _timed("guard", model, lambda: client().generate(model, text, max_new_tokens=8, temperature=0.0))
+        except Exception as e:  # serverless guardian currently rejects free text ("no valid thresholded verdict")
+            return {"text": "", "error": str(e)[:120]}
+
+    res = cached("sie_guard", [model, text], call)
+    if res is not None and not res.get("text"):
+        return None  # unavailable -> deterministic guardrails only
     if res is None:
         return None
     verdict = (res.get("text") or "").strip().lower()

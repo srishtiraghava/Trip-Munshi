@@ -4,6 +4,7 @@ from datetime import datetime, timezone
 from fastapi import APIRouter, HTTPException
 
 from munshi.adapters import database as db
+from munshi.brain import learning
 from munshi.channels import sender
 from munshi.core.schemas import ApprovalEvent
 
@@ -42,11 +43,14 @@ def decide(action_id: str, d: Decision):
                 ev.send_result, a.status = f"error: {e}", "failed"
     db.save_action(a)
     db.save_approval(ev)
-    return {"action": a.model_dump(mode="json"), "event": ev.model_dump(mode="json")}
+    learned = learning.record(a, d.decision, d.edited_text, d.correct_trip_id)
+    return {"action": a.model_dump(mode="json"), "event": ev.model_dump(mode="json"), "learned": learned}
 
 
 @router.post("/reset")
 def reset():
     from scripts.seed import seed
+    from munshi import clock
     seed()
+    clock.reset()
     return {"ok": True}

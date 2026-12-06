@@ -22,6 +22,7 @@ CREATE TABLE IF NOT EXISTS contracts (id TEXT PRIMARY KEY, customer_id TEXT, bod
 CREATE TABLE IF NOT EXISTS trips     (id TEXT PRIMARY KEY, status TEXT, body TEXT);
 CREATE TABLE IF NOT EXISTS results   (message_id TEXT PRIMARY KEY, received_at TEXT, body TEXT);
 CREATE TABLE IF NOT EXISTS actions   (id TEXT PRIMARY KEY, status TEXT, trip_id TEXT, created_at TEXT, body TEXT);
+CREATE TABLE IF NOT EXISTS corrections (id INTEGER PRIMARY KEY AUTOINCREMENT, kind TEXT, key TEXT, body TEXT);
 CREATE TABLE IF NOT EXISTS approvals (id INTEGER PRIMARY KEY AUTOINCREMENT, action_id TEXT, body TEXT);
 """
 
@@ -40,7 +41,7 @@ def conn():
 
 def reset() -> None:
     with conn() as c:
-        for t in ("parties", "contracts", "trips", "results", "actions", "approvals"):
+        for t in ("parties", "contracts", "trips", "results", "actions", "approvals", "corrections"):
             c.execute(f"DELETE FROM {t}")
 
 
@@ -134,6 +135,22 @@ def save_approval(e: ApprovalEvent):
 
 def approvals() -> list[ApprovalEvent]:
     return _rows("SELECT body FROM approvals ORDER BY id", model=ApprovalEvent)
+
+
+# ---- learning (brain/learning.py owns the meaning of `body`) ----
+def save_correction(kind: str, key: str, body: dict):
+    with conn() as c:
+        c.execute("INSERT INTO corrections (kind, key, body) VALUES (?,?,?)", (kind, key, json.dumps(body, ensure_ascii=False)))
+
+
+def corrections(kind: str | None = None, key: str | None = None) -> list[dict]:
+    sql, args = "SELECT id, kind, key, body FROM corrections WHERE 1=1", []
+    if kind:
+        sql += " AND kind=?"; args.append(kind)
+    if key:
+        sql += " AND key=?"; args.append(key)
+    with conn() as c:
+        return [{"id": r[0], "kind": r[1], "key": r[2], **json.loads(r[3])} for r in c.execute(sql + " ORDER BY id", args)]
 
 
 def dump_json(models: list[BaseModel]) -> str:

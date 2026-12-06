@@ -1,6 +1,6 @@
 /** Mirror of backend/munshi/core/schemas.py — the FastAPI JSON contracts. */
 
-export type Lang = "hi" | "mr" | "hinglish" | "en" | "unknown";
+export type Lang = "hi" | "pa" | "hinglish" | "en" | "unknown";
 export type MessageKind = "text" | "audio" | "image";
 export type MsgType =
   | "status_update"
@@ -17,7 +17,9 @@ export type ActionType =
   | "shortage_dispute"
   | "payment_followup"
   | "record_evidence"
-  | "ask_human";
+  | "ask_human"
+  | "silent_truck_check"
+  | "morning_brief";
 export type ActionStatus =
   | "pending_approval"
   | "approved"
@@ -70,6 +72,7 @@ export interface Trip {
 export interface Message {
   id: string;
   channel: "whatsapp" | "simulator";
+  source: "simulator" | "whatsapp_live";
   sender_phone: string;
   received_at: string;
   kind: MessageKind;
@@ -147,6 +150,9 @@ export interface Action {
   language: Lang;
   draft_text: string;
   amount_inr: number | null;
+  value_inr: number | null;
+  proactive: boolean;
+  dedupe_key: string | null;
   evidence: Evidence[];
   confidence: number;
   gate_reasons: string[];
@@ -192,4 +198,47 @@ export interface DecisionResponse {
     at: string;
     send_result: string | null;
   };
+}
+
+export interface Money {
+  total_inr: number;
+  count: number;
+  by_type: Record<string, number>;
+}
+
+export interface ClockState {
+  now: string;
+  simulated: boolean;
+}
+
+export interface TickResult {
+  now: string;
+  new_actions: Action[];
+}
+
+export interface PackRow {
+  label: string;
+  value: string;
+  total?: boolean;
+}
+
+export interface EvidencePack {
+  action: Action;
+  trip: Trip | null;
+  to: Party | null;
+  customer: Party | null;
+  slip_media: string | null;
+  timeline: { at: string; kind: string; detail: string }[];
+  clause: { title: string; text: string } | null;
+  calculation: PackRow[];
+  draft: string;
+  reported_by: string | null;
+  disclaimer: string;
+}
+
+export interface WhatsAppInfo {
+  number: string;
+  join_text: string;
+  configured: boolean;
+  link: string;
 }

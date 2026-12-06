@@ -22,6 +22,9 @@ MEDIA = DATA / "media"
 MODE = os.getenv("MUNSHI_MODE", "fixture")  # fixture | live | replay
 DB_PATH = Path(os.getenv("MUNSHI_DB", str(DATA / "munshi.db")))
 CONFIDENCE_THRESHOLD = float(os.getenv("MUNSHI_CONFIDENCE_THRESHOLD", "0.75"))
+# Ablation switches (eval/compare.py flips these): the full system has both on.
+RERANK_ENABLED = os.getenv("MUNSHI_RERANK", "1") != "0"
+LEARNING_ENABLED = os.getenv("MUNSHI_LEARNING", "1") != "0"
 SIM_NOW = os.getenv("MUNSHI_SIM_NOW")  # ISO time; "now" for detention math during replay
 
 # SIE (Superlinked Inference Engine). SDK reads SIE_API_KEY / SIE_BASE_URL itself.
@@ -49,5 +52,15 @@ ANTHROPIC_MODEL = os.getenv("ANTHROPIC_MODEL", "claude-opus-5-5")
 # Twilio WhatsApp sandbox
 TWILIO_ACCOUNT_SID = os.getenv("TWILIO_ACCOUNT_SID", "")
 TWILIO_AUTH_TOKEN = os.getenv("TWILIO_AUTH_TOKEN", "")
-TWILIO_WHATSAPP_FROM = os.getenv("TWILIO_WHATSAPP_FROM", "whatsapp:+14155238886")  # sandbox no. - verify in console
+def _wa(n: str) -> str:
+    """Normalise to 'whatsapp:+<digits>' (tolerates 'whatsapp:++1...', spaces, missing prefix)."""
+    d = "".join(c for c in n.split("#")[0] if c.isdigit())
+    return f"whatsapp:+{d}"
+
+
+TWILIO_WHATSAPP_FROM = _wa(os.getenv("TWILIO_WHATSAPP_FROM", "whatsapp:+14155238886"))  # sandbox number
+# Demo: seed parties have fake numbers. If set, EVERY approved message goes to this joined phone instead
+# (the real recipient is prefixed in the text). E.g. MUNSHI_DEMO_PHONE=+919876543210
+DEMO_PHONE = os.getenv("MUNSHI_DEMO_PHONE", "").strip()
+TWILIO_SANDBOX_JOIN_CODE = os.getenv("TWILIO_SANDBOX_JOIN_CODE", "")  # e.g. "bright-tiger" (Twilio console)
 SEND_MODE = os.getenv("MUNSHI_SEND_MODE", "simulate")  # simulate | twilio

@@ -9,7 +9,7 @@ from typing import Literal, Optional
 
 from pydantic import BaseModel, Field
 
-Lang = Literal["hi", "mr", "hinglish", "en", "unknown"]
+Lang = Literal["hi", "pa", "hinglish", "en", "unknown"]
 MsgKind = Literal["text", "audio", "image"]
 MsgType = Literal[
     "status_update",      # "left Nashik", "reached Dhule"
@@ -28,6 +28,8 @@ ActionType = Literal[
     "payment_followup",    # credit days exceeded
     "record_evidence",     # store slip/receipt against trip (internal, no send)
     "ask_human",           # couldn't decide - munshi must look
+    "silent_truck_check",  # proactive: no update from truck for N hours (to owner, internal)
+    "morning_brief",       # proactive: owner's daily summary (to owner, internal)
 ]
 ActionStatus = Literal["pending_approval", "approved", "edited", "rejected", "sent", "recorded", "failed", "superseded"]
 
@@ -87,6 +89,7 @@ class Trip(BaseModel):
 class Message(BaseModel):
     id: str
     channel: Literal["whatsapp", "simulator"] = "simulator"
+    source: Literal["simulator", "whatsapp_live"] = "simulator"   # whatsapp_live => UI shows a LIVE badge
     sender_phone: str
     received_at: datetime
     kind: MsgKind
@@ -166,6 +169,9 @@ class Action(BaseModel):
     language: Lang = "hi"
     draft_text: str = ""
     amount_inr: Optional[float] = None
+    value_inr: Optional[float] = None   # INR at stake / recovered if approved (money counter)
+    proactive: bool = False             # created by the clock tick, not by an incoming message
+    dedupe_key: Optional[str] = None    # proactive actions: type + trip + day
     evidence: list[Evidence] = Field(default_factory=list)
     confidence: float = 0.0
     gate_reasons: list[str] = Field(default_factory=list)   # why it needs a human

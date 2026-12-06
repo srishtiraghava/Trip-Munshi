@@ -18,6 +18,15 @@ def _new(msg: Message, trip: Trip | None, type_: str, **kw) -> Action:
                   type=type_, created_at=msg.received_at, **kw)
 
 
+def _value(a: Action, trip: Trip, facts: dict) -> float | None:
+    """INR at stake: detention amount, shortage kg x cargo rate/kg, overdue balance."""
+    if a.type in ("detention_invoice", "payment_followup"):
+        return a.amount_inr
+    if a.type == "shortage_dispute" and trip.loaded_net_kg:
+        return round(facts.get("claimed", 0) * trip.freight_inr / trip.loaded_net_kg)
+    return None
+
+
 def _evidence_kind(msg: Message, cls: Classification) -> str:
     if msg.kind == "audio":
         return "voice_note"
@@ -97,7 +106,8 @@ def propose(msg: Message, text: str, cls: Classification, fields: ExtractedField
                     db.save_action(old)
             cust = db.party(trip.customer_id)
             facts = {"truck": trip.truck_no, "arrived": det["arrived_at"][:16].replace("T", " "),
-                     "free": det["free_hours"], "billable": det["billable_hours"], "amount": det["amount_inr"]}
+                     "free": det["free_hours"], "billable": det["billable_hours"], "amount": det["amount_inr"],
+                     "rate": det["rate_per_day"]}
             out.append((_new(msg, trip, "detention_invoice", to_party_id=cust.id, to_phone=cust.phone,
                              language=cust.language, amount_inr=det["amount_inr"],
                              evidence=[ev, Evidence(message_id=msg.id, kind="computed",
@@ -164,6 +174,7 @@ def propose(msg: Message, text: str, cls: Classification, fields: ExtractedField
             to = db.party(a.to_party_id) if a.to_party_id else None
             a.draft_text, engine = drafting.draft(a.type, to, {k_: v for k_, v in facts.items()
                                                                if not isinstance(v, dict)})
+        a.value_inr = _value(a, trip, facts)
         conf, reasons = gate.score(cls, fields, match, a.type, input_conf)
         a.confidence = conf
         a.gate_reasons = list(dict.fromkeys(a.gate_reasons + reasons + gate.guardrails(a, facts)))

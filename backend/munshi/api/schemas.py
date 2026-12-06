@@ -11,3 +11,4 @@ class Decision(BaseModel):
     decision: str  # approve | edit | reject
     edited_text: str | None = None
     by: str = "munshi"
+    correct_trip_id: str | None = None  # munshi says: this message was really about this trip
