@@ -43,6 +43,13 @@ def guardrails(a: Action, facts: dict) -> list[str]:
     stray = [n for n in nums if n.replace(",", "") not in allowed and not any(n.replace(",", "") in x for x in allowed)]
     if stray:
         issues.append(f"draft contains numbers not in facts: {stray[:3]}")
+    # unit mix-up: a weight figure written as money (an LLM once turned "24,850 kg" into "₹24,850")
+    for w in ("slip_net", "claimed", "loaded"):
+        v = facts.get(w)
+        if isinstance(v, (int, float)) and v and re.search(rf"(?:₹|Rs\.?|INR)\s*{int(v):,}|(?:₹|Rs\.?|INR)\s*{int(v)}\b",
+                                                          a.draft_text):
+            issues.append("draft shows a weight as money (unit mix-up)")
+            break
     if not a.to_phone and a.type not in ("record_evidence", "ask_human"):
         issues.append("no recipient phone")
     try:
