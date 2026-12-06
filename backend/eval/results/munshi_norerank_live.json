@@ -1,0 +1,6698 @@
+{
+ "summary": {
+  "system": "munshi_norerank",
+  "mode": "live",
+  "wall_s": 4.1,
+  "sie_calls": 467,
+  "llm_calls": 62,
+  "usd_per_100": 0.1285,
+  "inr_per_100": 10.79,
+  "s_per_msg": 2.03,
+  "call_counts": {
+   "sie_ocr": 4,
+   "sie_classify": 168,
+   "sie_ner": 163,
+   "sie_stt": 6,
+   "sie_translate": 66,
+   "claude_gurmukhi": 2,
+   "claude_draft": 60,
+   "sie_guard": 60
+  },
+  "n": 168,
+  "language_acc": 97.6,
+  "msg_type_acc": 97.6,
+  "field_acc": 86.2,
+  "trip_acc": 100.0,
+  "action_acc": 100.0,
+  "amount_exact": 100.0,
+  "mean_cer": 0.121,
+  "human_precision": 33.3,
+  "human_recall": 100.0,
+  "silent_wrong_trip": 0,
+  "by_category": {
+   "normal": {
+    "n": 92,
+    "trip": 100.0,
+    "action": 100.0,
+    "msg_type": 100.0
+   },
+   "wrong_truck_no": {
+    "n": 12,
+    "trip": 100.0,
+    "action": 100.0,
+    "msg_type": 100.0
+   },
+   "other_phone": {
+    "n": 12,
+    "trip": 100.0,
+    "action": 100.0,
+    "msg_type": 100.0
+   },
+   "sarcasm": {
+    "n": 10,
+    "trip": 100.0,
+    "action": 100.0,
+    "msg_type": 100.0
+   },
+   "mixed_script": {
+    "n": 12,
+    "trip": 100.0,
+    "action": 100.0,
+    "msg_type": 100.0
+   },
+   "two_trucks": {
+    "n": 10,
+    "trip": 100.0,
+    "action": 100.0,
+    "msg_type": 100.0
+   },
+   "unknown_sender": {
+    "n": 10,
+    "trip": 100.0,
+    "action": 100.0,
+    "msg_type": 60.0
+   },
+   "junk": {
+    "n": 10,
+    "trip": 100.0,
+    "action": 100.0,
+    "msg_type": 100.0
+   }
+  },
+  "errors": []
+ },
+ "preds": {
+  "M01": {
+   "language": "en",
+   "msg_type": "weighbridge_slip",
+   "trip_id": "T4",
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH15EF2210",
+    "gross_weight_kg": 34600.0,
+    "tare_weight_kg": 9750.0,
+    "net_weight_kg": 24850.0,
+    "slip_no": "4471",
+    "location": "NASHIK",
+    "weight_text": "34,600 kg"
+   },
+   "match_conf": 1.0,
+   "action": {
+    "id": "A-605838df",
+    "trip_id": "T4",
+    "message_id": "M01",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "Slip filed: net 24850.0 kg",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "M01",
+      "kind": "slip",
+      "summary": "SHREE DHARAM KANTA, NASHIK\nSlip No: 4471\nVehicle No: MH15EF2210\nMaterial: Soybean\nGross Wt: 34,600 kg\nTare Wt: 9,750 kg\nNet Wt: 24,850 kg\nDate: 03/12/2026 08:52",
+      "media_path": "data/media/images/M01_slip_T4.jpg"
+     }
+    ],
+    "confidence": 0.8,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-03T09:10:00+05:30"
+   }
+  },
+  "M02": {
+   "language": "en",
+   "msg_type": "weighbridge_slip",
+   "trip_id": "T3",
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH15JK9034",
+    "gross_weight_kg": 17450.0,
+    "tare_weight_kg": 8250.0,
+    "net_weight_kg": 9200.0,
+    "slip_no": "1182",
+    "location": "Pimpalgaon",
+    "weight_text": "Gross Wt"
+   },
+   "match_conf": 1.0,
+   "action": {
+    "id": "A-be6bb447",
+    "trip_id": "T3",
+    "message_id": "M02",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "Slip filed: net 9200.0 kg",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "M02",
+      "kind": "slip",
+      "summary": "kaanta parchi KRISHNA WEIGHBRIDGE, PIMPALGAON\nSlip No: 1182\nVehicle No: MH15JK9034\nMaterial: Pomegranate crates\nGross Wt: 17,450 kg\nTare Wt: 8,250 kg\nNet Wt: 9,",
+      "media_path": "data/media/images/M02_slip_T3.jpg"
+     }
+    ],
+    "confidence": 0.8,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-05T05:20:00+05:30"
+   }
+  },
+  "M03": {
+   "language": "hi",
+   "msg_type": "status_update",
+   "trip_id": "T1",
+   "transcript": "भाई, नाशिक से निकल गए हैं, माले गाव पार कर लिया, शाम तक धुले के आगे पहुंच आएंगे।",
+   "fields": {
+    "location": "Nashik",
+    "person": "Brother"
+   },
+   "match_conf": 0.925,
+   "action": {
+    "id": "A-5eb98f89",
+    "trip_id": "T1",
+    "message_id": "M03",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Nashik",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "M03",
+      "kind": "voice_note",
+      "summary": "भाई, नाशिक से निकल गए हैं, माले गाव पार कर लिया, शाम तक धुले के आगे पहुंच आएंगे।",
+      "media_path": "data/media/audio/M03.ogg"
+     }
+    ],
+    "confidence": 0.8,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-05T06:40:00+05:30"
+   }
+  },
+  "M04": {
+   "language": "hinglish",
+   "msg_type": "arrival_unloading",
+   "trip_id": "T4",
+   "transcript": null,
+   "fields": {
+    "location": "Indore",
+    "person": "Sharma traders"
+   },
+   "match_conf": 0.975,
+   "action": {
+    "id": "A-32cf53d0",
+    "trip_id": "T4",
+    "message_id": "M04",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "Arrival recorded.",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "M04",
+      "kind": "text",
+      "summary": "Indore pahunch gaye, Sharma traders pe khali ho gaya. Sab theek.",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.959,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-05T07:15:00+05:30"
+   }
+  },
+  "M05": {
+   "language": "en",
+   "msg_type": "other",
+   "trip_id": "T1",
+   "transcript": null,
+   "fields": {},
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-5172e6dd",
+    "trip_id": "T1",
+    "message_id": "M05",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "other",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "M05",
+      "kind": "text",
+      "summary": "Good morning sahab 🙏",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-05T07:30:00+05:30"
+   }
+  },
+  "M06": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T5",
+   "transcript": null,
+   "fields": {
+    "location": "Aurangabad"
+   },
+   "match_conf": 1.0,
+   "action": {
+    "id": "A-3a0b3685",
+    "trip_id": "T5",
+    "message_id": "M06",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Aurangabad",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "M06",
+      "kind": "text",
+      "summary": "Bhai Ahmednagar cross kiya, Aurangabad ki taraf ja rahe",
+      "media_path": null
+     }
+    ],
+    "confidence": 1.0,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-05T08:05:00+05:30"
+   }
+  },
+  "M07": {
+   "language": "pa",
+   "msg_type": "status_update",
+   "trip_id": "T3",
+   "transcript": "ਸਾਬ, ਮਾਲੀ ਗਾਉਨ ਛੱਡ ਦਿੱਤਾ, ਤੂਲੀ ਵੱਲ ਜਾਰੇ, ਹਾਂ.",
+   "fields": {
+    "person": "Sir"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-d287183e",
+    "trip_id": "T3",
+    "message_id": "M07",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "M07",
+      "kind": "voice_note",
+      "summary": "ਸਾਬ, ਮਾਲੀ ਗਾਉਨ ਛੱਡ ਦਿੱਤਾ, ਤੂਲੀ ਵੱਲ ਜਾਰੇ, ਹਾਂ.",
+      "media_path": "data/media/audio/M07.ogg"
+     }
+    ],
+    "confidence": 0.8,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-05T08:30:00+05:30"
+   }
+  },
+  "M08": {
+   "language": "hi",
+   "msg_type": "shortage_claim",
+   "trip_id": "T4",
+   "transcript": null,
+   "fields": {
+    "shortage_kg": 200.0,
+    "weight_text": "2 quintals",
+    "location": "weighbridge"
+   },
+   "match_conf": 1.0,
+   "action": {
+    "id": "A-1316b66e",
+    "trip_id": "T4",
+    "message_id": "M08",
+    "type": "shortage_dispute",
+    "to_party_id": "P-SHARMA",
+    "to_phone": "+919000000021",
+    "language": "hi",
+    "draft_text": "नमस्ते शर्मा ट्रेडर्स जी, ट्रक MH15EF2210 में लदान 24850 kg था और स्लिप संख्या 4471 में शुद्ध वज़न भी 24850 kg दर्ज है। आपके द्वारा बताई गई 200 kg की कमी इस स्लिप से मेल नहीं खाती। कृपया इस दावे पर पुनर्विचार करें। धन्यवाद। - श्री साई रोडलाइन्स, नासिक",
+    "amount_inr": null,
+    "value_inr": 362.0,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "M08",
+      "kind": "text",
+      "summary": "नमस्ते, कल वाली सोयाबीन की गाड़ी में 2 क्विंटल माल कम आया है। हमारे कांटे पर कम निकला। हिसाब में काट रहे हैं।",
+      "media_path": null
+     },
+     {
+      "message_id": "M01",
+      "kind": "slip",
+      "summary": "weighbridge slip: net 24850 kg",
+      "media_path": "data/media/images/M01_slip_T4.jpg"
+     }
+    ],
+    "confidence": 0.75,
+    "gate_reasons": [],
+    "status": "pending_approval",
+    "created_at": "2026-12-05T09:20:00+05:30"
+   }
+  },
+  "M09": {
+   "language": "en",
+   "msg_type": "expense_receipt",
+   "trip_id": "T5",
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH12PQ3345",
+    "amount_inr": 11280.0,
+    "location": "AHMEDNAGAR"
+   },
+   "match_conf": 1.0,
+   "action": {
+    "id": "A-588157a9",
+    "trip_id": "T5",
+    "message_id": "M09",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "expense receipt @ AHMEDNAGAR, INR 11280.0",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "M09",
+      "kind": "receipt",
+      "summary": "diesel HP PETROL PUMP, AHMEDNAGAR\nBill No: 88213\nVehicle: MH12PQ3345\nProduct: Diesel\nQty: 120.00 L  Rate: 94.00\nAmount: Rs. 11,280.00",
+      "media_path": "data/media/images/M09_diesel_T5.jpg"
+     }
+    ],
+    "confidence": 0.8,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-05T10:05:00+05:30"
+   }
+  },
+  "M10": {
+   "language": "hi",
+   "msg_type": "status_update",
+   "trip_id": "T1",
+   "transcript": "धुले पहुच गए, खाना खाके निकलेंगे।",
+   "fields": {
+    "location": "Dhule",
+    "cargo": "food"
+   },
+   "match_conf": 0.925,
+   "action": {
+    "id": "A-a2e47482",
+    "trip_id": "T1",
+    "message_id": "M10",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Dhule",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "M10",
+      "kind": "voice_note",
+      "summary": "धुले पहुच गए, खाना खाके निकलेंगे।",
+      "media_path": "data/media/audio/M10.ogg"
+     }
+    ],
+    "confidence": 0.8,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-05T10:40:00+05:30"
+   }
+  },
+  "M11": {
+   "language": "hi",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T3",
+   "transcript": "धुले के पास गनेश की गारी का ब्रेक फेल हो गया है। जलगाओं वाला अनार का माल है। मिस्त्री बुलाया है। कल तक पहुंचेगी।",
+   "fields": {
+    "issue": "brake failure",
+    "location": "Dhule",
+    "person": "Ganesh"
+   },
+   "match_conf": 0.775,
+   "action": {
+    "id": "A-dd8a2dd8",
+    "trip_id": "T3",
+    "message_id": "M11",
+    "type": "consignee_warning",
+    "to_party_id": "P-MAHAJAN",
+    "to_phone": "+919000000023",
+    "language": "pa",
+    "draft_text": "ਸਤਿਕਾਰਯੋਗ ਮਹਾਜਨ ਕੋਲਡ ਸਟੋਰੇਜ,\nਸ਼੍ਰੀ ਸਾਈ ਰੋਡਲਾਈਨਜ਼, ਨਾਸਿਕ ਵੱਲੋਂ ਸੂਚਿਤ ਕੀਤਾ ਜਾਂਦਾ ਹੈ ਕਿ ਟਰੱਕ MH15JK9034 (ਅਨਾਰ ਦੀ ਖੇਪ) ਧੂਲੇ ਵਿਖੇ ਬ੍ਰੇਕ ਫੇਲ੍ਹ ਹੋਣ ਕਾਰਨ ਰੁਕਿਆ ਹੋਇਆ ਹੈ. ਨਵਾਂ ਅਨੁਮਾਨਿਤ ਪਹੁੰਚਣ ਦਾ ਸਮਾਂ 06 Dec, 06:00 PM ਹੈ. ਅਸੀਂ ਆਪ ਜੀ ਦੀ ਸਹੂਲਤ ਲਈ ਸੂਚਿਤ ਕਰ ਰਹੇ ਹਾਂ. ਧੰਨਵਾਦ.\nਸ਼੍ਰੀ ਸਾਈ ਰੋਡਲਾਈਨਜ਼, ਨਾਸਿਕ",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "M11",
+      "kind": "voice_note",
+      "summary": "धुले के पास गनेश की गारी का ब्रेक फेल हो गया है। जलगाओं वाला अनार का माल है। मिस्त्री बुलाया है। कल तक पहुंचेगी।",
+      "media_path": "data/media/audio/M11.ogg"
+     },
+     {
+      "message_id": "M11",
+      "kind": "computed",
+      "summary": "ETA 2026-12-05T18:00 -> 2026-12-06T18:00, 24.0h late, penalty exposure INR 500",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.741,
+    "gate_reasons": [
+     "low type confidence (0.74)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-05T11:30:00+05:30"
+   }
+  },
+  "M12": {
+   "language": "pa",
+   "msg_type": "payment_query",
+   "trip_id": "T2",
+   "transcript": null,
+   "fields": {
+    "location": "Surat",
+    "person": "Sir",
+    "amount_inr": "money"
+   },
+   "match_conf": 1.0,
+   "action": {
+    "id": "A-548ee955",
+    "trip_id": "T2",
+    "message_id": "M12",
+    "type": "payment_followup",
+    "to_party_id": "P-PATIL",
+    "to_phone": "+919000000012",
+    "language": "pa",
+    "draft_text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ, Patil Onion Company ਜੀ.\n�੍ਰਿਪ T2 (ਟਰੱਕ MH41AK7788) ਦਾ ਬਕਾਇਆ 28000 INR (ਰੁਪਏ) ਹੈ, ਜੋ 27 Nov 2026 ਤੱਕ ਦੇਣਾ ਸੀ. ਇਹ ਭੁਗਤਾਨ 8 ਦਿਨ ਤੋਂ ਬਕਾਇਆ ਹੈ. ਕਿਰਪਾ ਕਰਕੇ ਜਲਦੀ ਭੁਗਤਾਨ ਕਰਨ ਦੀ ਮਿਹਰਬਾਨੀ ਕਰਿਓ. ਧੰਨਵਾਦ ਜੀ.\nਸ਼੍ਰੀ ਸਾਈ ਰੋਡਲਾਈਨਜ਼, ਨਾਸਿਕ",
+    "amount_inr": 28000.0,
+    "value_inr": 28000.0,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "M12",
+      "kind": "text",
+      "summary": "ਸਾਬ੍ਹ, ਸੂਰਤ ਵਾਲੇ ਟ੍ਰਿਪ ਦੇ ਪੈਸੇ ਆ ਗਏ ਕੀ? ਮੈਨੂੰ ਐਡਵਾਂਸ ਚਾਹੀਦਾ ਹੈ।",
+      "media_path": null
+     }
+    ],
+    "confidence": 1.0,
+    "gate_reasons": [],
+    "status": "pending_approval",
+    "created_at": "2026-12-05T12:10:00+05:30"
+   }
+  },
+  "M13": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T5",
+   "transcript": null,
+   "fields": {
+    "issue": "traffic jam",
+    "location": "Jalna"
+   },
+   "match_conf": 1.0,
+   "action": {
+    "id": "A-48f83ee8",
+    "trip_id": "T5",
+    "message_id": "M13",
+    "type": "consignee_warning",
+    "to_party_id": "P-VIDARBHA",
+    "to_phone": "+919000000024",
+    "language": "pa",
+    "draft_text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ, ਵਿਦਰਭ ਇਨਫਰਾ ਪ੍ਰੋਜੈਕਟਸ ਵੱਲੋਂ ਧਿਆਨ ਦਿਓ. ਸਟੀਲ ਰਾਡਾਂ ਨਾਲ ਲੱਦਿਆ ਟਰੱਕ MH12PQ3345 ਜਾਲਨਾ ਵਿਖੇ ਟ੍ਰੈਫਿਕ ਜਾਮ ਕਾਰਨ ਰੁਕਿਆ ਹੋਇਆ ਹੈ. ਨਵਾਂ ਅਨੁਮਾਨਿਤ ਪਹੁੰਚਣ ਦਾ ਸਮਾਂ 06 Dec, ਰਾਤ 08:00 PM ਹੈ. ਕਿਰਪਾ ਕਰਕੇ ਆਪਣੀ ਤਿਆਰੀ ਅਨੁਸਾਰ ਪ੍ਰਬੰਧ ਕਰੋ. ਧੰਨਵਾਦ.\nShree Sai Roadlines, Nashik",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "M13",
+      "kind": "text",
+      "summary": "Jalna ke aage 2 ghante se jam hai bhai, police ne road band kiya",
+      "media_path": null
+     },
+     {
+      "message_id": "M13",
+      "kind": "computed",
+      "summary": "ETA 2026-12-06T12:00 -> 2026-12-06T20:00, 8.0h late, penalty exposure INR 167",
+      "media_path": null
+     }
+    ],
+    "confidence": 1.0,
+    "gate_reasons": [],
+    "status": "pending_approval",
+    "created_at": "2026-12-05T13:00:00+05:30"
+   }
+  },
+  "M14": {
+   "language": "pa",
+   "msg_type": "arrival_unloading",
+   "trip_id": "T6",
+   "transcript": "ਸਾਬ, ਕਲ ਸਵੇਰ ਤੂ ਪਿਵੰਡੀ ਖੜਾ ਹਾ, ਹਾਲੀ ਮਾਲ ਖਾਲੀ ਨਹੀਂ ਹੋਇਆ।",
+   "fields": {
+    "person": "crew"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-f7eeecd8",
+    "trip_id": "T6",
+    "message_id": "M14",
+    "type": "detention_invoice",
+    "to_party_id": "P-DECCAN",
+    "to_phone": "+919000000013",
+    "language": "en",
+    "draft_text": "Dear Deccan Steel Pvt Ltd, truck MH12RS6677 arrived on 4 Dec 2026 at 08:00. After 12.0 free hours, 18.0 billable hours apply at 2400.0 INR per day (100.0 INR per hour), totalling 1800 INR. Kindly arrange payment at the earliest. Regards, Shree Sai Roadlines, Nashik",
+    "amount_inr": 1800.0,
+    "value_inr": 1800.0,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "M14",
+      "kind": "voice_note",
+      "summary": "ਸਾਬ, ਕਲ ਸਵੇਰ ਤੂ ਪਿਵੰਡੀ ਖੜਾ ਹਾ, ਹਾਲੀ ਮਾਲ ਖਾਲੀ ਨਹੀਂ ਹੋਇਆ।",
+      "media_path": "data/media/audio/M14.ogg"
+     },
+     {
+      "message_id": "M14",
+      "kind": "computed",
+      "summary": "waited 30.0h, free 12.0h, billable 18.0h x INR 2400.0/day",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.631,
+    "gate_reasons": [
+     "low type confidence (0.63)"
+    ],
+    "status": "superseded",
+    "created_at": "2026-12-05T14:00:00+05:30"
+   }
+  },
+  "M15": {
+   "language": "hi",
+   "msg_type": "arrival_unloading",
+   "trip_id": null,
+   "transcript": "गारी खड़ी है, माल अभी तक उतरा नहीं, क्या करें?",
+   "fields": {
+    "person": "Gary",
+    "cargo": "stuff"
+   },
+   "match_conf": 0.0,
+   "action": {
+    "id": "A-bf51703f",
+    "trip_id": null,
+    "message_id": "M15",
+    "type": "ask_human",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "Could not match this message to a trip.",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "M15",
+      "kind": "voice_note",
+      "summary": "गारी खड़ी है, माल अभी तक उतरा नहीं, क्या करें?",
+      "media_path": "data/media/audio/M15.ogg"
+     }
+    ],
+    "confidence": 0.0,
+    "gate_reasons": [
+     "no trip matched"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-05T15:10:00+05:30"
+   }
+  },
+  "M16": {
+   "language": "en",
+   "msg_type": "expense_receipt",
+   "trip_id": "T1",
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH15GH4521",
+    "amount_inr": 785.0,
+    "location": "Sendhwa"
+   },
+   "match_conf": 1.0,
+   "action": {
+    "id": "A-4bbb101a",
+    "trip_id": "T1",
+    "message_id": "M16",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "expense receipt @ Sendhwa, INR 785.0",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "M16",
+      "kind": "receipt",
+      "summary": "SENDHWA TOLL PLAZA NH-52\nVehicle: MH15GH4521\nClass: 3-Axle\nAmount: ₹785\nDate: 05/12/2026 16:02",
+      "media_path": "data/media/images/M16_toll_T1.jpg"
+     }
+    ],
+    "confidence": 0.602,
+    "gate_reasons": [
+     "low type confidence (0.60)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-05T16:20:00+05:30"
+   }
+  },
+  "M17": {
+   "language": "en",
+   "msg_type": "arrival_unloading",
+   "trip_id": "T6",
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH12RS6677",
+    "amount_inr": 6677.0
+   },
+   "match_conf": 1.0,
+   "action": {
+    "id": "A-a1b88eaa",
+    "trip_id": "T6",
+    "message_id": "M17",
+    "type": "detention_invoice",
+    "to_party_id": "P-DECCAN",
+    "to_phone": "+919000000013",
+    "language": "en",
+    "draft_text": "Dear Deccan Steel Pvt Ltd, truck MH12RS6677 arrived on 4 Dec 2026 at 08:00. Detention is 21.8 billable hours (free time 12.0 hours) at 2400 INR per day, totalling 2175 INR. Kindly arrange payment at the earliest. Regards, Shree Sai Roadlines, Nashik",
+    "amount_inr": 2175.0,
+    "value_inr": 2175.0,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "M17",
+      "kind": "text",
+      "summary": "Unloading of MH12RS6677 will start tomorrow morning only, no labour today.",
+      "media_path": null
+     },
+     {
+      "message_id": "M17",
+      "kind": "computed",
+      "summary": "waited 33.8h, free 12.0h, billable 21.8h x INR 2400.0/day",
+      "media_path": null
+     }
+    ],
+    "confidence": 1.0,
+    "gate_reasons": [],
+    "status": "pending_approval",
+    "created_at": "2026-12-05T17:45:00+05:30"
+   }
+  },
+  "M18": {
+   "language": "hinglish",
+   "msg_type": "other",
+   "trip_id": null,
+   "transcript": null,
+   "fields": {
+    "person": "Bhai"
+   },
+   "match_conf": 0.0,
+   "action": {
+    "id": "A-b14c1820",
+    "trip_id": null,
+    "message_id": "M18",
+    "type": "ask_human",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "Could not match this message to a trip.",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "M18",
+      "kind": "text",
+      "summary": "Bhai MH15 wali gaadi kahan hai? Kab tak aayegi?",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.0,
+    "gate_reasons": [
+     "no trip matched"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-05T18:30:00+05:30"
+   }
+  },
+  "S001": {
+   "language": "pa",
+   "msg_type": "status_update",
+   "trip_id": "T3",
+   "transcript": null,
+   "fields": {
+    "person": "Sir"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-cc299f32",
+    "trip_id": "T3",
+    "message_id": "S001",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S001",
+      "kind": "text",
+      "summary": "ਸਾਬ੍ਹ, ਧੂਲੇ ਲੰਘ ਗਏ ਹਾਂ, ਅੱਗੇ ਜਾ ਰਹੇ ਹਾਂ",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-06T06:11:00+05:30"
+   }
+  },
+  "S002": {
+   "language": "hi",
+   "msg_type": "status_update",
+   "trip_id": "T5",
+   "transcript": null,
+   "fields": {
+    "location": "Aurangabad",
+    "person": "we"
+   },
+   "match_conf": 1.0,
+   "action": {
+    "id": "A-bd55d49b",
+    "trip_id": "T5",
+    "message_id": "S002",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Aurangabad",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S002",
+      "kind": "text",
+      "summary": "औरंगाबाद पार कर लिया, आगे निकल गए हैं",
+      "media_path": null
+     }
+    ],
+    "confidence": 1.0,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-06T06:50:00+05:30"
+   }
+  },
+  "S003": {
+   "language": "hi",
+   "msg_type": "status_update",
+   "trip_id": "T2",
+   "transcript": null,
+   "fields": {
+    "location": "Lasalgaon",
+    "person": "brother"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-786f5280",
+    "trip_id": "T2",
+    "message_id": "S003",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Lasalgaon",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S003",
+      "kind": "text",
+      "summary": "Lasalgaon से निकल गए हैं भाई, सब ठीक है",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-06T07:23:00+05:30"
+   }
+  },
+  "S004": {
+   "language": "pa",
+   "msg_type": "status_update",
+   "trip_id": "T1",
+   "transcript": null,
+   "fields": {
+    "location": "Nasik"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-67f5e472",
+    "trip_id": "T1",
+    "message_id": "S004",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Nasik",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S004",
+      "kind": "text",
+      "summary": "ਨਾਸਿਕ ਤੋਂ ਨਿਕਲ ਪਏ ਹਾਂ, ਸਭ ਠੀਕ ਹੈ",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-06T07:33:00+05:30"
+   }
+  },
+  "S005": {
+   "language": "hi",
+   "msg_type": "status_update",
+   "trip_id": "T5",
+   "transcript": null,
+   "fields": {
+    "location": "Ahmednagar"
+   },
+   "match_conf": 1.0,
+   "action": {
+    "id": "A-1f6f61db",
+    "trip_id": "T5",
+    "message_id": "S005",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Ahmednagar",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S005",
+      "kind": "text",
+      "summary": "Ahmednagar पार कर लिया, आगे निकल गए हैं",
+      "media_path": null
+     }
+    ],
+    "confidence": 1.0,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-06T08:05:00+05:30"
+   }
+  },
+  "S006": {
+   "language": "pa",
+   "msg_type": "status_update",
+   "trip_id": "T1",
+   "transcript": null,
+   "fields": {
+    "person": "Sir",
+    "location": "Nasik"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-eaf6476e",
+    "trip_id": "T1",
+    "message_id": "S006",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Nasik",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S006",
+      "kind": "text",
+      "summary": "ਸਾਬ੍ਹ, ਨਾਸਿਕ ਲੰਘ ਗਏ ਹਾਂ, ਅੱਗੇ ਜਾ ਰਹੇ ਹਾਂ",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-06T08:30:00+05:30"
+   }
+  },
+  "S007": {
+   "language": "pa",
+   "msg_type": "status_update",
+   "trip_id": "T4",
+   "transcript": null,
+   "fields": {
+    "location": "Shirpur",
+    "person": "Sir"
+   },
+   "match_conf": 0.625,
+   "action": {
+    "id": "A-be6a6c3e",
+    "trip_id": "T4",
+    "message_id": "S007",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Shirpur",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S007",
+      "kind": "text",
+      "summary": "ਸਾਬ੍ਹ, ਸ਼ਿਰਪੁਰ ਲੰਘ ਗਏ ਹਾਂ, ਅੱਗੇ ਜਾ ਰਹੇ ਹਾਂ",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.625,
+    "gate_reasons": [
+     "low trip confidence (0.62)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-06T08:56:00+05:30"
+   }
+  },
+  "S008": {
+   "language": "pa",
+   "msg_type": "status_update",
+   "trip_id": "T5",
+   "transcript": null,
+   "fields": {
+    "person": "Sir",
+    "location": "Ahmedabad"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-081118c1",
+    "trip_id": "T5",
+    "message_id": "S008",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Ahmedabad",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S008",
+      "kind": "text",
+      "summary": "ਸਾਬ੍ਹ, ਅਹਿਮਦਨਗਰ ਲੰਘ ਗਏ ਹਾਂ, ਅੱਗੇ ਜਾ ਰਹੇ ਹਾਂ",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-06T09:26:00+05:30"
+   }
+  },
+  "S009": {
+   "language": "hi",
+   "msg_type": "status_update",
+   "trip_id": "T1",
+   "transcript": null,
+   "fields": {
+    "location": "Nashik"
+   },
+   "match_conf": 0.925,
+   "action": {
+    "id": "A-aec4a36f",
+    "trip_id": "T1",
+    "message_id": "S009",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Nashik",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S009",
+      "kind": "text",
+      "summary": "नाशिक पार कर लिया, आगे निकल गए हैं",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.925,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-06T10:04:00+05:30"
+   }
+  },
+  "S010": {
+   "language": "en",
+   "msg_type": "status_update",
+   "trip_id": "T6",
+   "transcript": null,
+   "fields": {
+    "location": "Panvel"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-d0b4f75f",
+    "trip_id": "T6",
+    "message_id": "S010",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Panvel",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S010",
+      "kind": "text",
+      "summary": "Left Panvel just now, moving ahead",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-06T10:40:00+05:30"
+   }
+  },
+  "S011": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T3",
+   "transcript": null,
+   "fields": {
+    "location": "Malegaon"
+   },
+   "match_conf": 0.925,
+   "action": {
+    "id": "A-03ed5d8d",
+    "trip_id": "T3",
+    "message_id": "S011",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Malegaon",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S011",
+      "kind": "text",
+      "summary": "Bhai Malegaon cross kar liya, aage nikal gaye hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.925,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-06T11:02:00+05:30"
+   }
+  },
+  "S012": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T1",
+   "transcript": null,
+   "fields": {
+    "location": "Shirpur"
+   },
+   "match_conf": 1.0,
+   "action": {
+    "id": "A-7ca4b6ce",
+    "trip_id": "T1",
+    "message_id": "S012",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Shirpur",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S012",
+      "kind": "text",
+      "summary": "Shirpur se nikal gaye bhai, sab theek hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 1.0,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-06T11:37:00+05:30"
+   }
+  },
+  "S013": {
+   "language": "hi",
+   "msg_type": "status_update",
+   "trip_id": "T3",
+   "transcript": null,
+   "fields": {
+    "location": "Maleganj",
+    "person": "brother"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-a0cc85e6",
+    "trip_id": "T3",
+    "message_id": "S013",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Maleganj",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S013",
+      "kind": "text",
+      "summary": "मालेगांव से निकल गए हैं भाई, सब ठीक है",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-06T11:54:00+05:30"
+   }
+  },
+  "S014": {
+   "language": "pa",
+   "msg_type": "status_update",
+   "trip_id": "T3",
+   "transcript": null,
+   "fields": {
+    "person": "We"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-fd425da7",
+    "trip_id": "T3",
+    "message_id": "S014",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S014",
+      "kind": "text",
+      "summary": "ਧੂਲੇ ਤੋਂ ਨਿਕਲ ਪਏ ਹਾਂ, ਸਭ ਠੀਕ ਹੈ",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-06T12:03:00+05:30"
+   }
+  },
+  "S015": {
+   "language": "hi",
+   "msg_type": "status_update",
+   "trip_id": "T6",
+   "transcript": null,
+   "fields": {
+    "location": "Panvel",
+    "person": "brother"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-9704ce44",
+    "trip_id": "T6",
+    "message_id": "S015",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Panvel",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S015",
+      "kind": "text",
+      "summary": "Panvel से निकल गए हैं भाई, सब ठीक है",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-06T12:32:00+05:30"
+   }
+  },
+  "S016": {
+   "language": "en",
+   "msg_type": "status_update",
+   "trip_id": "T5",
+   "transcript": null,
+   "fields": {
+    "location": "Jalna"
+   },
+   "match_conf": 1.0,
+   "action": {
+    "id": "A-527df33a",
+    "trip_id": "T5",
+    "message_id": "S016",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Jalna",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S016",
+      "kind": "text",
+      "summary": "Left Jalna just now, moving ahead",
+      "media_path": null
+     }
+    ],
+    "confidence": 1.0,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-06T12:43:00+05:30"
+   }
+  },
+  "S017": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T1",
+   "transcript": null,
+   "fields": {
+    "location": "Shirpur"
+   },
+   "match_conf": 1.0,
+   "action": {
+    "id": "A-05a1458e",
+    "trip_id": "T1",
+    "message_id": "S017",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Shirpur",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S017",
+      "kind": "text",
+      "summary": "Bhai Shirpur cross kar liya, aage nikal gaye hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 1.0,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-06T12:53:00+05:30"
+   }
+  },
+  "S018": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T6",
+   "transcript": null,
+   "fields": {
+    "location": "Panvel"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-27e60f0f",
+    "trip_id": "T6",
+    "message_id": "S018",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Panvel",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S018",
+      "kind": "text",
+      "summary": "Panvel se nikal gaye bhai, sab theek hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-06T13:24:00+05:30"
+   }
+  },
+  "S019": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T6",
+   "transcript": null,
+   "fields": {
+    "location": "Lonavala"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-dad30861",
+    "trip_id": "T6",
+    "message_id": "S019",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Lonavala",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S019",
+      "kind": "text",
+      "summary": "Lonavala se nikal gaye bhai, sab theek hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-06T13:53:00+05:30"
+   }
+  },
+  "S020": {
+   "language": "hi",
+   "msg_type": "status_update",
+   "trip_id": "T2",
+   "transcript": null,
+   "fields": {
+    "location": "Nashik"
+   },
+   "match_conf": 0.625,
+   "action": {
+    "id": "A-6d890c7c",
+    "trip_id": "T2",
+    "message_id": "S020",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Nashik",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S020",
+      "kind": "text",
+      "summary": "नाशिक पार कर लिया, आगे निकल गए हैं",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.625,
+    "gate_reasons": [
+     "low trip confidence (0.62)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-06T14:13:00+05:30"
+   }
+  },
+  "S021": {
+   "language": "pa",
+   "msg_type": "status_update",
+   "trip_id": "T3",
+   "transcript": null,
+   "fields": {
+    "location": "Malagaon"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-386c6512",
+    "trip_id": "T3",
+    "message_id": "S021",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Malagaon",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S021",
+      "kind": "text",
+      "summary": "ਮਾਲੇਗਾਓਂ ਤੋਂ ਨਿਕਲ ਪਏ ਹਾਂ, ਸਭ ਠੀਕ ਹੈ",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-06T14:45:00+05:30"
+   }
+  },
+  "S022": {
+   "language": "hi",
+   "msg_type": "status_update",
+   "trip_id": "T4",
+   "transcript": null,
+   "fields": {
+    "location": "Maleganj",
+    "person": "brother"
+   },
+   "match_conf": 0.525,
+   "action": {
+    "id": "A-142a25a3",
+    "trip_id": "T4",
+    "message_id": "S022",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Maleganj",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S022",
+      "kind": "text",
+      "summary": "मालेगांव से निकल गए हैं भाई, सब ठीक है",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.525,
+    "gate_reasons": [
+     "low trip confidence (0.53)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-06T15:17:00+05:30"
+   }
+  },
+  "S023": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T5",
+   "transcript": null,
+   "fields": {
+    "location": "Ahmednagar"
+   },
+   "match_conf": 1.0,
+   "action": {
+    "id": "A-b045aa06",
+    "trip_id": "T5",
+    "message_id": "S023",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Ahmednagar",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S023",
+      "kind": "text",
+      "summary": "Ahmednagar se nikal gaye bhai, sab theek hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 1.0,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-06T15:41:00+05:30"
+   }
+  },
+  "S024": {
+   "language": "en",
+   "msg_type": "status_update",
+   "trip_id": "T6",
+   "transcript": null,
+   "fields": {
+    "location": "Panvel"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-c2ec0715",
+    "trip_id": "T6",
+    "message_id": "S024",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Panvel",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S024",
+      "kind": "text",
+      "summary": "Left Panvel just now, moving ahead",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-06T16:02:00+05:30"
+   }
+  },
+  "S025": {
+   "language": "hi",
+   "msg_type": "status_update",
+   "trip_id": "T2",
+   "transcript": null,
+   "fields": {
+    "location": "Lasalgaon"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-d9bed731",
+    "trip_id": "T2",
+    "message_id": "S025",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Lasalgaon",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S025",
+      "kind": "text",
+      "summary": "Lasalgaon पार कर लिया, आगे निकल गए हैं",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-06T16:23:00+05:30"
+   }
+  },
+  "S026": {
+   "language": "pa",
+   "msg_type": "status_update",
+   "trip_id": "T6",
+   "transcript": null,
+   "fields": {
+    "location": "Lonavala"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-7f8ef839",
+    "trip_id": "T6",
+    "message_id": "S026",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Lonavala",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S026",
+      "kind": "text",
+      "summary": "ਲੋਨਾਵਲਾ ਤੋਂ ਨਿਕਲ ਪਏ ਹਾਂ, ਸਭ ਠੀਕ ਹੈ",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-06T16:41:00+05:30"
+   }
+  },
+  "S027": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T3",
+   "transcript": null,
+   "fields": {
+    "location": "Malegaon"
+   },
+   "match_conf": 0.925,
+   "action": {
+    "id": "A-88d57f1e",
+    "trip_id": "T3",
+    "message_id": "S027",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Malegaon",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S027",
+      "kind": "text",
+      "summary": "Bhai Malegaon cross kar liya, aage nikal gaye hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.925,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-06T17:14:00+05:30"
+   }
+  },
+  "S028": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T5",
+   "transcript": null,
+   "fields": {
+    "location": "Jalna"
+   },
+   "match_conf": 1.0,
+   "action": {
+    "id": "A-8920d473",
+    "trip_id": "T5",
+    "message_id": "S028",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Jalna",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S028",
+      "kind": "text",
+      "summary": "Jalna se nikal gaye bhai, sab theek hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 1.0,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-06T17:29:00+05:30"
+   }
+  },
+  "S029": {
+   "language": "hi",
+   "msg_type": "status_update",
+   "trip_id": "T6",
+   "transcript": null,
+   "fields": {
+    "location": "Panvel",
+    "person": "brother"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-62e41db4",
+    "trip_id": "T6",
+    "message_id": "S029",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Panvel",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S029",
+      "kind": "text",
+      "summary": "Panvel से निकल गए हैं भाई, सब ठीक है",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-06T18:01:00+05:30"
+   }
+  },
+  "S030": {
+   "language": "en",
+   "msg_type": "status_update",
+   "trip_id": "T4",
+   "transcript": null,
+   "fields": {
+    "location": "Malegaon"
+   },
+   "match_conf": 0.625,
+   "action": {
+    "id": "A-b5ce2258",
+    "trip_id": "T4",
+    "message_id": "S030",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Malegaon",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S030",
+      "kind": "text",
+      "summary": "Left Malegaon just now, moving ahead",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.625,
+    "gate_reasons": [
+     "low trip confidence (0.62)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-06T18:33:00+05:30"
+   }
+  },
+  "S031": {
+   "language": "pa",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T1",
+   "transcript": null,
+   "fields": {
+    "issue": "brake failure",
+    "location": "Nasik",
+    "person": "mechanic"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-d7350334",
+    "trip_id": "T1",
+    "message_id": "S031",
+    "type": "consignee_warning",
+    "to_party_id": "P-SHARMA",
+    "to_phone": "+919000000021",
+    "language": "hi",
+    "draft_text": "नमस्ते शर्मा ट्रेडर्स जी, आपका प्याज़ का माल लदा ट्रक MH15GH4521 नासिक में ब्रेक खराबी के कारण देरी से चल रहा है। संशोधित अनुमानित पहुँच: 06 Dec, शाम 06:00 बजे। कृपया इस संशोधित समय का ध्यान रखें। सादर धन्यवाद, श्री साई रोडलाइन्स, नासिक",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S031",
+      "kind": "text",
+      "summary": "ਨਾਸਿਕ ਕੋਲ ਬ੍ਰੇਕ ਫੇਲ ਹੋ ਗਈ ਹੈ, ਮਿਸਤਰੀ ਸੱਦਿਆ ਹੈ",
+      "media_path": null
+     },
+     {
+      "message_id": "S031",
+      "kind": "computed",
+      "summary": "ETA 2026-12-06T10:00 -> 2026-12-06T18:00, 8.0h late, penalty exposure INR 0",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "pending_approval",
+    "created_at": "2026-12-06T19:08:00+05:30"
+   }
+  },
+  "S032": {
+   "language": "hi",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T2",
+   "transcript": null,
+   "fields": {},
+   "match_conf": 0.525,
+   "action": {
+    "id": "A-0da88d7c",
+    "trip_id": "T2",
+    "message_id": "S032",
+    "type": "consignee_warning",
+    "to_party_id": "P-KHAN",
+    "to_phone": "+919000000022",
+    "language": "hi",
+    "draft_text": "प्रिय खान ब्रदर्स,\nनमस्कार। श्री साई रोडलाइंस, नासिक की ओर से सूचित किया जाता है कि प्याज़ लदे ट्रक MH41AK7788 में वाहन खराबी (ब्रेकडाउन) हो गई है। संशोधित अनुमानित पहुँच समय 26 Oct, शाम 04:00 PM है। असुविधा के लिए खेद है।\nधन्यवाद,\nश्री साई रोडलाइंस, नासिक",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S032",
+      "kind": "text",
+      "summary": "नाशिक के आगे 3 घंटे से जाम है, पुलिस ने रोड बंद किया",
+      "media_path": null
+     },
+     {
+      "message_id": "S032",
+      "kind": "computed",
+      "summary": "ETA 2026-10-26T08:00 -> 2026-10-26T16:00, 8.0h late, penalty exposure INR 0",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.525,
+    "gate_reasons": [
+     "low trip confidence (0.53)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-06T19:18:00+05:30"
+   }
+  },
+  "S033": {
+   "language": "hi",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T1",
+   "transcript": null,
+   "fields": {},
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-6e73b500",
+    "trip_id": "T1",
+    "message_id": "S033",
+    "type": "consignee_warning",
+    "to_party_id": "P-SHARMA",
+    "to_phone": "+919000000021",
+    "language": "hi",
+    "draft_text": "नमस्कार, Sharma Traders जी। आपका प्याज़ का माल ले जा रहा ट्रक MH15GH4521 वाहन खराब होने (breakdown) के कारण रास्ते में रुका है। नया अनुमानित समय (ETA): 06 Dec 06:00 PM। असुविधा के लिए खेद है। धन्यवाद।\n— Shree Sai Roadlines, Nashik",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S033",
+      "kind": "text",
+      "summary": "मालेगांव के आगे 3 घंटे से जाम है, पुलिस ने रोड बंद किया",
+      "media_path": null
+     },
+     {
+      "message_id": "S033",
+      "kind": "computed",
+      "summary": "ETA 2026-12-06T10:00 -> 2026-12-06T18:00, 8.0h late, penalty exposure INR 0",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "pending_approval",
+    "created_at": "2026-12-06T19:31:00+05:30"
+   }
+  },
+  "S034": {
+   "language": "hi",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T3",
+   "transcript": null,
+   "fields": {
+    "issue": "brake failure",
+    "location": "Malegana",
+    "person": "mechanic"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-372f6776",
+    "trip_id": "T3",
+    "message_id": "S034",
+    "type": "consignee_warning",
+    "to_party_id": "P-MAHAJAN",
+    "to_phone": "+919000000023",
+    "language": "pa",
+    "draft_text": "ਸਤਿਕਾਰਯੋਗ ਮਹਾਜਨ ਕੋਲਡ ਸਟੋਰੇਜ,\nਸੂਚਿਤ ਕੀਤਾ ਜਾਂਦਾ ਹੈ ਕਿ ਅਨਾਰ ਲੈ ਕੇ ਜਾ ਰਹੇ ਟਰੱਕ MH15JK9034 ਨਾਲ ਬ੍ਰੇਕ ਫੇਲ੍ਹ ਹੋਣ ਕਾਰਨ ਮਾਲੇਗਾਨਾ ਵਿਖੇ ਦੇਰੀ ਹੋਈ ਹੈ. ਨਵਾਂ ਅਨੁਮਾਨਿਤ ਪਹੁੰਚਣ ਦਾ ਸਮਾਂ 06 Dec 02:00 AM ਹੈ.\nਕਿਰਪਾ ਕਰਕੇ ਇਸ ਅਨੁਸਾਰ ਤਿਆਰੀ ਰੱਖੋ.\nਧੰਨਵਾਦ,\nShree Sai Roadlines, Nashik",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S034",
+      "kind": "text",
+      "summary": "मालेगांव के पास ब्रेक फेल हो गया है, मिस्त्री बुलाया है",
+      "media_path": null
+     },
+     {
+      "message_id": "S034",
+      "kind": "computed",
+      "summary": "ETA 2026-12-05T18:00 -> 2026-12-06T02:00, 8.0h late, penalty exposure INR 0",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.817,
+    "gate_reasons": [],
+    "status": "pending_approval",
+    "created_at": "2026-12-06T20:02:00+05:30"
+   }
+  },
+  "S035": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T2",
+   "transcript": null,
+   "fields": {
+    "issue": "traffic jam",
+    "location": "Nashik"
+   },
+   "match_conf": 0.625,
+   "action": {
+    "id": "A-99ac989c",
+    "trip_id": "T2",
+    "message_id": "S035",
+    "type": "consignee_warning",
+    "to_party_id": "P-KHAN",
+    "to_phone": "+919000000022",
+    "language": "hi",
+    "draft_text": "नमस्ते, खान ब्रदर्स जी। शार्दुल... नहीं, सूचना यह है कि ट्रक MH41AK7788 में लदा प्याज़ (onion) नासिक में ट्रैफिक जाम के कारण रुका हुआ है। अनुमानित नया ETA 26 Oct, 04:00 PM है। असुविधा के लिए खेद है। धन्यवाद।\n- श्री साई रोडलाइन्स, नासिक",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S035",
+      "kind": "text",
+      "summary": "Nashik ke aage 3 ghante se jam hai bhai, police ne road band kiya",
+      "media_path": null
+     },
+     {
+      "message_id": "S035",
+      "kind": "computed",
+      "summary": "ETA 2026-10-26T08:00 -> 2026-10-26T16:00, 8.0h late, penalty exposure INR 0",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.625,
+    "gate_reasons": [
+     "low trip confidence (0.62)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-06T20:32:00+05:30"
+   }
+  },
+  "S036": {
+   "language": "hi",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T4",
+   "transcript": null,
+   "fields": {
+    "issue": "tyre puncture",
+    "location": "Malegaon"
+   },
+   "match_conf": 0.625,
+   "action": {
+    "id": "A-dc47715d",
+    "trip_id": "T4",
+    "message_id": "S036",
+    "type": "consignee_warning",
+    "to_party_id": "P-SHARMA",
+    "to_phone": "+919000000021",
+    "language": "hi",
+    "draft_text": "नमस्ते शर्मा ट्रेडर्स जी, हम श्री साई रोडलाइन्स, नाशिक से बोल रहे हैं। आपका सोयाबीन लेकर आ रहा ट्रक MH15EF2210 मालेगांव में टायर पंक्चर होने के कारण रुका है। नया अनुमानित पहुंच समय 05 Dec, 04:00 AM है। असुविधा के लिए खेद है। सहयोग के लिए धन्यवाद।\n— श्री साई रोडलाइन्स, नाशिक",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S036",
+      "kind": "text",
+      "summary": "मालेगांव के पास पंक्चर हो गया, टायर बदल रहे हैं",
+      "media_path": null
+     },
+     {
+      "message_id": "S036",
+      "kind": "computed",
+      "summary": "ETA 2026-12-04T20:00 -> 2026-12-05T04:00, 8.0h late, penalty exposure INR 0",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.625,
+    "gate_reasons": [
+     "low trip confidence (0.62)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-06T21:08:00+05:30"
+   }
+  },
+  "S037": {
+   "language": "en",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T4",
+   "transcript": null,
+   "fields": {
+    "issue": "Brake failure",
+    "location": "Dhule",
+    "person": "mechanic"
+   },
+   "match_conf": 0.625,
+   "action": {
+    "id": "A-00657e5c",
+    "trip_id": "T4",
+    "message_id": "S037",
+    "type": "consignee_warning",
+    "to_party_id": "P-SHARMA",
+    "to_phone": "+919000000021",
+    "language": "hi",
+    "draft_text": "आदरणीय Sharma Traders,\nआपकी गाड़ी MH15EF2210 (सोयाबीन) में ब्रेक फेल्योर की समस्या आ गई है। वाहन इस समय Dhule में है। नया अनुमानित पहुँचने का समय 05 Dec, सुबह 04:00 AM है। कृपया इसे ध्यान में रखें।\nधन्यवाद,\nShree Sai Roadlines, Nashik",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S037",
+      "kind": "text",
+      "summary": "Brake failure near Dhule, mechanic called",
+      "media_path": null
+     },
+     {
+      "message_id": "S037",
+      "kind": "computed",
+      "summary": "ETA 2026-12-04T20:00 -> 2026-12-05T04:00, 8.0h late, penalty exposure INR 0",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.589,
+    "gate_reasons": [
+     "low type confidence (0.59)",
+     "low trip confidence (0.62)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-06T21:24:00+05:30"
+   }
+  },
+  "S038": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T1",
+   "transcript": null,
+   "fields": {
+    "issue": "tyre puncture",
+    "location": "Dhule"
+   },
+   "match_conf": 0.925,
+   "action": {
+    "id": "A-07ede102",
+    "trip_id": "T1",
+    "message_id": "S038",
+    "type": "consignee_warning",
+    "to_party_id": "P-SHARMA",
+    "to_phone": "+919000000021",
+    "language": "hi",
+    "draft_text": "नमस्ते शर्मा ट्रेडर्स जी,\nश्री साई रोडलाइन्स, नाशिक की ओर से सूचना है कि ट्रक MH15GH4521 (प्याज) का टायर पंक्चर होने के कारण वह धूले में रुका है। संशोधित अनुमानित पहुंच समय 06 Dec, 06:00 PM है। कृपया इसी अनुसार व्यवस्था रखें। धन्यवाद।\nश्री साई रोडलाइन्स, नाशिक",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S038",
+      "kind": "text",
+      "summary": "Dhule ke paas puncture ho gaya, tyre badal rahe hai",
+      "media_path": null
+     },
+     {
+      "message_id": "S038",
+      "kind": "computed",
+      "summary": "ETA 2026-12-06T10:00 -> 2026-12-06T18:00, 8.0h late, penalty exposure INR 0",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.665,
+    "gate_reasons": [
+     "low type confidence (0.67)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-06T21:41:00+05:30"
+   }
+  },
+  "S039": {
+   "language": "hi",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T5",
+   "transcript": null,
+   "fields": {},
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-cd857920",
+    "trip_id": "T5",
+    "message_id": "S039",
+    "type": "consignee_warning",
+    "to_party_id": "P-VIDARBHA",
+    "to_phone": "+919000000024",
+    "language": "pa",
+    "draft_text": "ਸਤਿਕਾਰਯੋਗ Vidarbha Infra Projects ਜੀ,\nਤੁਹਾਡੇ ਸਟੀਲ ਰਾਡਾਂ ਨਾਲ ਲੱਦਾ ਟਰੱਕ MH12PQ3345 ਰਸਤੇ ਵਿੱਚ ਖ਼ਰਾਬ ਹੋ ਗਿਆ ਹੈ. ਨਵਾਂ ਅਨੁਮਾਨਿਤ ਪਹੁੰਚਣ ਦਾ ਸਮਾਂ 06 Dec, 08:00 PM ਹੈ. ਕਿਰਪਾ ਕਰਕੇ ਇਸ ਅਨੁਸਾਰ ਤਿਆਰੀ ਰੱਖੋ.\nਧੰਨਵਾਦ,\nShree Sai Roadlines, Nashik",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S039",
+      "kind": "text",
+      "summary": "Ahmednagar के आगे 3 घंटे से जाम है, पुलिस ने रोड बंद किया",
+      "media_path": null
+     },
+     {
+      "message_id": "S039",
+      "kind": "computed",
+      "summary": "ETA 2026-12-06T12:00 -> 2026-12-06T20:00, 8.0h late, penalty exposure INR 167",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "pending_approval",
+    "created_at": "2026-12-06T22:11:00+05:30"
+   }
+  },
+  "S040": {
+   "language": "hi",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T2",
+   "transcript": null,
+   "fields": {
+    "issue": "tyre puncture",
+    "location": "Saputara"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-255e1aef",
+    "trip_id": "T2",
+    "message_id": "S040",
+    "type": "consignee_warning",
+    "to_party_id": "P-KHAN",
+    "to_phone": "+919000000022",
+    "language": "hi",
+    "draft_text": "आदरणीय खान ब्रदर्स,\nहमारा ट्रक MH41AK7788 (प्याज़) सापुतारा के पास टायर पंक्चर होने के कारण रुका है। संशोधित अनुमानित पहुँच 26 Oct, शाम 04:00 PM है।\nधन्यवाद,\nश्री साई रोडलाइन्स, नाशिक",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S040",
+      "kind": "text",
+      "summary": "Saputara के पास पंक्चर हो गया, टायर बदल रहे हैं",
+      "media_path": null
+     },
+     {
+      "message_id": "S040",
+      "kind": "computed",
+      "summary": "ETA 2026-10-26T08:00 -> 2026-10-26T16:00, 8.0h late, penalty exposure INR 0",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "pending_approval",
+    "created_at": "2026-12-06T22:23:00+05:30"
+   }
+  },
+  "S041": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T6",
+   "transcript": null,
+   "fields": {
+    "issue": "brake failure",
+    "location": "Panvel"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-8e1cb45e",
+    "trip_id": "T6",
+    "message_id": "S041",
+    "type": "consignee_warning",
+    "to_party_id": "P-BHIWANDI",
+    "to_phone": "+919000000025",
+    "language": "en",
+    "draft_text": "Dear Bhiwandi Warehousing, this is to inform you that truck MH12RS6677, carrying steel coils, is stopped at Panvel due to a brake failure. The revised ETA is 04 Dec, 04:00 PM. We regret the inconvenience and will keep you updated. Regards, Shree Sai Roadlines, Nashik",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S041",
+      "kind": "text",
+      "summary": "Panvel ke paas brake fail ho gaya bhai, mistri bulaya hai",
+      "media_path": null
+     },
+     {
+      "message_id": "S041",
+      "kind": "computed",
+      "summary": "ETA 2026-12-04T08:00 -> 2026-12-04T16:00, 8.0h late, penalty exposure INR 167",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.672,
+    "gate_reasons": [
+     "low type confidence (0.67)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-06T22:52:00+05:30"
+   }
+  },
+  "S042": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T2",
+   "transcript": null,
+   "fields": {
+    "issue": "brake failure",
+    "location": "Saputara"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-e5e1e2ae",
+    "trip_id": "T2",
+    "message_id": "S042",
+    "type": "consignee_warning",
+    "to_party_id": "P-KHAN",
+    "to_phone": "+919000000022",
+    "language": "hi",
+    "draft_text": "आदरणीय खान ब्रदर्स, नमस्कार। Shree Sai Roadlines, Nashik की ओर से सूचित किया जाता है कि ट्रक MH41AK7788 में प्याज (onion) का माल है, जो सापुतारा में ब्रेक फेल्योर की समस्या से प्रभावित है। संशोधित अनुमानित पहुँच 26 Oct, 04:00 PM है। कृपया इस स्थिति पर ध्यान दें। धन्यवाद। — Shree Sai Roadlines, Nashik",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S042",
+      "kind": "text",
+      "summary": "Saputara ke paas brake fail ho gaya bhai, mistri bulaya hai",
+      "media_path": null
+     },
+     {
+      "message_id": "S042",
+      "kind": "computed",
+      "summary": "ETA 2026-10-26T08:00 -> 2026-10-26T16:00, 8.0h late, penalty exposure INR 0",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.692,
+    "gate_reasons": [
+     "low type confidence (0.69)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-06T23:11:00+05:30"
+   }
+  },
+  "S043": {
+   "language": "en",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T2",
+   "transcript": null,
+   "fields": {
+    "issue": "Brake failure",
+    "location": "Saputara",
+    "person": "mechanic"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-0e69dac4",
+    "trip_id": "T2",
+    "message_id": "S043",
+    "type": "consignee_warning",
+    "to_party_id": "P-KHAN",
+    "to_phone": "+919000000022",
+    "language": "hi",
+    "draft_text": "आदरणीय Khan Brothers,\nनमस्कार। हमारा ट्रक MH41AK7788, जिसमें प्याज़ लदा है, इस समय Saputara में है। ब्रेक फेल होने (Brake failure) की समस्या के कारण गाड़ी में देरी हुई है। संशोधित अनुमानित पहुँच 26 Oct 04:00 PM है। कृपया इसकी जानकारी रखें। धन्यवाद।\nShree Sai Roadlines, Nashik",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S043",
+      "kind": "text",
+      "summary": "Brake failure near Saputara, mechanic called",
+      "media_path": null
+     },
+     {
+      "message_id": "S043",
+      "kind": "computed",
+      "summary": "ETA 2026-10-26T08:00 -> 2026-10-26T16:00, 8.0h late, penalty exposure INR 0",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.57,
+    "gate_reasons": [
+     "low type confidence (0.57)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-06T23:30:00+05:30"
+   }
+  },
+  "S044": {
+   "language": "en",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T5",
+   "transcript": null,
+   "fields": {},
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-48c23169",
+    "trip_id": "T5",
+    "message_id": "S044",
+    "type": "consignee_warning",
+    "to_party_id": "P-VIDARBHA",
+    "to_phone": "+919000000024",
+    "language": "pa",
+    "draft_text": "ਸਤਿਕਾਰਯੋਗ Vidarbha Infra Projects ਜੀ,\nਤੁਹਾਡੇ ਸਟੀਲ ਰਾਡਾਂ ਨਾਲ ਲੱਦਾ ਟਰੱਕ MH12PQ3345 ਰਸਤੇ ਵਿੱਚ ਖ਼ਰਾਬ ਹੋ ਗਿਆ ਹੈ. ਨਵਾਂ ਅਨੁਮਾਨਿਤ ਪਹੁੰਚਣ ਦਾ ਸਮਾਂ 06 Dec, 08:00 PM ਹੈ. ਕਿਰਪਾ ਕਰਕੇ ਇਸ ਅਨੁਸਾਰ ਤਿਆਰੀ ਰੱਖੋ.\nਧੰਨਵਾਦ,\nShree Sai Roadlines, Nashik",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S044",
+      "kind": "text",
+      "summary": "Stuck in a traffic jam ahead of Aurangabad for 3 hours, police blocked the road",
+      "media_path": null
+     },
+     {
+      "message_id": "S044",
+      "kind": "computed",
+      "summary": "ETA 2026-12-06T12:00 -> 2026-12-06T20:00, 8.0h late, penalty exposure INR 167",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "pending_approval",
+    "created_at": "2026-12-06T23:38:00+05:30"
+   }
+  },
+  "S045": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T1",
+   "transcript": null,
+   "fields": {
+    "issue": "tyre puncture",
+    "location": "Shirpur"
+   },
+   "match_conf": 1.0,
+   "action": {
+    "id": "A-6657ee3e",
+    "trip_id": "T1",
+    "message_id": "S045",
+    "type": "consignee_warning",
+    "to_party_id": "P-SHARMA",
+    "to_phone": "+919000000021",
+    "language": "hi",
+    "draft_text": "नमस्ते, शर्मा ट्रेडर्स जी। आपके प्याज़ से भरे ट्रक MH15GH4521 का टायर पंचर होने के कारण यह वाहन इस समय शिरपुर में रुका है। नया अनुमानित पहुँचने का समय 06 Dec, शाम 06:00 PM है। कृपया इसी अनुसार व्यवस्था रखें। धन्यवाद।\n— श्री साई रोडलाइन्स, नाशिक",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S045",
+      "kind": "text",
+      "summary": "Shirpur ke paas puncture ho gaya, tyre badal rahe hai",
+      "media_path": null
+     },
+     {
+      "message_id": "S045",
+      "kind": "computed",
+      "summary": "ETA 2026-12-06T10:00 -> 2026-12-06T18:00, 8.0h late, penalty exposure INR 0",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.713,
+    "gate_reasons": [
+     "low type confidence (0.71)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-06T23:57:00+05:30"
+   }
+  },
+  "S046": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T6",
+   "transcript": null,
+   "fields": {
+    "issue": "traffic jam",
+    "location": "Panvel"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-2dc3127a",
+    "trip_id": "T6",
+    "message_id": "S046",
+    "type": "consignee_warning",
+    "to_party_id": "P-BHIWANDI",
+    "to_phone": "+919000000025",
+    "language": "en",
+    "draft_text": "Dear Bhiwandi Warehousing, this is Shree Sai Roadlines, Nashik. Truck MH12RS6677 carrying steel coils is delayed by a traffic jam at Panvel. The revised ETA is 04 Dec, 04:00 PM. We apologise for the inconvenience. Regards, Shree Sai Roadlines, Nashik",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S046",
+      "kind": "text",
+      "summary": "Panvel ke aage 3 ghante se jam hai bhai, police ne road band kiya",
+      "media_path": null
+     },
+     {
+      "message_id": "S046",
+      "kind": "computed",
+      "summary": "ETA 2026-12-04T08:00 -> 2026-12-04T16:00, 8.0h late, penalty exposure INR 167",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "pending_approval",
+    "created_at": "2026-12-07T00:26:00+05:30"
+   }
+  },
+  "S047": {
+   "language": "hi",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T3",
+   "transcript": null,
+   "fields": {
+    "issue": "brake failure",
+    "location": "Malegana",
+    "person": "mechanic"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-645b46b9",
+    "trip_id": "T3",
+    "message_id": "S047",
+    "type": "consignee_warning",
+    "to_party_id": "P-MAHAJAN",
+    "to_phone": "+919000000023",
+    "language": "pa",
+    "draft_text": "ਸਤਿਕਾਰਯੋਗ ਮਹਾਜਨ ਕੋਲਡ ਸਟੋਰੇਜ,\nਸੂਚਿਤ ਕੀਤਾ ਜਾਂਦਾ ਹੈ ਕਿ ਅਨਾਰ ਲੈ ਕੇ ਜਾ ਰਹੇ ਟਰੱਕ MH15JK9034 ਨਾਲ ਬ੍ਰੇਕ ਫੇਲ੍ਹ ਹੋਣ ਕਾਰਨ ਮਾਲੇਗਾਨਾ ਵਿਖੇ ਦੇਰੀ ਹੋਈ ਹੈ. ਨਵਾਂ ਅਨੁਮਾਨਿਤ ਪਹੁੰਚਣ ਦਾ ਸਮਾਂ 06 Dec 02:00 AM ਹੈ.\nਕਿਰਪਾ ਕਰਕੇ ਇਸ ਅਨੁਸਾਰ ਤਿਆਰੀ ਰੱਖੋ.\nਧੰਨਵਾਦ,\nShree Sai Roadlines, Nashik",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S047",
+      "kind": "text",
+      "summary": "मालेगांव के पास ब्रेक फेल हो गया है, मिस्त्री बुलाया है",
+      "media_path": null
+     },
+     {
+      "message_id": "S047",
+      "kind": "computed",
+      "summary": "ETA 2026-12-05T18:00 -> 2026-12-06T02:00, 8.0h late, penalty exposure INR 0",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.817,
+    "gate_reasons": [],
+    "status": "pending_approval",
+    "created_at": "2026-12-07T00:47:00+05:30"
+   }
+  },
+  "S048": {
+   "language": "pa",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T4",
+   "transcript": null,
+   "fields": {
+    "person": "mechanic"
+   },
+   "match_conf": 0.525,
+   "action": {
+    "id": "A-b682f142",
+    "trip_id": "T4",
+    "message_id": "S048",
+    "type": "consignee_warning",
+    "to_party_id": "P-SHARMA",
+    "to_phone": "+919000000021",
+    "language": "hi",
+    "draft_text": "आदरणीय शर्मा ट्रेडर्स,\nनमस्ते। श्री साई रोडलाइन्स, नाशिक की ओर से सूचित किया जाता है कि सोयाबीन ले जा रहे ट्रक MH15EF2210 में वाहन खराबी (breakdown) हो गई है। संशोधित अनुमानित आगमन (ETA): 05 Dec, सुबह 04:00 AM। असुविधा के लिए हमें खेद है।\nधन्यवाद,\nश्री साई रोडलाइन्स, नाशिक",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S048",
+      "kind": "text",
+      "summary": "ਧੂਲੇ ਕੋਲ ਬ੍ਰੇਕ ਫੇਲ ਹੋ ਗਈ ਹੈ, ਮਿਸਤਰੀ ਸੱਦਿਆ ਹੈ",
+      "media_path": null
+     },
+     {
+      "message_id": "S048",
+      "kind": "computed",
+      "summary": "ETA 2026-12-04T20:00 -> 2026-12-05T04:00, 8.0h late, penalty exposure INR 0",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.525,
+    "gate_reasons": [
+     "low trip confidence (0.53)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-07T01:24:00+05:30"
+   }
+  },
+  "S049": {
+   "language": "hi",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T5",
+   "transcript": null,
+   "fields": {},
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-e9c47d9b",
+    "trip_id": "T5",
+    "message_id": "S049",
+    "type": "consignee_warning",
+    "to_party_id": "P-VIDARBHA",
+    "to_phone": "+919000000024",
+    "language": "pa",
+    "draft_text": "ਸਤਿਕਾਰਯੋਗ Vidarbha Infra Projects ਜੀ,\nਤੁਹਾਡੇ ਸਟੀਲ ਰਾਡਾਂ ਨਾਲ ਲੱਦਾ ਟਰੱਕ MH12PQ3345 ਰਸਤੇ ਵਿੱਚ ਖ਼ਰਾਬ ਹੋ ਗਿਆ ਹੈ. ਨਵਾਂ ਅਨੁਮਾਨਿਤ ਪਹੁੰਚਣ ਦਾ ਸਮਾਂ 06 Dec, 08:00 PM ਹੈ. ਕਿਰਪਾ ਕਰਕੇ ਇਸ ਅਨੁਸਾਰ ਤਿਆਰੀ ਰੱਖੋ.\nਧੰਨਵਾਦ,\nShree Sai Roadlines, Nashik",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S049",
+      "kind": "text",
+      "summary": "औरंगाबाद के आगे 3 घंटे से जाम है, पुलिस ने रोड बंद किया",
+      "media_path": null
+     },
+     {
+      "message_id": "S049",
+      "kind": "computed",
+      "summary": "ETA 2026-12-06T12:00 -> 2026-12-06T20:00, 8.0h late, penalty exposure INR 167",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "pending_approval",
+    "created_at": "2026-12-07T01:53:00+05:30"
+   }
+  },
+  "S050": {
+   "language": "hi",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T6",
+   "transcript": null,
+   "fields": {
+    "issue": "tyre puncture",
+    "location": "Lonavala"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-9ba45a66",
+    "trip_id": "T6",
+    "message_id": "S050",
+    "type": "consignee_warning",
+    "to_party_id": "P-BHIWANDI",
+    "to_phone": "+919000000025",
+    "language": "en",
+    "draft_text": "Dear Bhiwandi Warehousing, this is Shree Sai Roadlines, Nashik. Truck MH12RS6677 carrying steel coils has a tyre puncture at Lonavala and is delayed. The revised ETA is 04 Dec, 04:00 PM. We apologise for the inconvenience and will keep you updated. Regards, Shree Sai Roadlines, Nashik",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S050",
+      "kind": "text",
+      "summary": "Lonavala के पास पंक्चर हो गया, टायर बदल रहे हैं",
+      "media_path": null
+     },
+     {
+      "message_id": "S050",
+      "kind": "computed",
+      "summary": "ETA 2026-12-04T08:00 -> 2026-12-04T16:00, 8.0h late, penalty exposure INR 167",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "pending_approval",
+    "created_at": "2026-12-07T02:12:00+05:30"
+   }
+  },
+  "S051": {
+   "language": "en",
+   "msg_type": "payment_query",
+   "trip_id": "T2",
+   "transcript": null,
+   "fields": {
+    "location": "Surat",
+    "person": "Sir"
+   },
+   "match_conf": 1.0,
+   "action": {
+    "id": "A-704df7f7",
+    "trip_id": "T2",
+    "message_id": "S051",
+    "type": "payment_followup",
+    "to_party_id": "P-PATIL",
+    "to_phone": "+919000000012",
+    "language": "pa",
+    "draft_text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ, Patil Onion Company ਜੀ. ਟਰਿੱਪ T2 (ਟਰੱਕ MH41AK7788) ਦਾ ਬਕਾਇਆ ਰਕਮ 28000 INR (ਰੁਪਏ) ਹੈ, ਜੋ 27 Nov 2026 ਨੂੰ ਦੇਣੀ ਸੀ. ਇਹ ਭੁਗਤਾਨ 9 ਦਿਨ ਦੀ ਦੇਰੀ ਨਾਲ ਬਕਾਇਆ ਹੈ. ਕਿਰਪਾ ਕਰਕੇ ਜਲਦੀ ਭੁਗਤਾਨ ਕਰ ਦਿਓ ਜੀ. ਧੰਨਵਾਦ ਜੀ.\nShree Sai Roadlines, Nashik",
+    "amount_inr": 28000.0,
+    "value_inr": 28000.0,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S051",
+      "kind": "text",
+      "summary": "Sir, has the payment for the Surat trip come? I need money",
+      "media_path": null
+     }
+    ],
+    "confidence": 1.0,
+    "gate_reasons": [],
+    "status": "pending_approval",
+    "created_at": "2026-12-07T02:46:00+05:30"
+   }
+  },
+  "S052": {
+   "language": "hinglish",
+   "msg_type": "payment_query",
+   "trip_id": "T2",
+   "transcript": null,
+   "fields": {
+    "location": "Surat",
+    "person": "Sir"
+   },
+   "match_conf": 1.0,
+   "action": {
+    "id": "A-7ce48b69",
+    "trip_id": "T2",
+    "message_id": "S052",
+    "type": "payment_followup",
+    "to_party_id": "P-PATIL",
+    "to_phone": "+919000000012",
+    "language": "pa",
+    "draft_text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ, Patil Onion Company ਜੀ. ਟਰਿੱਪ T2 (ਟਰੱਕ MH41AK7788) ਦਾ ਬਕਾਇਆ ਰਕਮ 28000 INR (ਰੁਪਏ) ਹੈ, ਜੋ 27 Nov 2026 ਨੂੰ ਦੇਣੀ ਸੀ. ਇਹ ਭੁਗਤਾਨ 9 ਦਿਨ ਦੀ ਦੇਰੀ ਨਾਲ ਬਕਾਇਆ ਹੈ. ਕਿਰਪਾ ਕਰਕੇ ਜਲਦੀ ਭੁਗਤਾਨ ਕਰ ਦਿਓ ਜੀ. ਧੰਨਵਾਦ ਜੀ.\nShree Sai Roadlines, Nashik",
+    "amount_inr": 28000.0,
+    "value_inr": 28000.0,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S052",
+      "kind": "text",
+      "summary": "Sir, Surat trip ka payment aaya kya? Paisa chahiye bhai",
+      "media_path": null
+     }
+    ],
+    "confidence": 1.0,
+    "gate_reasons": [],
+    "status": "pending_approval",
+    "created_at": "2026-12-07T03:18:00+05:30"
+   }
+  },
+  "S053": {
+   "language": "en",
+   "msg_type": "payment_query",
+   "trip_id": "T2",
+   "transcript": null,
+   "fields": {
+    "location": "Surat",
+    "person": "Sir"
+   },
+   "match_conf": 1.0,
+   "action": {
+    "id": "A-fa38f9ae",
+    "trip_id": "T2",
+    "message_id": "S053",
+    "type": "payment_followup",
+    "to_party_id": "P-PATIL",
+    "to_phone": "+919000000012",
+    "language": "pa",
+    "draft_text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ, Patil Onion Company ਜੀ. ਟਰਿੱਪ T2 (ਟਰੱਕ MH41AK7788) ਦਾ ਬਕਾਇਆ ਰਕਮ 28000 INR (ਰੁਪਏ) ਹੈ, ਜੋ 27 Nov 2026 ਨੂੰ ਦੇਣੀ ਸੀ. ਇਹ ਭੁਗਤਾਨ 9 ਦਿਨ ਦੀ ਦੇਰੀ ਨਾਲ ਬਕਾਇਆ ਹੈ. ਕਿਰਪਾ ਕਰਕੇ ਜਲਦੀ ਭੁਗਤਾਨ ਕਰ ਦਿਓ ਜੀ. ਧੰਨਵਾਦ ਜੀ.\nShree Sai Roadlines, Nashik",
+    "amount_inr": 28000.0,
+    "value_inr": 28000.0,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S053",
+      "kind": "text",
+      "summary": "Sir, has the payment for the Surat trip come? I need money",
+      "media_path": null
+     }
+    ],
+    "confidence": 1.0,
+    "gate_reasons": [],
+    "status": "pending_approval",
+    "created_at": "2026-12-07T03:30:00+05:30"
+   }
+  },
+  "S054": {
+   "language": "pa",
+   "msg_type": "payment_query",
+   "trip_id": "T2",
+   "transcript": null,
+   "fields": {
+    "person": "Sir",
+    "amount_inr": "money"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-29965444",
+    "trip_id": "T2",
+    "message_id": "S054",
+    "type": "payment_followup",
+    "to_party_id": "P-PATIL",
+    "to_phone": "+919000000012",
+    "language": "pa",
+    "draft_text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ, Patil Onion Company ਜੀ. ਟਰਿੱਪ T2 (ਟਰੱਕ MH41AK7788) ਦਾ ਬਕਾਇਆ ਰਕਮ 28000 INR (ਰੁਪਏ) ਹੈ, ਜੋ 27 Nov 2026 ਨੂੰ ਦੇਣੀ ਸੀ. ਇਹ ਭੁਗਤਾਨ 9 ਦਿਨ ਦੀ ਦੇਰੀ ਨਾਲ ਬਕਾਇਆ ਹੈ. ਕਿਰਪਾ ਕਰਕੇ ਜਲਦੀ ਭੁਗਤਾਨ ਕਰ ਦਿਓ ਜੀ. ਧੰਨਵਾਦ ਜੀ.\nShree Sai Roadlines, Nashik",
+    "amount_inr": 28000.0,
+    "value_inr": 28000.0,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S054",
+      "kind": "text",
+      "summary": "ਸਾਬ੍ਹ, ਪੈਸੇ ਕਦੋਂ ਮਿਲਣਗੇ, ਮੈਨੂੰ ਐਡਵਾਂਸ ਚਾਹੀਦਾ ਹੈ",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "pending_approval",
+    "created_at": "2026-12-07T03:45:00+05:30"
+   }
+  },
+  "S055": {
+   "language": "pa",
+   "msg_type": "payment_query",
+   "trip_id": "T2",
+   "transcript": null,
+   "fields": {
+    "person": "Sir",
+    "amount_inr": "money",
+    "location": "Surt"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-ac01c470",
+    "trip_id": "T2",
+    "message_id": "S055",
+    "type": "payment_followup",
+    "to_party_id": "P-PATIL",
+    "to_phone": "+919000000012",
+    "language": "pa",
+    "draft_text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ, Patil Onion Company ਜੀ. ਟਰਿੱਪ T2 (ਟਰੱਕ MH41AK7788) ਦਾ ਬਕਾਇਆ ਰਕਮ 28000 INR (ਰੁਪਏ) ਹੈ, ਜੋ 27 Nov 2026 ਨੂੰ ਦੇਣੀ ਸੀ. ਇਹ ਭੁਗਤਾਨ 9 ਦਿਨ ਦੀ ਦੇਰੀ ਨਾਲ ਬਕਾਇਆ ਹੈ. ਕਿਰਪਾ ਕਰਕੇ ਜਲਦੀ ਭੁਗਤਾਨ ਕਰ ਦਿਓ ਜੀ. ਧੰਨਵਾਦ ਜੀ.\nShree Sai Roadlines, Nashik",
+    "amount_inr": 28000.0,
+    "value_inr": 28000.0,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S055",
+      "kind": "text",
+      "summary": "ਸਾਬ੍ਹ, ਸੂਰਤ ਵਾਲੇ ਟ੍ਰਿਪ ਦੇ ਪੈਸੇ ਆ ਗਏ ਕੀ?",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "pending_approval",
+    "created_at": "2026-12-07T04:21:00+05:30"
+   }
+  },
+  "S056": {
+   "language": "pa",
+   "msg_type": "payment_query",
+   "trip_id": "T2",
+   "transcript": null,
+   "fields": {
+    "person": "Sir",
+    "amount_inr": "money"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-132c844a",
+    "trip_id": "T2",
+    "message_id": "S056",
+    "type": "payment_followup",
+    "to_party_id": "P-PATIL",
+    "to_phone": "+919000000012",
+    "language": "pa",
+    "draft_text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ, Patil Onion Company ਜੀ. ਟਰਿੱਪ T2 (ਟਰੱਕ MH41AK7788) ਦਾ ਬਕਾਇਆ ਰਕਮ 28000 INR (ਰੁਪਏ) ਹੈ, ਜੋ 27 Nov 2026 ਨੂੰ ਦੇਣੀ ਸੀ. ਇਹ ਭੁਗਤਾਨ 9 ਦਿਨ ਦੀ ਦੇਰੀ ਨਾਲ ਬਕਾਇਆ ਹੈ. ਕਿਰਪਾ ਕਰਕੇ ਜਲਦੀ ਭੁਗਤਾਨ ਕਰ ਦਿਓ ਜੀ. ਧੰਨਵਾਦ ਜੀ.\nShree Sai Roadlines, Nashik",
+    "amount_inr": 28000.0,
+    "value_inr": 28000.0,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S056",
+      "kind": "text",
+      "summary": "ਸਾਬ੍ਹ, ਪੈਸੇ ਕਦੋਂ ਮਿਲਣਗੇ, ਮੈਨੂੰ ਐਡਵਾਂਸ ਚਾਹੀਦਾ ਹੈ",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "pending_approval",
+    "created_at": "2026-12-07T04:58:00+05:30"
+   }
+  },
+  "S057": {
+   "language": "hinglish",
+   "msg_type": "payment_query",
+   "trip_id": "T2",
+   "transcript": null,
+   "fields": {
+    "location": "Surat",
+    "person": "Sir"
+   },
+   "match_conf": 1.0,
+   "action": {
+    "id": "A-22ce1f7e",
+    "trip_id": "T2",
+    "message_id": "S057",
+    "type": "payment_followup",
+    "to_party_id": "P-PATIL",
+    "to_phone": "+919000000012",
+    "language": "pa",
+    "draft_text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ, Patil Onion Company ਜੀ. ਟਰਿੱਪ T2 (ਟਰੱਕ MH41AK7788) ਦਾ ਬਕਾਇਆ ਰਕਮ 28000 INR (ਰੁਪਏ) ਹੈ, ਜੋ 27 Nov 2026 ਨੂੰ ਦੇਣੀ ਸੀ. ਇਹ ਭੁਗਤਾਨ 9 ਦਿਨ ਦੀ ਦੇਰੀ ਨਾਲ ਬਕਾਇਆ ਹੈ. ਕਿਰਪਾ ਕਰਕੇ ਜਲਦੀ ਭੁਗਤਾਨ ਕਰ ਦਿਓ ਜੀ. ਧੰਨਵਾਦ ਜੀ.\nShree Sai Roadlines, Nashik",
+    "amount_inr": 28000.0,
+    "value_inr": 28000.0,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S057",
+      "kind": "text",
+      "summary": "Sir, Surat trip ka payment aaya kya? Paisa chahiye bhai",
+      "media_path": null
+     }
+    ],
+    "confidence": 1.0,
+    "gate_reasons": [],
+    "status": "pending_approval",
+    "created_at": "2026-12-07T05:13:00+05:30"
+   }
+  },
+  "S058": {
+   "language": "pa",
+   "msg_type": "payment_query",
+   "trip_id": "T2",
+   "transcript": null,
+   "fields": {
+    "person": "Sir",
+    "amount_inr": "money",
+    "location": "Surt"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-6f490770",
+    "trip_id": "T2",
+    "message_id": "S058",
+    "type": "payment_followup",
+    "to_party_id": "P-PATIL",
+    "to_phone": "+919000000012",
+    "language": "pa",
+    "draft_text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ, Patil Onion Company ਜੀ. ਟਰਿੱਪ T2 (ਟਰੱਕ MH41AK7788) ਦਾ ਬਕਾਇਆ ਰਕਮ 28000 INR (ਰੁਪਏ) ਹੈ, ਜੋ 27 Nov 2026 ਨੂੰ ਦੇਣੀ ਸੀ. ਇਹ ਭੁਗਤਾਨ 9 ਦਿਨ ਦੀ ਦੇਰੀ ਨਾਲ ਬਕਾਇਆ ਹੈ. ਕਿਰਪਾ ਕਰਕੇ ਜਲਦੀ ਭੁਗਤਾਨ ਕਰ ਦਿਓ ਜੀ. ਧੰਨਵਾਦ ਜੀ.\nShree Sai Roadlines, Nashik",
+    "amount_inr": 28000.0,
+    "value_inr": 28000.0,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S058",
+      "kind": "text",
+      "summary": "ਸਾਬ੍ਹ, ਸੂਰਤ ਵਾਲੇ ਟ੍ਰਿਪ ਦੇ ਪੈਸੇ ਆ ਗਏ ਕੀ?",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "pending_approval",
+    "created_at": "2026-12-07T05:26:00+05:30"
+   }
+  },
+  "S059": {
+   "language": "hi",
+   "msg_type": "shortage_claim",
+   "trip_id": "T4",
+   "transcript": null,
+   "fields": {
+    "shortage_kg": 300.0,
+    "weight_text": "300 kg",
+    "cargo": "goods"
+   },
+   "match_conf": 0.775,
+   "action": {
+    "id": "A-f42518fe",
+    "trip_id": "T4",
+    "message_id": "S059",
+    "type": "shortage_dispute",
+    "to_party_id": "P-SHARMA",
+    "to_phone": "+919000000021",
+    "language": "hi",
+    "draft_text": "नमस्कार शर्मा ट्रेडर्स जी। ट्रक MH15EF2210 में 300 kg कमी के दावे के संबंध में सूचित है कि लोडिंग 24850 kg थी और वजन पर्ची संख्या 4471 में शुद्ध वजन भी 24850 kg दर्ज है। अतः कमी का दावा स्वीकार नहीं किया जा सकता। कृपया पर्ची का मिलान कर लें। धन्यवाद। - Shree Sai Roadlines, Nashik",
+    "amount_inr": null,
+    "value_inr": 543.0,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S059",
+      "kind": "text",
+      "summary": "नमस्ते, कल वाली गाड़ी में 300 किलो माल कम आया है, हमारे कांटे पर कम निकला, कटौती करेंगे",
+      "media_path": null
+     },
+     {
+      "message_id": "M01",
+      "kind": "slip",
+      "summary": "weighbridge slip: net 24850 kg",
+      "media_path": "data/media/images/M01_slip_T4.jpg"
+     }
+    ],
+    "confidence": 0.727,
+    "gate_reasons": [
+     "low type confidence (0.73)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-07T05:45:00+05:30"
+   }
+  },
+  "S060": {
+   "language": "hi",
+   "msg_type": "shortage_claim",
+   "trip_id": "T4",
+   "transcript": null,
+   "fields": {
+    "shortage_kg": 150.0,
+    "weight_text": "150 kg",
+    "cargo": "goods"
+   },
+   "match_conf": 0.775,
+   "action": {
+    "id": "A-e5eb3a18",
+    "trip_id": "T4",
+    "message_id": "S060",
+    "type": "shortage_dispute",
+    "to_party_id": "P-SHARMA",
+    "to_phone": "+919000000021",
+    "language": "hi",
+    "draft_text": "नमस्ते शर्मा ट्रेडर्स जी, ट्रक MH15EF2210 में लोड किया गया माल 24850 kg था, और वजन पर्ची संख्या 4471 के अनुसार शुद्ध वजन भी 24850 kg है। इसलिए आपके द्वारा बताई गई 150 kg की कमी स्वीकार नहीं की जा सकती। कृपया पर्ची देखकर पुष्टि करें। धन्यवाद।\n— Shree Sai Roadlines, Nashik",
+    "amount_inr": null,
+    "value_inr": 272.0,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S060",
+      "kind": "text",
+      "summary": "नमस्ते, कल वाली गाड़ी में 150 किलो माल कम आया है, हमारे कांटे पर कम निकला, कटौती करेंगे",
+      "media_path": null
+     },
+     {
+      "message_id": "M01",
+      "kind": "slip",
+      "summary": "weighbridge slip: net 24850 kg",
+      "media_path": "data/media/images/M01_slip_T4.jpg"
+     }
+    ],
+    "confidence": 0.706,
+    "gate_reasons": [
+     "low type confidence (0.71)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-07T06:08:00+05:30"
+   }
+  },
+  "S061": {
+   "language": "hi",
+   "msg_type": "shortage_claim",
+   "trip_id": "T4",
+   "transcript": null,
+   "fields": {
+    "shortage_kg": 250.0,
+    "weight_text": "250 kg",
+    "cargo": "goods"
+   },
+   "match_conf": 0.775,
+   "action": {
+    "id": "A-1b54ba31",
+    "trip_id": "T4",
+    "message_id": "S061",
+    "type": "shortage_dispute",
+    "to_party_id": "P-SHARMA",
+    "to_phone": "+919000000021",
+    "language": "hi",
+    "draft_text": "नमस्ते Sharma Traders। ट्रक MH15EF2210 में लोड माल 24850 kg था, और वज़न पर्ची संख्या 4471 के अनुसार शुद्ध वज़न भी 24850 kg है। आपकी बताई 250 kg कमी हमारे रिकॉर्ड से मेल नहीं खाती। कृपया कमी का प्रमाण भेजें ताकि हम जाँच कर सकें। धन्यवाद। — Shree Sai Roadlines, Nashik",
+    "amount_inr": null,
+    "value_inr": 453.0,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S061",
+      "kind": "text",
+      "summary": "नमस्ते, कल वाली गाड़ी में 250 किलो माल कम आया है, हमारे कांटे पर कम निकला, कटौती करेंगे",
+      "media_path": null
+     },
+     {
+      "message_id": "M01",
+      "kind": "slip",
+      "summary": "weighbridge slip: net 24850 kg",
+      "media_path": "data/media/images/M01_slip_T4.jpg"
+     }
+    ],
+    "confidence": 0.726,
+    "gate_reasons": [
+     "low type confidence (0.73)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-07T06:47:00+05:30"
+   }
+  },
+  "S062": {
+   "language": "hi",
+   "msg_type": "shortage_claim",
+   "trip_id": "T4",
+   "transcript": null,
+   "fields": {
+    "shortage_kg": 250.0,
+    "weight_text": "250 kg",
+    "cargo": "goods"
+   },
+   "match_conf": 0.775,
+   "action": {
+    "id": "A-57e399f4",
+    "trip_id": "T4",
+    "message_id": "S062",
+    "type": "shortage_dispute",
+    "to_party_id": "P-SHARMA",
+    "to_phone": "+919000000021",
+    "language": "hi",
+    "draft_text": "नमस्ते Sharma Traders। ट्रक MH15EF2210 में लोड माल 24850 kg था, और वज़न पर्ची संख्या 4471 के अनुसार शुद्ध वज़न भी 24850 kg है। आपकी बताई 250 kg कमी हमारे रिकॉर्ड से मेल नहीं खाती। कृपया कमी का प्रमाण भेजें ताकि हम जाँच कर सकें। धन्यवाद। — Shree Sai Roadlines, Nashik",
+    "amount_inr": null,
+    "value_inr": 453.0,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S062",
+      "kind": "text",
+      "summary": "नमस्ते, कल वाली गाड़ी में 250 किलो माल कम आया है, हमारे कांटे पर कम निकला, कटौती करेंगे",
+      "media_path": null
+     },
+     {
+      "message_id": "M01",
+      "kind": "slip",
+      "summary": "weighbridge slip: net 24850 kg",
+      "media_path": "data/media/images/M01_slip_T4.jpg"
+     }
+    ],
+    "confidence": 0.726,
+    "gate_reasons": [
+     "low type confidence (0.73)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-07T07:10:00+05:30"
+   }
+  },
+  "S063": {
+   "language": "pa",
+   "msg_type": "shortage_claim",
+   "trip_id": "T3",
+   "transcript": null,
+   "fields": {
+    "shortage_kg": 200.0,
+    "person": "Dear Sir Akal",
+    "weight_text": "200 kg",
+    "cargo": "cargo"
+   },
+   "match_conf": 0.15,
+   "action": {
+    "id": "A-fe852a4a",
+    "trip_id": "T3",
+    "message_id": "S063",
+    "type": "shortage_dispute",
+    "to_party_id": "P-MAHAJAN",
+    "to_phone": "+919000000023",
+    "language": "pa",
+    "draft_text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ, ਮਹਾਜਨ ਕੋਲਡ ਸਟੋਰੇਜ.\nਟਰੱਕ MH15JK9034 ਵਿੱਚ 9200 ਕਿਲੋ ਭਾਰ ਲੋਡ ਕੀਤਾ ਗਿਆ ਸੀ, ਅਤੇ ਪਰਚੀ ਨੰਬਰ 1182 ਅਨੁਸਾਰ ਸ਼ੁੱਧ ਭਾਰ ਵੀ 9200 ਕਿਲੋ ਹੈ. ਤੁਹਾਡੇ ਵੱਲੋਂ ਦੱਸੀ ਗਈ 200 ਕਿਲੋ ਘਾਟ ਸਾਡੇ ਰਿਕਾਰਡ ਨਾਲ ਮੇਲ ਨਹੀਂ ਖਾਂਦੀ. ਕਿਰਪਾ ਕਰਕੇ ਆਪਣੀ ਗਿਣਤੀ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ. ਧੰਨਵਾਦ.\nਸ਼੍ਰੀ ਸਾਈ ਰੋਡਲਾਈਨਜ਼, ਨਾਸਿਕ",
+    "amount_inr": null,
+    "value_inr": 565.0,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S063",
+      "kind": "text",
+      "summary": "ਸਤ ਸ੍ਰੀ ਅਕਾਲ, ਕੱਲ੍ਹ ਵਾਲੀ ਗੱਡੀ ਵਿੱਚ 200 ਕਿੱਲੋ ਮਾਲ ਘੱਟ ਆਇਆ ਹੈ, ਸਾਡੇ ਕੰਡੇ ਤੇ ਘੱਟ ਨਿਕਲਿਆ",
+      "media_path": null
+     },
+     {
+      "message_id": "M02",
+      "kind": "slip",
+      "summary": "weighbridge slip: net 9200 kg",
+      "media_path": "data/media/images/M02_slip_T3.jpg"
+     }
+    ],
+    "confidence": 0.15,
+    "gate_reasons": [
+     "low type confidence (0.47)",
+     "low trip confidence (0.15)",
+     "two trips look similar (T3 vs T4)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-07T07:20:00+05:30"
+   }
+  },
+  "S064": {
+   "language": "pa",
+   "msg_type": "shortage_claim",
+   "trip_id": "T3",
+   "transcript": null,
+   "fields": {
+    "shortage_kg": 300.0,
+    "person": "Dear Sir Akal",
+    "weight_text": "300 kg",
+    "cargo": "cargo"
+   },
+   "match_conf": 0.15,
+   "action": {
+    "id": "A-ece99ad2",
+    "trip_id": "T3",
+    "message_id": "S064",
+    "type": "shortage_dispute",
+    "to_party_id": "P-MAHAJAN",
+    "to_phone": "+919000000023",
+    "language": "pa",
+    "draft_text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ, ਮਹਾਜਨ ਕੋਲਡ ਸਟੋਰੇਜ. ਟਰੱਕ MH15JK9034 ਵਿੱਚ ਦੱਸੀ ਗਈ 300 ਕਿਲੋ ਘਾਟ ਦੇ ਸੰਬੰਧ ਵਿੱਚ ਬੇਨਤੀ ਹੈ. ਸਾਡੀ ਪਰਚੀ ਨੰਬਰ 1182 ਅਨੁਸਾਰ ਲੋਡ 9200 ਕਿਲੋ ਸੀ ਅਤੇ ਸ਼ੁੱਧ ਵਜ਼ਨ ਵੀ 9200 ਕਿਲੋ ਹੈ. ਕਿਰਪਾ ਕਰਕੇ ਆਪਣੇ ਰਿਕਾਰਡ ਦੀ ਜਾਂਚ ਕਰਕੇ ਸੂਚਿਤ ਕਰੋ. ਧੰਨਵਾਦ ਸਹਿਤ, ਸ਼੍ਰੀ ਸਾਈ ਰੋਡਲਾਈਨਜ਼, ਨਾਸਿਕ",
+    "amount_inr": null,
+    "value_inr": 848.0,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S064",
+      "kind": "text",
+      "summary": "ਸਤ ਸ੍ਰੀ ਅਕਾਲ, ਕੱਲ੍ਹ ਵਾਲੀ ਗੱਡੀ ਵਿੱਚ 300 ਕਿੱਲੋ ਮਾਲ ਘੱਟ ਆਇਆ ਹੈ, ਸਾਡੇ ਕੰਡੇ ਤੇ ਘੱਟ ਨਿਕਲਿਆ",
+      "media_path": null
+     },
+     {
+      "message_id": "M02",
+      "kind": "slip",
+      "summary": "weighbridge slip: net 9200 kg",
+      "media_path": "data/media/images/M02_slip_T3.jpg"
+     }
+    ],
+    "confidence": 0.15,
+    "gate_reasons": [
+     "low type confidence (0.47)",
+     "low trip confidence (0.15)",
+     "two trips look similar (T3 vs T4)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-07T08:00:00+05:30"
+   }
+  },
+  "S065": {
+   "language": "pa",
+   "msg_type": "shortage_claim",
+   "trip_id": "T3",
+   "transcript": null,
+   "fields": {
+    "shortage_kg": 200.0,
+    "person": "Dear Sir Akal",
+    "weight_text": "200 kg",
+    "cargo": "cargo"
+   },
+   "match_conf": 0.15,
+   "action": {
+    "id": "A-8ff11f46",
+    "trip_id": "T3",
+    "message_id": "S065",
+    "type": "shortage_dispute",
+    "to_party_id": "P-MAHAJAN",
+    "to_phone": "+919000000023",
+    "language": "pa",
+    "draft_text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ, ਮਹਾਜਨ ਕੋਲਡ ਸਟੋਰੇਜ.\nਟਰੱਕ MH15JK9034 ਵਿੱਚ 9200 ਕਿਲੋ ਭਾਰ ਲੋਡ ਕੀਤਾ ਗਿਆ ਸੀ, ਅਤੇ ਪਰਚੀ ਨੰਬਰ 1182 ਅਨੁਸਾਰ ਸ਼ੁੱਧ ਭਾਰ ਵੀ 9200 ਕਿਲੋ ਹੈ. ਤੁਹਾਡੇ ਵੱਲੋਂ ਦੱਸੀ ਗਈ 200 ਕਿਲੋ ਘਾਟ ਸਾਡੇ ਰਿਕਾਰਡ ਨਾਲ ਮੇਲ ਨਹੀਂ ਖਾਂਦੀ. ਕਿਰਪਾ ਕਰਕੇ ਆਪਣੀ ਗਿਣਤੀ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ. ਧੰਨਵਾਦ.\nਸ਼੍ਰੀ ਸਾਈ ਰੋਡਲਾਈਨਜ਼, ਨਾਸਿਕ",
+    "amount_inr": null,
+    "value_inr": 565.0,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S065",
+      "kind": "text",
+      "summary": "ਸਤ ਸ੍ਰੀ ਅਕਾਲ, ਕੱਲ੍ਹ ਵਾਲੀ ਗੱਡੀ ਵਿੱਚ 200 ਕਿੱਲੋ ਮਾਲ ਘੱਟ ਆਇਆ ਹੈ, ਸਾਡੇ ਕੰਡੇ ਤੇ ਘੱਟ ਨਿਕਲਿਆ",
+      "media_path": null
+     },
+     {
+      "message_id": "M02",
+      "kind": "slip",
+      "summary": "weighbridge slip: net 9200 kg",
+      "media_path": "data/media/images/M02_slip_T3.jpg"
+     }
+    ],
+    "confidence": 0.15,
+    "gate_reasons": [
+     "low type confidence (0.47)",
+     "low trip confidence (0.15)",
+     "two trips look similar (T3 vs T4)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-07T08:16:00+05:30"
+   }
+  },
+  "S066": {
+   "language": "hi",
+   "msg_type": "shortage_claim",
+   "trip_id": "T4",
+   "transcript": null,
+   "fields": {
+    "shortage_kg": 300.0,
+    "weight_text": "300 kg",
+    "cargo": "goods"
+   },
+   "match_conf": 0.775,
+   "action": {
+    "id": "A-e1dac909",
+    "trip_id": "T4",
+    "message_id": "S066",
+    "type": "shortage_dispute",
+    "to_party_id": "P-SHARMA",
+    "to_phone": "+919000000021",
+    "language": "hi",
+    "draft_text": "नमस्कार शर्मा ट्रेडर्स जी। ट्रक MH15EF2210 में 300 kg कमी के दावे के संबंध में सूचित है कि लोडिंग 24850 kg थी और वजन पर्ची संख्या 4471 में शुद्ध वजन भी 24850 kg दर्ज है। अतः कमी का दावा स्वीकार नहीं किया जा सकता। कृपया पर्ची का मिलान कर लें। धन्यवाद। - Shree Sai Roadlines, Nashik",
+    "amount_inr": null,
+    "value_inr": 543.0,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S066",
+      "kind": "text",
+      "summary": "नमस्ते, कल वाली गाड़ी में 300 किलो माल कम आया है, हमारे कांटे पर कम निकला, कटौती करेंगे",
+      "media_path": null
+     },
+     {
+      "message_id": "M01",
+      "kind": "slip",
+      "summary": "weighbridge slip: net 24850 kg",
+      "media_path": "data/media/images/M01_slip_T4.jpg"
+     }
+    ],
+    "confidence": 0.727,
+    "gate_reasons": [
+     "low type confidence (0.73)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-07T08:34:00+05:30"
+   }
+  },
+  "S067": {
+   "language": "hi",
+   "msg_type": "shortage_claim",
+   "trip_id": "T4",
+   "transcript": null,
+   "fields": {
+    "shortage_kg": 200.0,
+    "weight_text": "200 kg",
+    "cargo": "goods"
+   },
+   "match_conf": 0.775,
+   "action": {
+    "id": "A-cdb05ba8",
+    "trip_id": "T4",
+    "message_id": "S067",
+    "type": "shortage_dispute",
+    "to_party_id": "P-SHARMA",
+    "to_phone": "+919000000021",
+    "language": "hi",
+    "draft_text": "नमस्ते शर्मा ट्रेडर्स जी, ट्रक MH15EF2210 में लदान 24850 kg था और स्लिप संख्या 4471 में शुद्ध वज़न भी 24850 kg दर्ज है। आपके द्वारा बताई गई 200 kg की कमी इस स्लिप से मेल नहीं खाती। कृपया इस दावे पर पुनर्विचार करें। धन्यवाद। - श्री साई रोडलाइन्स, नासिक",
+    "amount_inr": null,
+    "value_inr": 362.0,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S067",
+      "kind": "text",
+      "summary": "नमस्ते, कल वाली गाड़ी में 200 किलो माल कम आया है, हमारे कांटे पर कम निकला, कटौती करेंगे",
+      "media_path": null
+     },
+     {
+      "message_id": "M01",
+      "kind": "slip",
+      "summary": "weighbridge slip: net 24850 kg",
+      "media_path": "data/media/images/M01_slip_T4.jpg"
+     }
+    ],
+    "confidence": 0.726,
+    "gate_reasons": [
+     "low type confidence (0.73)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-07T08:52:00+05:30"
+   }
+  },
+  "S068": {
+   "language": "hi",
+   "msg_type": "shortage_claim",
+   "trip_id": "T4",
+   "transcript": null,
+   "fields": {
+    "shortage_kg": 300.0,
+    "weight_text": "300 kg",
+    "cargo": "goods"
+   },
+   "match_conf": 0.775,
+   "action": {
+    "id": "A-ce8c6c1e",
+    "trip_id": "T4",
+    "message_id": "S068",
+    "type": "shortage_dispute",
+    "to_party_id": "P-SHARMA",
+    "to_phone": "+919000000021",
+    "language": "hi",
+    "draft_text": "नमस्कार शर्मा ट्रेडर्स जी। ट्रक MH15EF2210 में 300 kg कमी के दावे के संबंध में सूचित है कि लोडिंग 24850 kg थी और वजन पर्ची संख्या 4471 में शुद्ध वजन भी 24850 kg दर्ज है। अतः कमी का दावा स्वीकार नहीं किया जा सकता। कृपया पर्ची का मिलान कर लें। धन्यवाद। - Shree Sai Roadlines, Nashik",
+    "amount_inr": null,
+    "value_inr": 543.0,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S068",
+      "kind": "text",
+      "summary": "नमस्ते, कल वाली गाड़ी में 300 किलो माल कम आया है, हमारे कांटे पर कम निकला, कटौती करेंगे",
+      "media_path": null
+     },
+     {
+      "message_id": "M01",
+      "kind": "slip",
+      "summary": "weighbridge slip: net 24850 kg",
+      "media_path": "data/media/images/M01_slip_T4.jpg"
+     }
+    ],
+    "confidence": 0.727,
+    "gate_reasons": [
+     "low type confidence (0.73)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-07T09:06:00+05:30"
+   }
+  },
+  "S069": {
+   "language": "en",
+   "msg_type": "other",
+   "trip_id": "T5",
+   "transcript": null,
+   "fields": {},
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-42128e4d",
+    "trip_id": "T5",
+    "message_id": "S069",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "other",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S069",
+      "kind": "text",
+      "summary": "Good morning sahab 🙏",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-07T09:33:00+05:30"
+   }
+  },
+  "S070": {
+   "language": "en",
+   "msg_type": "other",
+   "trip_id": "T6",
+   "transcript": null,
+   "fields": {},
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-be5ce28f",
+    "trip_id": "T6",
+    "message_id": "S070",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "other",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S070",
+      "kind": "text",
+      "summary": "Jai Hind sahab",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-07T09:46:00+05:30"
+   }
+  },
+  "S071": {
+   "language": "en",
+   "msg_type": "other",
+   "trip_id": "T5",
+   "transcript": null,
+   "fields": {},
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-7842c37d",
+    "trip_id": "T5",
+    "message_id": "S071",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "other",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S071",
+      "kind": "text",
+      "summary": "Good morning sahab 🙏",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-07T10:08:00+05:30"
+   }
+  },
+  "S072": {
+   "language": "en",
+   "msg_type": "other",
+   "trip_id": "T2",
+   "transcript": null,
+   "fields": {},
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-eaf78f0a",
+    "trip_id": "T2",
+    "message_id": "S072",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "other",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S072",
+      "kind": "text",
+      "summary": "Namaste sir",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-07T10:17:00+05:30"
+   }
+  },
+  "S073": {
+   "language": "en",
+   "msg_type": "other",
+   "trip_id": "T1",
+   "transcript": null,
+   "fields": {},
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-0db4953d",
+    "trip_id": "T1",
+    "message_id": "S073",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "other",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S073",
+      "kind": "text",
+      "summary": "Jai Hind sahab",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-07T10:25:00+05:30"
+   }
+  },
+  "S074": {
+   "language": "en",
+   "msg_type": "other",
+   "trip_id": "T1",
+   "transcript": null,
+   "fields": {},
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-2a53d8d8",
+    "trip_id": "T1",
+    "message_id": "S074",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "other",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S074",
+      "kind": "text",
+      "summary": "Jai Hind sahab",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-07T10:52:00+05:30"
+   }
+  },
+  "S075": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T5",
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH48XX9391",
+    "location": "Jalna"
+   },
+   "match_conf": 1.0,
+   "action": {
+    "id": "A-afd731c7",
+    "trip_id": "T5",
+    "message_id": "S075",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Jalna",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S075",
+      "kind": "text",
+      "summary": "Bhai gaadi MH48XX9391 Jalna cross kar gayi hai, sab theek hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 1.0,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-07T11:11:00+05:30"
+   }
+  },
+  "S076": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T6",
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH38XX9325",
+    "location": "Panvel"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-065b3142",
+    "trip_id": "T6",
+    "message_id": "S076",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Panvel",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S076",
+      "kind": "text",
+      "summary": "Bhai gaadi MH38XX9325 Panvel cross kar gayi hai, sab theek hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-07T11:48:00+05:30"
+   }
+  },
+  "S077": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T5",
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH43XX5253",
+    "location": "Ahmednagar"
+   },
+   "match_conf": 1.0,
+   "action": {
+    "id": "A-d5cef943",
+    "trip_id": "T5",
+    "message_id": "S077",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Ahmednagar",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S077",
+      "kind": "text",
+      "summary": "Bhai gaadi MH43XX5253 Ahmednagar cross kar gayi hai, sab theek hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 1.0,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-07T12:07:00+05:30"
+   }
+  },
+  "S078": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T4",
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH36XX2992",
+    "location": "Malegaon"
+   },
+   "match_conf": 0.625,
+   "action": {
+    "id": "A-f296b806",
+    "trip_id": "T4",
+    "message_id": "S078",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Malegaon",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S078",
+      "kind": "text",
+      "summary": "Bhai gaadi MH36XX2992 Malegaon cross kar gayi hai, sab theek hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.625,
+    "gate_reasons": [
+     "low trip confidence (0.62)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-07T12:39:00+05:30"
+   }
+  },
+  "S079": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T4",
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH14XX4942",
+    "location": "Dhule"
+   },
+   "match_conf": 0.625,
+   "action": {
+    "id": "A-216bb170",
+    "trip_id": "T4",
+    "message_id": "S079",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Dhule",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S079",
+      "kind": "text",
+      "summary": "Bhai gaadi MH14XX4942 Dhule cross kar gayi hai, sab theek hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.625,
+    "gate_reasons": [
+     "low trip confidence (0.62)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-07T13:13:00+05:30"
+   }
+  },
+  "S080": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T1",
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH29XX3004",
+    "location": "Malegaon"
+   },
+   "match_conf": 0.925,
+   "action": {
+    "id": "A-439bc4ee",
+    "trip_id": "T1",
+    "message_id": "S080",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Malegaon",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S080",
+      "kind": "text",
+      "summary": "Bhai gaadi MH29XX3004 Malegaon cross kar gayi hai, sab theek hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.925,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-07T13:29:00+05:30"
+   }
+  },
+  "S081": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T6",
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH19XX5146",
+    "location": "Panvel"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-ba7fb916",
+    "trip_id": "T6",
+    "message_id": "S081",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Panvel",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S081",
+      "kind": "text",
+      "summary": "Bhai gaadi MH19XX5146 Panvel cross kar gayi hai, sab theek hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-07T13:44:00+05:30"
+   }
+  },
+  "S082": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T4",
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH16XX7525",
+    "location": "Malegaon"
+   },
+   "match_conf": 0.625,
+   "action": {
+    "id": "A-baff60b5",
+    "trip_id": "T4",
+    "message_id": "S082",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Malegaon",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S082",
+      "kind": "text",
+      "summary": "Bhai gaadi MH16XX7525 Malegaon cross kar gayi hai, sab theek hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.625,
+    "gate_reasons": [
+     "low trip confidence (0.62)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-07T14:22:00+05:30"
+   }
+  },
+  "S083": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T2",
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH24XX3645",
+    "location": "Saputara"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-4cd1c736",
+    "trip_id": "T2",
+    "message_id": "S083",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Saputara",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S083",
+      "kind": "text",
+      "summary": "Bhai gaadi MH24XX3645 Saputara cross kar gayi hai, sab theek hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-07T14:56:00+05:30"
+   }
+  },
+  "S084": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T5",
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH31XX7902",
+    "location": "Aurangabad"
+   },
+   "match_conf": 1.0,
+   "action": {
+    "id": "A-8994b24a",
+    "trip_id": "T5",
+    "message_id": "S084",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Aurangabad",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S084",
+      "kind": "text",
+      "summary": "Bhai gaadi MH31XX7902 Aurangabad cross kar gayi hai, sab theek hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 1.0,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-07T15:15:00+05:30"
+   }
+  },
+  "S085": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T3",
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH15XX6995",
+    "location": "Dhule"
+   },
+   "match_conf": 1.0,
+   "action": {
+    "id": "A-81485fa9",
+    "trip_id": "T3",
+    "message_id": "S085",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Dhule",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S085",
+      "kind": "text",
+      "summary": "Bhai gaadi MH15XX6995 Dhule cross kar gayi hai, sab theek hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 1.0,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-07T15:23:00+05:30"
+   }
+  },
+  "S086": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T3",
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH38XX1296",
+    "location": "Dhule"
+   },
+   "match_conf": 0.925,
+   "action": {
+    "id": "A-185debfc",
+    "trip_id": "T3",
+    "message_id": "S086",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Dhule",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S086",
+      "kind": "text",
+      "summary": "Bhai gaadi MH38XX1296 Dhule cross kar gayi hai, sab theek hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.925,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-07T15:54:00+05:30"
+   }
+  },
+  "S087": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T3",
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH15JK9034",
+    "location": "Dhule",
+    "person": "Bhai"
+   },
+   "match_conf": 1.0,
+   "action": {
+    "id": "A-6b17375e",
+    "trip_id": "T3",
+    "message_id": "S087",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Dhule",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S087",
+      "kind": "text",
+      "summary": "Bhai MH15JK9034 Dhule cross kar gayi hai, ja rahe hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 1.0,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-07T16:08:00+05:30"
+   }
+  },
+  "S088": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T2",
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH41AK7788",
+    "location": "Lasalgaon",
+    "person": "Bhai"
+   },
+   "match_conf": 1.0,
+   "action": {
+    "id": "A-97d42bac",
+    "trip_id": "T2",
+    "message_id": "S088",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Lasalgaon",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S088",
+      "kind": "text",
+      "summary": "Bhai MH41AK7788 Lasalgaon cross kar gayi hai, ja rahe hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 1.0,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-07T16:31:00+05:30"
+   }
+  },
+  "S089": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T3",
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH15JK9034",
+    "location": "Malegaon",
+    "person": "Bhai"
+   },
+   "match_conf": 1.0,
+   "action": {
+    "id": "A-6ba9c9b9",
+    "trip_id": "T3",
+    "message_id": "S089",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Malegaon",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S089",
+      "kind": "text",
+      "summary": "Bhai MH15JK9034 Malegaon cross kar gayi hai, ja rahe hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 1.0,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-07T16:55:00+05:30"
+   }
+  },
+  "S090": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T2",
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH41AK7788",
+    "location": "Nashik",
+    "person": "Bhai"
+   },
+   "match_conf": 0.85,
+   "action": {
+    "id": "A-6bbad1d5",
+    "trip_id": "T2",
+    "message_id": "S090",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Nashik",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S090",
+      "kind": "text",
+      "summary": "Bhai MH41AK7788 Nashik cross kar gayi hai, ja rahe hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.85,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-07T17:27:00+05:30"
+   }
+  },
+  "S091": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T2",
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH41AK7788",
+    "location": "Saputara",
+    "person": "Bhai"
+   },
+   "match_conf": 1.0,
+   "action": {
+    "id": "A-ab7d6b25",
+    "trip_id": "T2",
+    "message_id": "S091",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Saputara",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S091",
+      "kind": "text",
+      "summary": "Bhai MH41AK7788 Saputara cross kar gayi hai, ja rahe hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 1.0,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-07T17:54:00+05:30"
+   }
+  },
+  "S092": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T1",
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH15GH4521",
+    "location": "Dhule",
+    "person": "Bhai"
+   },
+   "match_conf": 1.0,
+   "action": {
+    "id": "A-60204d12",
+    "trip_id": "T1",
+    "message_id": "S092",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Dhule",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S092",
+      "kind": "text",
+      "summary": "Bhai MH15GH4521 Dhule cross kar gayi hai, ja rahe hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 1.0,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-07T18:12:00+05:30"
+   }
+  },
+  "S093": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T4",
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH15EF2210",
+    "location": "Malegaon",
+    "person": "Bhai"
+   },
+   "match_conf": 0.7,
+   "action": {
+    "id": "A-a15d0cf7",
+    "trip_id": "T4",
+    "message_id": "S093",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Malegaon",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S093",
+      "kind": "text",
+      "summary": "Bhai MH15EF2210 Malegaon cross kar gayi hai, ja rahe hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.7,
+    "gate_reasons": [
+     "low trip confidence (0.70)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-07T18:20:00+05:30"
+   }
+  },
+  "S094": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T6",
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH12RS6677",
+    "amount_inr": 6677.0,
+    "location": "Lonavala",
+    "person": "Bhai"
+   },
+   "match_conf": 0.9,
+   "action": {
+    "id": "A-667a6a8f",
+    "trip_id": "T6",
+    "message_id": "S094",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Lonavala, INR 6677.0",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S094",
+      "kind": "text",
+      "summary": "Bhai MH12RS6677 Lonavala cross kar gayi hai, ja rahe hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.9,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-07T18:32:00+05:30"
+   }
+  },
+  "S095": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T5",
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH12PQ3345",
+    "location": "Ahmednagar",
+    "person": "Bhai"
+   },
+   "match_conf": 1.0,
+   "action": {
+    "id": "A-bfca637e",
+    "trip_id": "T5",
+    "message_id": "S095",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Ahmednagar",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S095",
+      "kind": "text",
+      "summary": "Bhai MH12PQ3345 Ahmednagar cross kar gayi hai, ja rahe hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 1.0,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-07T18:55:00+05:30"
+   }
+  },
+  "S096": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T1",
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH15GH4521",
+    "location": "Shirpur",
+    "person": "Bhai"
+   },
+   "match_conf": 1.0,
+   "action": {
+    "id": "A-67ca0a4f",
+    "trip_id": "T1",
+    "message_id": "S096",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Shirpur",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S096",
+      "kind": "text",
+      "summary": "Bhai MH15GH4521 Shirpur cross kar gayi hai, ja rahe hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 1.0,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-07T19:23:00+05:30"
+   }
+  },
+  "S097": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T5",
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH12PQ3345",
+    "location": "Aurangabad",
+    "person": "Bhai"
+   },
+   "match_conf": 1.0,
+   "action": {
+    "id": "A-32d81b6e",
+    "trip_id": "T5",
+    "message_id": "S097",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Aurangabad",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S097",
+      "kind": "text",
+      "summary": "Bhai MH12PQ3345 Aurangabad cross kar gayi hai, ja rahe hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 1.0,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-07T19:38:00+05:30"
+   }
+  },
+  "S098": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T1",
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH15GH4521",
+    "location": "Malegaon",
+    "person": "Bhai"
+   },
+   "match_conf": 1.0,
+   "action": {
+    "id": "A-5bcdf086",
+    "trip_id": "T1",
+    "message_id": "S098",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Malegaon",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S098",
+      "kind": "text",
+      "summary": "Bhai MH15GH4521 Malegaon cross kar gayi hai, ja rahe hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 1.0,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-07T19:55:00+05:30"
+   }
+  },
+  "S099": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T3",
+   "transcript": null,
+   "fields": {
+    "issue": "brake failure",
+    "location": "Malegaon"
+   },
+   "match_conf": 0.925,
+   "action": {
+    "id": "A-871ad2f2",
+    "trip_id": "T3",
+    "message_id": "S099",
+    "type": "consignee_warning",
+    "to_party_id": "P-MAHAJAN",
+    "to_phone": "+919000000023",
+    "language": "pa",
+    "draft_text": "ਸਤਿਕਾਰਯੋਗ ਮਹਾਜਨ ਕੋਲਡ ਸਟੋਰੇਜ, ਸਾਡਾ ਟਰੱਕ MH15JK9034 (ਅਨਾਰ ਦੀ ਲੋਡਿੰਗ), ਮਾਲੇਗਾਓਂ ਵਿੱਚ ਬ੍ਰੇਕ ਫੇਲ੍ਹ ਹੋਣ ਕਾਰਨ ਰੁਕਿਆ ਹੋਇਆ ਹੈ. ਨਵਾਂ ਅਨੁਮਾਨਿਤ ਪਹੁੰਚ ਸਮਾਂ 06 Dec, ਸਵੇਰੇ 02:00 AM ਹੈ. ਕਿਰਪਾ ਕਰਕੇ ਇਸ ਅਨੁਸਾਰ ਤਿਆਰੀ ਰੱਖੋ. ਧੰਨਵਾਦ.\n\nShree Sai Roadlines, Nashik",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S099",
+      "kind": "text",
+      "summary": "Wah bhai wah, Malegaon ke paas brake fail ho gaya, kya kamaal ki gaadi hai, mistri bulaya hai",
+      "media_path": null
+     },
+     {
+      "message_id": "S099",
+      "kind": "computed",
+      "summary": "ETA 2026-12-05T18:00 -> 2026-12-06T02:00, 8.0h late, penalty exposure INR 0",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.788,
+    "gate_reasons": [],
+    "status": "pending_approval",
+    "created_at": "2026-12-07T20:14:00+05:30"
+   }
+  },
+  "S100": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T3",
+   "transcript": null,
+   "fields": {
+    "issue": "traffic jam",
+    "location": "Shabash"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-251361b4",
+    "trip_id": "T3",
+    "message_id": "S100",
+    "type": "consignee_warning",
+    "to_party_id": "P-MAHAJAN",
+    "to_phone": "+919000000023",
+    "language": "pa",
+    "draft_text": "ਸਤਿਕਾਰਯੋਗ ਮਹਾਜਨ ਕੋਲਡ ਸਟੋਰੇਜ ਜੀ,\nਸ਼ਬਾਸ਼ ਵਿਖੇ ਟ੍ਰੈਫਿਕ ਜਾਮ ਕਾਰਨ ਟਰੱਕ MH15JK9034 ਵਿੱਚ ਲੱਦਾ ਅਨਾਰ ਦਾ ਮਾਲ ਦੇਰੀ ਨਾਲ ਪਹੁੰਚੇਗਾ. ਨਵਾਂ ਅਨੁਮਾਨਿਤ ਸਮਾਂ 06 Dec 02:00 AM ਹੈ. ਕਿਰਪਾ ਕਰਕੇ ਆਪਣੀ ਤਿਆਰੀ ਅਨੁਸਾਰ ਪ੍ਰਬੰਧ ਕਰ ਲਓ.\nਧੰਨਵਾਦ,\nਸ਼੍ਰੀ ਸਾਈ ਰੋਡਲਾਈਨਜ਼, ਨਾਸਿਕ",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S100",
+      "kind": "text",
+      "summary": "Shabash, Dhule ke aage police ne road band kiya hai, 4 ghante se jam hai, maza aa raha hai",
+      "media_path": null
+     },
+     {
+      "message_id": "S100",
+      "kind": "computed",
+      "summary": "ETA 2026-12-05T18:00 -> 2026-12-06T02:00, 8.0h late, penalty exposure INR 0",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "pending_approval",
+    "created_at": "2026-12-07T20:34:00+05:30"
+   }
+  },
+  "S101": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T3",
+   "transcript": null,
+   "fields": {
+    "issue": "traffic jam",
+    "location": "Shabash"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-463e031e",
+    "trip_id": "T3",
+    "message_id": "S101",
+    "type": "consignee_warning",
+    "to_party_id": "P-MAHAJAN",
+    "to_phone": "+919000000023",
+    "language": "pa",
+    "draft_text": "ਸਤਿਕਾਰਯੋਗ ਮਹਾਜਨ ਕੋਲਡ ਸਟੋਰੇਜ ਜੀ,\nਸ਼ਬਾਸ਼ ਵਿਖੇ ਟ੍ਰੈਫਿਕ ਜਾਮ ਕਾਰਨ ਟਰੱਕ MH15JK9034 ਵਿੱਚ ਲੱਦਾ ਅਨਾਰ ਦਾ ਮਾਲ ਦੇਰੀ ਨਾਲ ਪਹੁੰਚੇਗਾ. ਨਵਾਂ ਅਨੁਮਾਨਿਤ ਸਮਾਂ 06 Dec 02:00 AM ਹੈ. ਕਿਰਪਾ ਕਰਕੇ ਆਪਣੀ ਤਿਆਰੀ ਅਨੁਸਾਰ ਪ੍ਰਬੰਧ ਕਰ ਲਓ.\nਧੰਨਵਾਦ,\nਸ਼੍ਰੀ ਸਾਈ ਰੋਡਲਾਈਨਜ਼, ਨਾਸਿਕ",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S101",
+      "kind": "text",
+      "summary": "Shabash, Dhule ke aage police ne road band kiya hai, 4 ghante se jam hai, maza aa raha hai",
+      "media_path": null
+     },
+     {
+      "message_id": "S101",
+      "kind": "computed",
+      "summary": "ETA 2026-12-05T18:00 -> 2026-12-06T02:00, 8.0h late, penalty exposure INR 0",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "pending_approval",
+    "created_at": "2026-12-07T20:52:00+05:30"
+   }
+  },
+  "S102": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T3",
+   "transcript": null,
+   "fields": {
+    "issue": "brake failure",
+    "location": "Dhule"
+   },
+   "match_conf": 0.925,
+   "action": {
+    "id": "A-fec54027",
+    "trip_id": "T3",
+    "message_id": "S102",
+    "type": "consignee_warning",
+    "to_party_id": "P-MAHAJAN",
+    "to_phone": "+919000000023",
+    "language": "pa",
+    "draft_text": "ਸਤਿਕਾਰਯੋਗ Mahajan Cold Storage ਜੀ, ਨਮਸਕਾਰ. ਸਾਡਾ ਟਰੱਕ MH15JK9034, ਜਿਸ ਵਿੱਚ ਅਨਾਰ (pomegranate) ਲੱਦਿਆ ਹੋਇਆ ਹੈ, ਬ੍ਰੇਕ ਫੇਲ੍ਹ ਹੋਣ ਕਾਰਨ ਧੂਲੇ (Dhule) ਵਿਖੇ ਰੁਕਿਆ ਹੋਇਆ ਹੈ. ਨਵਾਂ ਅਨੁਮਾਨਿਤ ਪਹੁੰਚਣ ਦਾ ਸਮਾਂ 06 Dec 02:00 AM ਹੈ. ਕਿਰਪਾ ਕਰਕੇ ਇਸ ਅਨੁਸਾਰ ਤਿਆਰੀ ਰੱਖੋ. ਧੰਨਵਾਦ.\nShree Sai Roadlines, Nashik",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S102",
+      "kind": "text",
+      "summary": "Wah bhai wah, Dhule ke paas brake fail ho gaya, kya kamaal ki gaadi hai, mistri bulaya hai",
+      "media_path": null
+     },
+     {
+      "message_id": "S102",
+      "kind": "computed",
+      "summary": "ETA 2026-12-05T18:00 -> 2026-12-06T02:00, 8.0h late, penalty exposure INR 0",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.778,
+    "gate_reasons": [],
+    "status": "pending_approval",
+    "created_at": "2026-12-07T21:15:00+05:30"
+   }
+  },
+  "S103": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T1",
+   "transcript": null,
+   "fields": {
+    "issue": "brake failure",
+    "location": "Nashik"
+   },
+   "match_conf": 0.925,
+   "action": {
+    "id": "A-80bff61e",
+    "trip_id": "T1",
+    "message_id": "S103",
+    "type": "consignee_warning",
+    "to_party_id": "P-SHARMA",
+    "to_phone": "+919000000021",
+    "language": "hi",
+    "draft_text": "आदरणीय Sharma Traders,\nसूचित किया जाता है कि नासिक में ट्रक MH15GH4521 (प्याज) में ब्रेक फेल्योर की समस्या हुई है। इस कारण माल का नया अनुमानित पहुंच समय 06 Dec, 06:00 PM है। कृपया इसी अनुसार व्यवस्था रखें।\nधन्यवाद,\nShree Sai Roadlines, Nashik",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S103",
+      "kind": "text",
+      "summary": "Wah bhai wah, Nashik ke paas brake fail ho gaya, kya kamaal ki gaadi hai, mistri bulaya hai",
+      "media_path": null
+     },
+     {
+      "message_id": "S103",
+      "kind": "computed",
+      "summary": "ETA 2026-12-06T10:00 -> 2026-12-06T18:00, 8.0h late, penalty exposure INR 0",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.795,
+    "gate_reasons": [],
+    "status": "pending_approval",
+    "created_at": "2026-12-07T21:54:00+05:30"
+   }
+  },
+  "S104": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T5",
+   "transcript": null,
+   "fields": {
+    "issue": "traffic jam",
+    "location": "Shabash"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-951ad4b7",
+    "trip_id": "T5",
+    "message_id": "S104",
+    "type": "consignee_warning",
+    "to_party_id": "P-VIDARBHA",
+    "to_phone": "+919000000024",
+    "language": "pa",
+    "draft_text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ. ਵਿਦਰਭ ਇਨਫਰਾ ਪ੍ਰੋਜੈਕਟਸ ਜੀ, ਟਰੱਕ MH12PQ3345 ਵਿੱਚ ਲਿਜਾਇਆ ਜਾ ਰਿਹਾ ਸਟੀਲ ਰਾਡਜ਼ ਦਾ ਮਾਲ ਸ਼ਬਾਸ਼ ਵਿਖੇ ਟ੍ਰੈਫਿਕ ਜਾਮ ਕਾਰਨ ਰੁਕਿਆ ਹੋਇਆ ਹੈ. ਨਵਾਂ ਅਨੁਮਾਨਿਤ ਪਹੁੰਚਣ ਦਾ ਸਮਾਂ 06 Dec, 08:00 PM ਹੈ. ਕਿਰਪਾ ਕਰਕੇ ਇਸ ਅਨੁਸਾਰ ਤਿਆਰੀ ਰੱਖੋ. ਧੰਨਵਾਦ.\nਸ਼੍ਰੀ ਸਾਈ ਰੋਡਲਾਈਨਜ਼, ਨਾਸਿਕ",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S104",
+      "kind": "text",
+      "summary": "Shabash, Ahmednagar ke aage police ne road band kiya hai, 4 ghante se jam hai, maza aa raha hai",
+      "media_path": null
+     },
+     {
+      "message_id": "S104",
+      "kind": "computed",
+      "summary": "ETA 2026-12-06T12:00 -> 2026-12-06T20:00, 8.0h late, penalty exposure INR 167",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "pending_approval",
+    "created_at": "2026-12-07T22:31:00+05:30"
+   }
+  },
+  "S105": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T2",
+   "transcript": null,
+   "fields": {
+    "issue": "brake failure",
+    "location": "Nashik"
+   },
+   "match_conf": 0.625,
+   "action": {
+    "id": "A-2260bf06",
+    "trip_id": "T2",
+    "message_id": "S105",
+    "type": "consignee_warning",
+    "to_party_id": "P-KHAN",
+    "to_phone": "+919000000022",
+    "language": "hi",
+    "draft_text": "आदरणीय Khan Brothers जी, नमस्कार। Shree Sai Roadlines, Nashik की ओर से सूचित है कि ट्रक MH41AK7788 में लदे प्याज के माल में Nashik में ब्रेक फेल्योर की समस्या हुई है। नया अनुमानित समय 26 Oct, शाम 04:00 PM है। कृपया सूचना नोट करें। धन्यवाद। — Shree Sai Roadlines, Nashik",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S105",
+      "kind": "text",
+      "summary": "Wah bhai wah, Nashik ke paas brake fail ho gaya, kya kamaal ki gaadi hai, mistri bulaya hai",
+      "media_path": null
+     },
+     {
+      "message_id": "S105",
+      "kind": "computed",
+      "summary": "ETA 2026-10-26T08:00 -> 2026-10-26T16:00, 8.0h late, penalty exposure INR 0",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.625,
+    "gate_reasons": [
+     "low trip confidence (0.62)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-07T23:05:00+05:30"
+   }
+  },
+  "S106": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T6",
+   "transcript": null,
+   "fields": {
+    "issue": "traffic jam",
+    "location": "Shabash"
+   },
+   "match_conf": 0.525,
+   "action": {
+    "id": "A-1a77909c",
+    "trip_id": "T6",
+    "message_id": "S106",
+    "type": "consignee_warning",
+    "to_party_id": "P-BHIWANDI",
+    "to_phone": "+919000000025",
+    "language": "en",
+    "draft_text": "Dear Bhiwandi Warehousing, this is Shree Sai Roadlines, Nashik. Truck MH12RS6677 carrying steel coils is held up at Shabash due to a traffic jam. The revised ETA is 04 Dec 04:00 PM. We regret the inconvenience and will keep you updated. Regards, Shree Sai Roadlines, Nashik",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S106",
+      "kind": "text",
+      "summary": "Shabash, Panvel ke aage police ne road band kiya hai, 4 ghante se jam hai, maza aa raha hai",
+      "media_path": null
+     },
+     {
+      "message_id": "S106",
+      "kind": "computed",
+      "summary": "ETA 2026-12-04T08:00 -> 2026-12-04T16:00, 8.0h late, penalty exposure INR 167",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.525,
+    "gate_reasons": [
+     "low trip confidence (0.53)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-07T23:37:00+05:30"
+   }
+  },
+  "S107": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T5",
+   "transcript": null,
+   "fields": {
+    "issue": "traffic jam",
+    "location": "Shabash"
+   },
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-38b65200",
+    "trip_id": "T5",
+    "message_id": "S107",
+    "type": "consignee_warning",
+    "to_party_id": "P-VIDARBHA",
+    "to_phone": "+919000000024",
+    "language": "pa",
+    "draft_text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ. ਵਿਦਰਭ ਇਨਫਰਾ ਪ੍ਰੋਜੈਕਟਸ ਜੀ, ਟਰੱਕ MH12PQ3345 ਵਿੱਚ ਲਿਜਾਇਆ ਜਾ ਰਿਹਾ ਸਟੀਲ ਰਾਡਜ਼ ਦਾ ਮਾਲ ਸ਼ਬਾਸ਼ ਵਿਖੇ ਟ੍ਰੈਫਿਕ ਜਾਮ ਕਾਰਨ ਰੁਕਿਆ ਹੋਇਆ ਹੈ. ਨਵਾਂ ਅਨੁਮਾਨਿਤ ਪਹੁੰਚਣ ਦਾ ਸਮਾਂ 06 Dec, 08:00 PM ਹੈ. ਕਿਰਪਾ ਕਰਕੇ ਇਸ ਅਨੁਸਾਰ ਤਿਆਰੀ ਰੱਖੋ. ਧੰਨਵਾਦ.\nਸ਼੍ਰੀ ਸਾਈ ਰੋਡਲਾਈਨਜ਼, ਨਾਸਿਕ",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S107",
+      "kind": "text",
+      "summary": "Shabash, Aurangabad ke aage police ne road band kiya hai, 4 ghante se jam hai, maza aa raha hai",
+      "media_path": null
+     },
+     {
+      "message_id": "S107",
+      "kind": "computed",
+      "summary": "ETA 2026-12-06T12:00 -> 2026-12-06T20:00, 8.0h late, penalty exposure INR 167",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "pending_approval",
+    "created_at": "2026-12-07T23:57:00+05:30"
+   }
+  },
+  "S108": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T2",
+   "transcript": null,
+   "fields": {
+    "issue": "brake failure",
+    "location": "Nashik"
+   },
+   "match_conf": 0.625,
+   "action": {
+    "id": "A-e399c386",
+    "trip_id": "T2",
+    "message_id": "S108",
+    "type": "consignee_warning",
+    "to_party_id": "P-KHAN",
+    "to_phone": "+919000000022",
+    "language": "hi",
+    "draft_text": "आदरणीय Khan Brothers जी, नमस्कार। Shree Sai Roadlines, Nashik की ओर से सूचित है कि ट्रक MH41AK7788 में लदे प्याज के माल में Nashik में ब्रेक फेल्योर की समस्या हुई है। नया अनुमानित समय 26 Oct, शाम 04:00 PM है। कृपया सूचना नोट करें। धन्यवाद। — Shree Sai Roadlines, Nashik",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S108",
+      "kind": "text",
+      "summary": "Wah bhai wah, Nashik ke paas brake fail ho gaya, kya kamaal ki gaadi hai, mistri bulaya hai",
+      "media_path": null
+     },
+     {
+      "message_id": "S108",
+      "kind": "computed",
+      "summary": "ETA 2026-10-26T08:00 -> 2026-10-26T16:00, 8.0h late, penalty exposure INR 0",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.625,
+    "gate_reasons": [
+     "low trip confidence (0.62)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-08T00:12:00+05:30"
+   }
+  },
+  "S109": {
+   "language": "hi",
+   "msg_type": "status_update",
+   "trip_id": "T3",
+   "transcript": null,
+   "fields": {
+    "location": "Dhule"
+   },
+   "match_conf": 0.925,
+   "action": {
+    "id": "A-8bee58e0",
+    "trip_id": "T3",
+    "message_id": "S109",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Dhule",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S109",
+      "kind": "text",
+      "summary": "धुले cross kar liya bhai, aage nikal gaye hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.925,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-08T00:22:00+05:30"
+   }
+  },
+  "S110": {
+   "language": "hi",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T1",
+   "transcript": null,
+   "fields": {
+    "issue": "brake failure",
+    "location": "Malegaon",
+    "person": "mistri"
+   },
+   "match_conf": 0.925,
+   "action": {
+    "id": "A-80687908",
+    "trip_id": "T1",
+    "message_id": "S110",
+    "type": "consignee_warning",
+    "to_party_id": "P-SHARMA",
+    "to_phone": "+919000000021",
+    "language": "hi",
+    "draft_text": "आदरणीय शर्मा ट्रेडर्स,\nनमस्कार। ट्रक MH15GH4521 (प्याज) मालेगांव में ब्रेक फेल होने की समस्या के कारण रुकी है। संशोधित अनुमानित पहुँच: 06 Dec, शाम 06:00 PM। असुविधा के लिए खेद है, कृपया सहयोग बनाए रखें।\nधन्यवाद,\nShree Sai Roadlines, Nashik",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S110",
+      "kind": "text",
+      "summary": "भाई Malegaon ke paas brake fail हो गया hai, mistri बुलाया hai",
+      "media_path": null
+     },
+     {
+      "message_id": "S110",
+      "kind": "computed",
+      "summary": "ETA 2026-12-06T10:00 -> 2026-12-06T18:00, 8.0h late, penalty exposure INR 0",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.623,
+    "gate_reasons": [
+     "low type confidence (0.62)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-08T00:33:00+05:30"
+   }
+  },
+  "S111": {
+   "language": "hi",
+   "msg_type": "status_update",
+   "trip_id": "T4",
+   "transcript": null,
+   "fields": {
+    "location": "Dhule"
+   },
+   "match_conf": 0.625,
+   "action": {
+    "id": "A-a91c27e7",
+    "trip_id": "T4",
+    "message_id": "S111",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Dhule",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S111",
+      "kind": "text",
+      "summary": "धुले cross kar liya bhai, aage nikal gaye hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.625,
+    "gate_reasons": [
+     "low trip confidence (0.62)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-08T01:07:00+05:30"
+   }
+  },
+  "S112": {
+   "language": "hi",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T1",
+   "transcript": null,
+   "fields": {
+    "issue": "brake failure",
+    "location": "Malegaon",
+    "person": "mistri"
+   },
+   "match_conf": 0.925,
+   "action": {
+    "id": "A-9cc6ec0f",
+    "trip_id": "T1",
+    "message_id": "S112",
+    "type": "consignee_warning",
+    "to_party_id": "P-SHARMA",
+    "to_phone": "+919000000021",
+    "language": "hi",
+    "draft_text": "आदरणीय शर्मा ट्रेडर्स,\nनमस्कार। ट्रक MH15GH4521 (प्याज) मालेगांव में ब्रेक फेल होने की समस्या के कारण रुकी है। संशोधित अनुमानित पहुँच: 06 Dec, शाम 06:00 PM। असुविधा के लिए खेद है, कृपया सहयोग बनाए रखें।\nधन्यवाद,\nShree Sai Roadlines, Nashik",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S112",
+      "kind": "text",
+      "summary": "भाई Malegaon ke paas brake fail हो गया hai, mistri बुलाया hai",
+      "media_path": null
+     },
+     {
+      "message_id": "S112",
+      "kind": "computed",
+      "summary": "ETA 2026-12-06T10:00 -> 2026-12-06T18:00, 8.0h late, penalty exposure INR 0",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.623,
+    "gate_reasons": [
+     "low type confidence (0.62)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-08T01:19:00+05:30"
+   }
+  },
+  "S113": {
+   "language": "hi",
+   "msg_type": "status_update",
+   "trip_id": "T4",
+   "transcript": null,
+   "fields": {
+    "location": "Dhule"
+   },
+   "match_conf": 0.625,
+   "action": {
+    "id": "A-e6d38ce8",
+    "trip_id": "T4",
+    "message_id": "S113",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Dhule",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S113",
+      "kind": "text",
+      "summary": "धुले cross kar liya bhai, aage nikal gaye hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.625,
+    "gate_reasons": [
+     "low trip confidence (0.62)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-08T01:58:00+05:30"
+   }
+  },
+  "S114": {
+   "language": "hi",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T4",
+   "transcript": null,
+   "fields": {
+    "issue": "brake failure",
+    "location": "Dhule",
+    "person": "mistri"
+   },
+   "match_conf": 0.625,
+   "action": {
+    "id": "A-1672b096",
+    "trip_id": "T4",
+    "message_id": "S114",
+    "type": "consignee_warning",
+    "to_party_id": "P-SHARMA",
+    "to_phone": "+919000000021",
+    "language": "hi",
+    "draft_text": "सम्माननीय Sharma Traders, नमस्कार। Shree Sai Roadlines, नाशिक की ओर से सूचित है कि ट्रक MH15EF2210 (सोयाबीन) में ब्रेक फेल्योर की समस्या हुई है और ट्रक इस समय धुले में है। संशोधित अनुमानित आगमन समय 05 Dec, सुबह 04:00 AM है। कृपया अपनी व्यवस्था तदनुसार रखें। धन्यवाद।\n— Shree Sai Roadlines, नाशिक",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S114",
+      "kind": "text",
+      "summary": "भाई Dhule ke paas brake fail हो गया hai, mistri बुलाया hai",
+      "media_path": null
+     },
+     {
+      "message_id": "S114",
+      "kind": "computed",
+      "summary": "ETA 2026-12-04T20:00 -> 2026-12-05T04:00, 8.0h late, penalty exposure INR 0",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.625,
+    "gate_reasons": [
+     "low type confidence (0.68)",
+     "low trip confidence (0.62)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-08T02:20:00+05:30"
+   }
+  },
+  "S115": {
+   "language": "hi",
+   "msg_type": "status_update",
+   "trip_id": "T4",
+   "transcript": null,
+   "fields": {
+    "location": "Dhule"
+   },
+   "match_conf": 0.625,
+   "action": {
+    "id": "A-1e194abd",
+    "trip_id": "T4",
+    "message_id": "S115",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Dhule",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S115",
+      "kind": "text",
+      "summary": "धुले cross kar liya bhai, aage nikal gaye hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.625,
+    "gate_reasons": [
+     "low trip confidence (0.62)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-08T02:29:00+05:30"
+   }
+  },
+  "S116": {
+   "language": "hi",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T3",
+   "transcript": null,
+   "fields": {
+    "issue": "brake failure",
+    "location": "Malegaon",
+    "person": "mistri"
+   },
+   "match_conf": 0.925,
+   "action": {
+    "id": "A-479154a3",
+    "trip_id": "T3",
+    "message_id": "S116",
+    "type": "consignee_warning",
+    "to_party_id": "P-MAHAJAN",
+    "to_phone": "+919000000023",
+    "language": "pa",
+    "draft_text": "ਸਤਿਕਾਰਯੋਗ ਮਹਾਜਨ ਕੋਲਡ ਸਟੋਰੇਜ, ਸਾਡਾ ਟਰੱਕ MH15JK9034 (ਅਨਾਰ ਦੀ ਲੋਡਿੰਗ), ਮਾਲੇਗਾਓਂ ਵਿੱਚ ਬ੍ਰੇਕ ਫੇਲ੍ਹ ਹੋਣ ਕਾਰਨ ਰੁਕਿਆ ਹੋਇਆ ਹੈ. ਨਵਾਂ ਅਨੁਮਾਨਿਤ ਪਹੁੰਚ ਸਮਾਂ 06 Dec, ਸਵੇਰੇ 02:00 AM ਹੈ. ਕਿਰਪਾ ਕਰਕੇ ਇਸ ਅਨੁਸਾਰ ਤਿਆਰੀ ਰੱਖੋ. ਧੰਨਵਾਦ.\n\nShree Sai Roadlines, Nashik",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S116",
+      "kind": "text",
+      "summary": "भाई Malegaon ke paas brake fail हो गया hai, mistri बुलाया hai",
+      "media_path": null
+     },
+     {
+      "message_id": "S116",
+      "kind": "computed",
+      "summary": "ETA 2026-12-05T18:00 -> 2026-12-06T02:00, 8.0h late, penalty exposure INR 0",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.623,
+    "gate_reasons": [
+     "low type confidence (0.62)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-08T02:46:00+05:30"
+   }
+  },
+  "S117": {
+   "language": "hi",
+   "msg_type": "status_update",
+   "trip_id": "T3",
+   "transcript": null,
+   "fields": {
+    "location": "Dhule"
+   },
+   "match_conf": 0.925,
+   "action": {
+    "id": "A-ba4cc00e",
+    "trip_id": "T3",
+    "message_id": "S117",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Dhule",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S117",
+      "kind": "text",
+      "summary": "धुले cross kar liya bhai, aage nikal gaye hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.925,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-08T02:53:00+05:30"
+   }
+  },
+  "S118": {
+   "language": "hi",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T3",
+   "transcript": null,
+   "fields": {
+    "issue": "brake failure",
+    "location": "Dhule",
+    "person": "mistri"
+   },
+   "match_conf": 0.925,
+   "action": {
+    "id": "A-86589f62",
+    "trip_id": "T3",
+    "message_id": "S118",
+    "type": "consignee_warning",
+    "to_party_id": "P-MAHAJAN",
+    "to_phone": "+919000000023",
+    "language": "pa",
+    "draft_text": "ਸਤਿਕਾਰਯੋਗ Mahajan Cold Storage ਜੀ, ਨਮਸਕਾਰ. ਸਾਡਾ ਟਰੱਕ MH15JK9034, ਜਿਸ ਵਿੱਚ ਅਨਾਰ (pomegranate) ਲੱਦਿਆ ਹੋਇਆ ਹੈ, ਬ੍ਰੇਕ ਫੇਲ੍ਹ ਹੋਣ ਕਾਰਨ ਧੂਲੇ (Dhule) ਵਿਖੇ ਰੁਕਿਆ ਹੋਇਆ ਹੈ. ਨਵਾਂ ਅਨੁਮਾਨਿਤ ਪਹੁੰਚਣ ਦਾ ਸਮਾਂ 06 Dec 02:00 AM ਹੈ. ਕਿਰਪਾ ਕਰਕੇ ਇਸ ਅਨੁਸਾਰ ਤਿਆਰੀ ਰੱਖੋ. ਧੰਨਵਾਦ.\nShree Sai Roadlines, Nashik",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S118",
+      "kind": "text",
+      "summary": "भाई Dhule ke paas brake fail हो गया hai, mistri बुलाया hai",
+      "media_path": null
+     },
+     {
+      "message_id": "S118",
+      "kind": "computed",
+      "summary": "ETA 2026-12-05T18:00 -> 2026-12-06T02:00, 8.0h late, penalty exposure INR 0",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.681,
+    "gate_reasons": [
+     "low type confidence (0.68)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-08T03:21:00+05:30"
+   }
+  },
+  "S119": {
+   "language": "hi",
+   "msg_type": "status_update",
+   "trip_id": "T4",
+   "transcript": null,
+   "fields": {
+    "location": "Dhule"
+   },
+   "match_conf": 0.625,
+   "action": {
+    "id": "A-ceb008a6",
+    "trip_id": "T4",
+    "message_id": "S119",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "status update @ Dhule",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S119",
+      "kind": "text",
+      "summary": "धुले cross kar liya bhai, aage nikal gaye hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.625,
+    "gate_reasons": [
+     "low trip confidence (0.62)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-08T03:43:00+05:30"
+   }
+  },
+  "S120": {
+   "language": "hi",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T1",
+   "transcript": null,
+   "fields": {
+    "issue": "brake failure",
+    "location": "Dhule",
+    "person": "mistri"
+   },
+   "match_conf": 0.925,
+   "action": {
+    "id": "A-eb9d6423",
+    "trip_id": "T1",
+    "message_id": "S120",
+    "type": "consignee_warning",
+    "to_party_id": "P-SHARMA",
+    "to_phone": "+919000000021",
+    "language": "hi",
+    "draft_text": "आदरणीय Sharma Traders,\nआपका माल (प्याज़) ले जा रहा ट्रक MH15GH4521 धुले में ब्रेक फेल होने के कारण रुका हुआ है। संशोधित अनुमानित पहुँच समय 06 Dec, 06:00 PM है। कृपया इस सूचना को ध्यान में रखें।\nधन्यवाद,\nShree Sai Roadlines, नासिक",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S120",
+      "kind": "text",
+      "summary": "भाई Dhule ke paas brake fail हो गया hai, mistri बुलाया hai",
+      "media_path": null
+     },
+     {
+      "message_id": "S120",
+      "kind": "computed",
+      "summary": "ETA 2026-12-06T10:00 -> 2026-12-06T18:00, 8.0h late, penalty exposure INR 0",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.681,
+    "gate_reasons": [
+     "low type confidence (0.68)"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-08T04:03:00+05:30"
+   }
+  },
+  "S121": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": null,
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH15JK9034",
+    "extra_truck_no": "MH41AK7788",
+    "location": "Dhule",
+    "person": "Bhai"
+   },
+   "match_conf": 0.0,
+   "action": {
+    "id": "A-f545e675",
+    "trip_id": null,
+    "message_id": "S121",
+    "type": "ask_human",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "Could not match this message to a trip.",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S121",
+      "kind": "text",
+      "summary": "Bhai MH15JK9034 aur MH41AK7788 dono Dhule cross kar gayi hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.0,
+    "gate_reasons": [
+     "no trip matched"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-08T04:10:00+05:30"
+   }
+  },
+  "S122": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": null,
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH15JK9034",
+    "extra_truck_no": "MH15EF2210",
+    "location": "Dhule",
+    "person": "Bhai"
+   },
+   "match_conf": 0.0,
+   "action": {
+    "id": "A-cb4113e0",
+    "trip_id": null,
+    "message_id": "S122",
+    "type": "ask_human",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "Could not match this message to a trip.",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S122",
+      "kind": "text",
+      "summary": "Bhai MH15JK9034 aur MH15EF2210 dono Dhule cross kar gayi hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.0,
+    "gate_reasons": [
+     "no trip matched"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-08T04:22:00+05:30"
+   }
+  },
+  "S123": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": null,
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH15EF2210",
+    "extra_truck_no": "MH15JK9034",
+    "location": "Dhule",
+    "person": "Bhai"
+   },
+   "match_conf": 0.0,
+   "action": {
+    "id": "A-974d48ca",
+    "trip_id": null,
+    "message_id": "S123",
+    "type": "ask_human",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "Could not match this message to a trip.",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S123",
+      "kind": "text",
+      "summary": "Bhai MH15EF2210 aur MH15JK9034 dono Dhule cross kar gayi hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.0,
+    "gate_reasons": [
+     "no trip matched"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-08T05:01:00+05:30"
+   }
+  },
+  "S124": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": null,
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH12RS6677",
+    "extra_truck_no": "MH41AK7788",
+    "amount_inr": 6677.0,
+    "location": "Dhule",
+    "person": "Bhai"
+   },
+   "match_conf": 0.0,
+   "action": {
+    "id": "A-6fe4e2e3",
+    "trip_id": null,
+    "message_id": "S124",
+    "type": "ask_human",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "Could not match this message to a trip.",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S124",
+      "kind": "text",
+      "summary": "Bhai MH12RS6677 aur MH41AK7788 dono Dhule cross kar gayi hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.0,
+    "gate_reasons": [
+     "no trip matched"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-08T05:23:00+05:30"
+   }
+  },
+  "S125": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": null,
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH12PQ3345",
+    "extra_truck_no": "MH15GH4521",
+    "location": "Dhule",
+    "person": "Bhai"
+   },
+   "match_conf": 0.0,
+   "action": {
+    "id": "A-911312cb",
+    "trip_id": null,
+    "message_id": "S125",
+    "type": "ask_human",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "Could not match this message to a trip.",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S125",
+      "kind": "text",
+      "summary": "Bhai MH12PQ3345 aur MH15GH4521 dono Dhule cross kar gayi hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.0,
+    "gate_reasons": [
+     "no trip matched"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-08T05:35:00+05:30"
+   }
+  },
+  "S126": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": null,
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH15JK9034",
+    "extra_truck_no": "MH15GH4521",
+    "location": "Dhule",
+    "person": "Bhai"
+   },
+   "match_conf": 0.0,
+   "action": {
+    "id": "A-4db5a5a3",
+    "trip_id": null,
+    "message_id": "S126",
+    "type": "ask_human",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "Could not match this message to a trip.",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S126",
+      "kind": "text",
+      "summary": "Bhai MH15JK9034 aur MH15GH4521 dono Dhule cross kar gayi hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.0,
+    "gate_reasons": [
+     "no trip matched"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-08T05:51:00+05:30"
+   }
+  },
+  "S127": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": null,
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH15EF2210",
+    "extra_truck_no": "MH12PQ3345",
+    "location": "Dhule",
+    "person": "Bhai"
+   },
+   "match_conf": 0.0,
+   "action": {
+    "id": "A-a43571c3",
+    "trip_id": null,
+    "message_id": "S127",
+    "type": "ask_human",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "Could not match this message to a trip.",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S127",
+      "kind": "text",
+      "summary": "Bhai MH15EF2210 aur MH12PQ3345 dono Dhule cross kar gayi hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.0,
+    "gate_reasons": [
+     "no trip matched"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-08T06:00:00+05:30"
+   }
+  },
+  "S128": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": null,
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH15EF2210",
+    "extra_truck_no": "MH15GH4521",
+    "location": "Dhule",
+    "person": "Bhai"
+   },
+   "match_conf": 0.0,
+   "action": {
+    "id": "A-22842a3f",
+    "trip_id": null,
+    "message_id": "S128",
+    "type": "ask_human",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "Could not match this message to a trip.",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S128",
+      "kind": "text",
+      "summary": "Bhai MH15EF2210 aur MH15GH4521 dono Dhule cross kar gayi hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.0,
+    "gate_reasons": [
+     "no trip matched"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-08T06:26:00+05:30"
+   }
+  },
+  "S129": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": null,
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH15JK9034",
+    "extra_truck_no": "MH41AK7788",
+    "location": "Dhule",
+    "person": "Bhai"
+   },
+   "match_conf": 0.0,
+   "action": {
+    "id": "A-abb533f5",
+    "trip_id": null,
+    "message_id": "S129",
+    "type": "ask_human",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "Could not match this message to a trip.",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S129",
+      "kind": "text",
+      "summary": "Bhai MH15JK9034 aur MH41AK7788 dono Dhule cross kar gayi hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.0,
+    "gate_reasons": [
+     "no trip matched"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-08T06:38:00+05:30"
+   }
+  },
+  "S130": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": null,
+   "transcript": null,
+   "fields": {
+    "truck_no": "MH12PQ3345",
+    "extra_truck_no": "MH12RS6677",
+    "amount_inr": 6677.0,
+    "location": "Dhule",
+    "person": "Bhai"
+   },
+   "match_conf": 0.0,
+   "action": {
+    "id": "A-48a05c5d",
+    "trip_id": null,
+    "message_id": "S130",
+    "type": "ask_human",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "Could not match this message to a trip.",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S130",
+      "kind": "text",
+      "summary": "Bhai MH12PQ3345 aur MH12RS6677 dono Dhule cross kar gayi hai",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.0,
+    "gate_reasons": [
+     "no trip matched"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-08T06:54:00+05:30"
+   }
+  },
+  "S131": {
+   "language": "en",
+   "msg_type": "status_update",
+   "trip_id": null,
+   "transcript": null,
+   "fields": {},
+   "match_conf": 0.0,
+   "action": {
+    "id": "A-73225841",
+    "trip_id": null,
+    "message_id": "S131",
+    "type": "ask_human",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "Could not match this message to a trip.",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S131",
+      "kind": "text",
+      "summary": "Where is my truck? Please update",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.0,
+    "gate_reasons": [
+     "no trip matched"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-08T07:32:00+05:30"
+   }
+  },
+  "S132": {
+   "language": "en",
+   "msg_type": "status_update",
+   "trip_id": null,
+   "transcript": null,
+   "fields": {},
+   "match_conf": 0.0,
+   "action": {
+    "id": "A-7fe0fd13",
+    "trip_id": null,
+    "message_id": "S132",
+    "type": "ask_human",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "Could not match this message to a trip.",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S132",
+      "kind": "text",
+      "summary": "Where is my truck? Please update",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.0,
+    "gate_reasons": [
+     "no trip matched"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-08T07:48:00+05:30"
+   }
+  },
+  "S133": {
+   "language": "hinglish",
+   "msg_type": "other",
+   "trip_id": null,
+   "transcript": null,
+   "fields": {},
+   "match_conf": 0.0,
+   "action": {
+    "id": "A-7d9d6876",
+    "trip_id": null,
+    "message_id": "S133",
+    "type": "ask_human",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "Could not match this message to a trip.",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S133",
+      "kind": "text",
+      "summary": "Gaadi ka kya hua, koi khabar nahi",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.0,
+    "gate_reasons": [
+     "no trip matched"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-08T08:22:00+05:30"
+   }
+  },
+  "S134": {
+   "language": "hinglish",
+   "msg_type": "other",
+   "trip_id": null,
+   "transcript": null,
+   "fields": {},
+   "match_conf": 0.0,
+   "action": {
+    "id": "A-5ae51d05",
+    "trip_id": null,
+    "message_id": "S134",
+    "type": "ask_human",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "Could not match this message to a trip.",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S134",
+      "kind": "text",
+      "summary": "Gaadi ka kya hua, koi khabar nahi",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.0,
+    "gate_reasons": [
+     "no trip matched"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-08T09:01:00+05:30"
+   }
+  },
+  "S135": {
+   "language": "hinglish",
+   "msg_type": "other",
+   "trip_id": null,
+   "transcript": null,
+   "fields": {},
+   "match_conf": 0.0,
+   "action": {
+    "id": "A-a5653ddd",
+    "trip_id": null,
+    "message_id": "S135",
+    "type": "ask_human",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "Could not match this message to a trip.",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S135",
+      "kind": "text",
+      "summary": "Gaadi ka kya hua, koi khabar nahi",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.0,
+    "gate_reasons": [
+     "no trip matched"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-08T09:22:00+05:30"
+   }
+  },
+  "S136": {
+   "language": "hinglish",
+   "msg_type": "other",
+   "trip_id": null,
+   "transcript": null,
+   "fields": {
+    "person": "Bhai"
+   },
+   "match_conf": 0.0,
+   "action": {
+    "id": "A-283ef8d6",
+    "trip_id": null,
+    "message_id": "S136",
+    "type": "ask_human",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "Could not match this message to a trip.",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S136",
+      "kind": "text",
+      "summary": "Bhai gaadi kahan hai? Kab tak aayegi?",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.0,
+    "gate_reasons": [
+     "no trip matched"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-08T09:31:00+05:30"
+   }
+  },
+  "S137": {
+   "language": "en",
+   "msg_type": "status_update",
+   "trip_id": null,
+   "transcript": null,
+   "fields": {},
+   "match_conf": 0.0,
+   "action": {
+    "id": "A-58984a36",
+    "trip_id": null,
+    "message_id": "S137",
+    "type": "ask_human",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "Could not match this message to a trip.",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S137",
+      "kind": "text",
+      "summary": "Where is my truck? Please update",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.0,
+    "gate_reasons": [
+     "no trip matched"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-08T09:44:00+05:30"
+   }
+  },
+  "S138": {
+   "language": "hinglish",
+   "msg_type": "other",
+   "trip_id": null,
+   "transcript": null,
+   "fields": {},
+   "match_conf": 0.0,
+   "action": {
+    "id": "A-2c83439f",
+    "trip_id": null,
+    "message_id": "S138",
+    "type": "ask_human",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "Could not match this message to a trip.",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S138",
+      "kind": "text",
+      "summary": "Maal kab tak aayega bhai kya?",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.0,
+    "gate_reasons": [
+     "no trip matched"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-08T09:54:00+05:30"
+   }
+  },
+  "S139": {
+   "language": "hinglish",
+   "msg_type": "other",
+   "trip_id": null,
+   "transcript": null,
+   "fields": {},
+   "match_conf": 0.0,
+   "action": {
+    "id": "A-39a94c8d",
+    "trip_id": null,
+    "message_id": "S139",
+    "type": "ask_human",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "Could not match this message to a trip.",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S139",
+      "kind": "text",
+      "summary": "Gaadi ka kya hua, koi khabar nahi",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.0,
+    "gate_reasons": [
+     "no trip matched"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-08T10:16:00+05:30"
+   }
+  },
+  "S140": {
+   "language": "en",
+   "msg_type": "status_update",
+   "trip_id": null,
+   "transcript": null,
+   "fields": {},
+   "match_conf": 0.0,
+   "action": {
+    "id": "A-a795b966",
+    "trip_id": null,
+    "message_id": "S140",
+    "type": "ask_human",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "Could not match this message to a trip.",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S140",
+      "kind": "text",
+      "summary": "Where is my truck? Please update",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.0,
+    "gate_reasons": [
+     "no trip matched"
+    ],
+    "status": "pending_approval",
+    "created_at": "2026-12-08T10:23:00+05:30"
+   }
+  },
+  "S141": {
+   "language": "en",
+   "msg_type": "other",
+   "trip_id": "T4",
+   "transcript": null,
+   "fields": {},
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-908a41bb",
+    "trip_id": "T4",
+    "message_id": "S141",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "other",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S141",
+      "kind": "text",
+      "summary": "ok",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-08T11:02:00+05:30"
+   }
+  },
+  "S142": {
+   "language": "en",
+   "msg_type": "other",
+   "trip_id": "T5",
+   "transcript": null,
+   "fields": {},
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-c16fb008",
+    "trip_id": "T5",
+    "message_id": "S142",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "other",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S142",
+      "kind": "text",
+      "summary": "ok",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-08T11:42:00+05:30"
+   }
+  },
+  "S143": {
+   "language": "en",
+   "msg_type": "other",
+   "trip_id": "T1",
+   "transcript": null,
+   "fields": {},
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-6c90206b",
+    "trip_id": "T1",
+    "message_id": "S143",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "other",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S143",
+      "kind": "text",
+      "summary": "asdf",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-08T12:05:00+05:30"
+   }
+  },
+  "S144": {
+   "language": "en",
+   "msg_type": "other",
+   "trip_id": "T1",
+   "transcript": null,
+   "fields": {},
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-722fc062",
+    "trip_id": "T1",
+    "message_id": "S144",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "other",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S144",
+      "kind": "text",
+      "summary": "...",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-08T12:27:00+05:30"
+   }
+  },
+  "S145": {
+   "language": "en",
+   "msg_type": "other",
+   "trip_id": "T6",
+   "transcript": null,
+   "fields": {},
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-80b91c77",
+    "trip_id": "T6",
+    "message_id": "S145",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "other",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S145",
+      "kind": "text",
+      "summary": "😂😂",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-08T12:48:00+05:30"
+   }
+  },
+  "S146": {
+   "language": "en",
+   "msg_type": "other",
+   "trip_id": "T6",
+   "transcript": null,
+   "fields": {},
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-cc8e6518",
+    "trip_id": "T6",
+    "message_id": "S146",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "other",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S146",
+      "kind": "text",
+      "summary": "asdf",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-08T13:26:00+05:30"
+   }
+  },
+  "S147": {
+   "language": "en",
+   "msg_type": "other",
+   "trip_id": "T4",
+   "transcript": null,
+   "fields": {},
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-657a73c9",
+    "trip_id": "T4",
+    "message_id": "S147",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "other",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S147",
+      "kind": "text",
+      "summary": "ok",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-08T14:03:00+05:30"
+   }
+  },
+  "S148": {
+   "language": "en",
+   "msg_type": "other",
+   "trip_id": "T6",
+   "transcript": null,
+   "fields": {},
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-343a131a",
+    "trip_id": "T6",
+    "message_id": "S148",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "other",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S148",
+      "kind": "text",
+      "summary": "...",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-08T14:12:00+05:30"
+   }
+  },
+  "S149": {
+   "language": "en",
+   "msg_type": "other",
+   "trip_id": "T5",
+   "transcript": null,
+   "fields": {},
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-230e7a5a",
+    "trip_id": "T5",
+    "message_id": "S149",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "other",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S149",
+      "kind": "text",
+      "summary": "😂😂",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-08T14:23:00+05:30"
+   }
+  },
+  "S150": {
+   "language": "en",
+   "msg_type": "other",
+   "trip_id": "T5",
+   "transcript": null,
+   "fields": {},
+   "match_conf": 0.825,
+   "action": {
+    "id": "A-99b084af",
+    "trip_id": "T5",
+    "message_id": "S150",
+    "type": "record_evidence",
+    "to_party_id": null,
+    "to_phone": null,
+    "language": "hi",
+    "draft_text": "other",
+    "amount_inr": null,
+    "value_inr": null,
+    "proactive": false,
+    "dedupe_key": null,
+    "evidence": [
+     {
+      "message_id": "S150",
+      "kind": "text",
+      "summary": "hmm",
+      "media_path": null
+     }
+    ],
+    "confidence": 0.825,
+    "gate_reasons": [],
+    "status": "recorded",
+    "created_at": "2026-12-08T14:51:00+05:30"
+   }
+  }
+ }
+}

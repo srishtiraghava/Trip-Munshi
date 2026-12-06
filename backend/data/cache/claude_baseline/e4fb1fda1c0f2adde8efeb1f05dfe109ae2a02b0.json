@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": "T1",
+ "fields": {
+  "location": "Dhule",
+  "truck_no": "MH15GH4521",
+  "issue": "Sender +919811100001 is not a registered party or driver. Same sender also reported MH15JK9034 and MH41AK7788, which are other trips' trucks, so the source is unverified."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.45,
+ "draft_text": "Raju ji, ek unregistered number (+919811100001) se S092 aaya hai: MH15GH4521 (T1, driver Ramesh Yadav) Dhule cross kar gayi. Yeh number kisi party ya driver se linked nahi hai aur isi number se S087 aur S088 mein doosri trucks (MH15JK9034, MH41AK7788) ki bhi location aayi hai. Kripya Ramesh se seedha confirm karein. Tab tak T1 ki status 'in_transit' hi maani jaayegi."
+}

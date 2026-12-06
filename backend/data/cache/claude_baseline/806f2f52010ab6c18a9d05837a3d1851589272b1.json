@@ -1,0 +1,14 @@
+{
+ "language": "en",
+ "msg_type": "status_update",
+ "trip_id": "T6",
+ "fields": {
+  "location": "Panvel",
+  "truck_no": "MH12RS6677",
+  "issue": "Location conflict: T6 is logged as at_unloading at Bhiwandi Warehousing gate 3 since 2026-12-04 08:00, but driver D-BALU keeps reporting 'left Panvel' on 2026-12-06 (S010, S015, S018, S019, S024). Possible stale or misattributed messages, or a missing unloading event."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.5,
+ "draft_text": "ਬਾਲੂ ਜੀ, ਟਰੱਕ MH12RS6677 ਦਾ ਰਿਕਾਰਡ ਭਿਵੰਡੀ ਗੇਟ 3 'ਤੇ 4 ਦਸੰਬਰ ਸਵੇਰੇ 8 ਵਜੇ ਪਹੁੰਚਣ ਦਾ ਦਿਖਾ ਰਿਹਾ ਹੈ, ਪਰ ਅੱਜ ਤੁਹਾਡੇ ਸੰਦੇਸ਼ ਪਨਵੇਲ ਤੋਂ ਨਿਕਲਣ ਦੇ ਆ ਰਹੇ ਹਨ। ਕਿਰਪਾ ਕਰਕੇ ਦੱਸੋ ਕਿ ਟਰੱਕ ਇਸ ਵੇਲੇ ਕਿੱਥੇ ਹੈ ਅਤੇ ਅਨਲੋਡਿੰਗ ਕਦੋਂ ਹੋਈ ਜਾਂ ਕਦੋਂ ਹੋਵੇਗੀ।"
+}

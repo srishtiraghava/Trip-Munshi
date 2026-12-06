@@ -1,0 +1,17 @@
+{
+ "entities": [
+  {
+   "text": "Shirpur",
+   "label": "location",
+   "score": 0.6083984375,
+   "start": 0,
+   "end": 7,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

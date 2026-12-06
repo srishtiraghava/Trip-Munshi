@@ -1,0 +1,13 @@
+{
+ "language": "en",
+ "msg_type": "other",
+ "trip_id": null,
+ "fields": {
+  "issue": "Repeated truck status inquiries from an unregistered number (+917000000004); no truck number or trip reference given",
+  "truck_no": null
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.3,
+ "draft_text": "Thank you for your message. We are checking on your consignment. Please share your truck number or trip/LR details so we can give you an accurate update."
+}

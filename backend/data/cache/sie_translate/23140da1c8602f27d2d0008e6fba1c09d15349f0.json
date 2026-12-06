@@ -1,0 +1,15 @@
+{
+ "model": "google/madlad400-3b-mt",
+ "text": "We're out of Maleganj, brother, everything's fine.",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 15,
+  "completion_tokens": 16,
+  "total_tokens": 31,
+  "credits_charged": 10,
+  "rate_book_version": "2026-12-03-production-bootstrap-v70",
+  "credits_charged_decimal": "10.000000"
+ },
+ "attempt_id": "8c32c386218b4d26864e86b7cc5d0220",
+ "ttft_ms": 262.22410399999774
+}

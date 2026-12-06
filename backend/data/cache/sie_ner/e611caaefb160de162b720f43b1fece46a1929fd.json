@@ -1,0 +1,25 @@
+{
+ "entities": [
+  {
+   "text": "Malegana",
+   "label": "location",
+   "score": 0.79541015625,
+   "start": 82,
+   "end": 90,
+   "bbox": null
+  },
+  {
+   "text": "mechanic",
+   "label": "person",
+   "score": 0.62451171875,
+   "start": 111,
+   "end": 119,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

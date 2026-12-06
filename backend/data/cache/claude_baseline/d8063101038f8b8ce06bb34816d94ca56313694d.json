@@ -1,0 +1,19 @@
+{
+ "language": "hi",
+ "msg_type": "shortage_claim",
+ "trip_id": "T1",
+ "fields": {
+  "location": "Indore",
+  "truck_no": null,
+  "net_weight_kg": null,
+  "gross_weight_kg": null,
+  "tare_weight_kg": null,
+  "slip_no": null,
+  "shortage_kg": 300,
+  "issue": "Consignee claims 300 kg short on 'yesterday's truck' (Sharma Traders, Indore). Truck not named. T1 (MH15GH4521, loaded 18000 kg, ETA 2026-12-06) fits by date, but T1 has no arrival or unloading event and T4 also goes to Sharma. Repeated claims S059-S068 give varying shortages (150-300 kg) for the same truck. Our tolerance is 0.5% (about 90 kg). No dispatch or unloading weighbridge slip for this trip is on record, so the claim cannot be disputed yet."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.5,
+ "draft_text": "नमस्ते जी। आपका संदेश मिल गया है। कृपया बताइए कि कल कौन सी गाड़ी का नंबर था और अनलोडिंग के समय आपके कांटे की पर्ची (weighbridge slip) की कॉपी भेज दीजिए। हम अपनी लोडिंग पर्ची से मिलान करके जल्द जवाब देंगे।"
+}

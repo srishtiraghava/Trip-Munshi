@@ -1,0 +1,14 @@
+{
+ "language": "pa",
+ "msg_type": "status_update",
+ "trip_id": "T1",
+ "fields": {
+  "location": "Nashik (as stated by driver)",
+  "truck_no": "MH15GH4521",
+  "issue": "Driver says they have just left Nashik on 06/12 at 07:33, but the last record for MH15GH4521 is a Sendhwa toll on 05/12 at 16:02, and T1 was loaded at Nashik on 04/12. Either the message is stale or the position is wrong. Needs confirmation before any consignee update."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.5,
+ "draft_text": ""
+}

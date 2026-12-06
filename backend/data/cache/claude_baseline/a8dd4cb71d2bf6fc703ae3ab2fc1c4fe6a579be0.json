@@ -1,0 +1,14 @@
+{
+ "language": "pa",
+ "msg_type": "payment_query",
+ "trip_id": "T2",
+ "fields": {
+  "location": "Surat",
+  "truck_no": "MH41AK7788",
+  "issue": "Driver asking whether payment for Surat trip (T2) has arrived; driver requests advance. Invoice dated 2026-10-28, 30-day credit (K-PATIL) has lapsed."
+ },
+ "action_type": "payment_followup",
+ "amount_inr": 38000,
+ "confidence": 0.8,
+ "draft_text": "ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਜੀ, ਪਟੇਲ ਓਨੀਅਨ ਕੰਪਨੀ। ਟ੍ਰਿਪ T2 (MH41AK7788, ਲਾਸਲਗਾਓਂ ਤੋਂ ਸੂਰਤ, ਪਿਆਜ਼) ਦਾ ਬਿੱਲ 28 ਅਕਤੂਬਰ 2026 ਨੂੰ ਭੇਜਿਆ ਗਿਆ ਸੀ। 30 ਦਿਨ ਦੀ ਕ੍ਰੈਡਿਟ ਮਿਆਦ ਪੂਰੀ ਹੋ ਚੁੱਕੀ ਹੈ। ਕਿਰਾਇਆ ₹38,000 ਦਾ ਭੁਗਤਾਨ ਕਿਰਪਾ ਕਰਕੇ ਜਲਦੀ ਕਰ ਦਿਓ। ਧੰਨਵਾਦ।"
+}

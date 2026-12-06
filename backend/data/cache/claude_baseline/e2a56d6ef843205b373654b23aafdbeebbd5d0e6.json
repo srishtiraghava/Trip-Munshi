@@ -1,0 +1,15 @@
+{
+ "language": "hi",
+ "msg_type": "shortage_claim",
+ "trip_id": null,
+ "fields": {
+  "location": "Indore",
+  "truck_no": null,
+  "shortage_kg": 250,
+  "issue": "Consignee Sharma Traders claims 250 kg short on 'kal wali gaadi' (yesterday's truck). Their figures conflict across today's messages (300, 150, then 250 kg). Two Sharma trips could fit: T1 (MH15GH4521, onion, ETA 6 Dec) and T4 (MH15EF2210, soybean, ETA 4 Dec). No weighbridge slip or unloading event is on file for either. Contract K-MAHA tolerance is 0.5% (about 90 kg on 18,000 kg), so 250 kg would exceed tolerance if it applies to T1, but it cannot be disputed without our loading slip."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.45,
+ "draft_text": "नमस्ते जी, आपका संदेश मिल गया है। कृपया बताएं कि कौन सी गाड़ी (ट्रक नंबर) और कौन सी तारीख की खेप है, और आपके कांटे की पर्ची (slip) की फोटो भेजें। हमारी कांटा पर्ची देखकर जल्द जवाब देंगे। धन्यवाद।"
+}

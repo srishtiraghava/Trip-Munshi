@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "breakdown_delay",
+ "trip_id": null,
+ "fields": {
+  "location": "Nashik",
+  "truck_no": null,
+  "issue": "brake failure reported near Nashik, mechanic called (sarcastic tone)"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.35,
+ "draft_text": "Raju bhai, driver Sunil Pawar (+919000000032) ka message aaya hai: Nashik ke paas brake fail, mistri bulaya hai. Truck number nahi diya. Sunil ka number D-SUNIL ke saath T2 (MH41AK7788) se match karta hai, lekin T2 system mein delivered dikhai deta hai aur aaj ke earlier messages mein MH41AK7788 Nashik aur Saputara cross karti dikhti hai. Kaunsi truck aur trip hai, aur kya breakdown sach mein hua hai, please confirm karein. Consignee ko delay notice abhi nahi bheja gaya."
+}

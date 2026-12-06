@@ -1,0 +1,15 @@
+{
+ "model": "google/madlad400-3b-mt",
+ "text": "The brake of Ganesh's car has failed near Dhule",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 20,
+  "completion_tokens": 15,
+  "total_tokens": 35,
+  "credits_charged": 10,
+  "rate_book_version": "2026-12-03-production-bootstrap-v70",
+  "credits_charged_decimal": "10.000000"
+ },
+ "attempt_id": "02e53d6272004507b55f3752ae64e085",
+ "ttft_ms": 252.4879449999986
+}

@@ -1,0 +1,15 @@
+{
+ "model": "google/madlad400-3b-mt",
+ "text": "There's been a traffic jam in front of Aurangabad for 3 hours, police have closed the road",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 23,
+  "completion_tokens": 23,
+  "total_tokens": 46,
+  "credits_charged": 14,
+  "rate_book_version": "2026-12-03-production-bootstrap-v70",
+  "credits_charged_decimal": "14.000000"
+ },
+ "attempt_id": "b94cf7e3b4344ea7b5cecc38126a1a6f",
+ "ttft_ms": 373.08808000000226
+}

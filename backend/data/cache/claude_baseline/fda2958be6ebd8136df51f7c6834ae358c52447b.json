@@ -1,0 +1,13 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": "T4",
+ "fields": {
+  "location": "Dhule (crossed, moving ahead)",
+  "truck_no": "MH15EF2210"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.6,
+ "draft_text": "Raju ji, MH15EF2210 (Mohan Lal, T4, soybean, Nashik to Indore) ke baare mein confirm karna hai. 02:20 par driver ne Dhule ke paas brake fail hone aur mistri bulane ki report ki thi. 02:29 par likha ki Dhule cross kar liya aur aage nikal gaye. Yeh messages repeat ho rahe hain. Kripya driver se phone par confirm karein ki brake theek hua ya nahi aur truck safe hai ya nahi. T4 ki ETA 4 Dec 20:00 thi, ab truck late hai. Sharma Traders ya Mahalaxmi ko abhi koi message nahi bheja gaya hai."
+}

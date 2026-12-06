@@ -1,0 +1,14 @@
+{
+ "language": "hi",
+ "msg_type": "breakdown_delay",
+ "trip_id": null,
+ "fields": {
+  "location": "Saputara",
+  "issue": "puncture, tyre being changed",
+  "truck_no": null
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.5,
+ "draft_text": ""
+}

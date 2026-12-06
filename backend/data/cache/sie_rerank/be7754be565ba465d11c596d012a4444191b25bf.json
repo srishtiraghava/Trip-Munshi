@@ -1,0 +1,24 @@
+{
+ "model": "Qwen/Qwen3-Reranker-0.6B",
+ "scores": [
+  {
+   "item_id": "T3",
+   "score": 0.02219926007091999,
+   "rank": 0
+  },
+  {
+   "item_id": "T1",
+   "score": 5.630908708553761e-05,
+   "rank": 1
+  }
+ ],
+ "usage": {
+  "input_tokens": 168,
+  "input_tokens_details": {
+   "content_tokens": 24
+  },
+  "credits_charged": 1,
+  "credits_charged_decimal": "1.000000",
+  "rate_book_version": "2026-12-03-production-bootstrap-v70"
+ }
+}

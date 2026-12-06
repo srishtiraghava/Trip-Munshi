@@ -1,0 +1,25 @@
+{
+ "entities": [
+  {
+   "text": "Sir",
+   "label": "person",
+   "score": 0.83349609375,
+   "start": 41,
+   "end": 44,
+   "bbox": null
+  },
+  {
+   "text": "Nasik",
+   "label": "city",
+   "score": 0.77880859375,
+   "start": 61,
+   "end": 66,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

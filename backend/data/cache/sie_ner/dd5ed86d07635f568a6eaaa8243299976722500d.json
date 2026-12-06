@@ -1,0 +1,33 @@
+{
+ "entities": [
+  {
+   "text": "200 kg",
+   "label": "weight",
+   "score": 0.88330078125,
+   "start": 117,
+   "end": 123,
+   "bbox": null
+  },
+  {
+   "text": "goods",
+   "label": "goods",
+   "score": 0.900390625,
+   "start": 133,
+   "end": 138,
+   "bbox": null
+  },
+  {
+   "text": "goods",
+   "label": "goods",
+   "score": 0.91650390625,
+   "start": 163,
+   "end": 168,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

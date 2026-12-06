@@ -1,0 +1,15 @@
+{
+ "model": "google/madlad400-3b-mt",
+ "text": "😂😂",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 6,
+  "completion_tokens": 3,
+  "total_tokens": 9,
+  "credits_charged": 3,
+  "rate_book_version": "2026-12-03-production-bootstrap-v70",
+  "credits_charged_decimal": "3.000000"
+ },
+ "attempt_id": "94820b2317d146b6aade2be544e4ff69",
+ "ttft_ms": 77.60727699997005
+}

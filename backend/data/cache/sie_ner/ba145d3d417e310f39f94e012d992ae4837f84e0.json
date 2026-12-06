@@ -1,0 +1,25 @@
+{
+ "entities": [
+  {
+   "text": "Shabash",
+   "label": "location",
+   "score": 0.8740234375,
+   "start": 0,
+   "end": 7,
+   "bbox": null
+  },
+  {
+   "text": "Aurangabad",
+   "label": "city",
+   "score": 0.8349609375,
+   "start": 9,
+   "end": 19,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": "T3",
+ "fields": {
+  "location": "Dhule",
+  "truck_no": "MH15JK9034",
+  "issue": "Sender number +919811100001 is not in the party list; truck matches T3 (driver D-GANESH, +919000000033)"
+ },
+ "action_type": "record_evidence",
+ "amount_inr": null,
+ "confidence": 0.7,
+ "draft_text": ""
+}

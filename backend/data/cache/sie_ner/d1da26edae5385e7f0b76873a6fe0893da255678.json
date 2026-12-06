@@ -1,0 +1,25 @@
+{
+ "entities": [
+  {
+   "text": "Bhai",
+   "label": "person",
+   "score": 0.80322265625,
+   "start": 0,
+   "end": 4,
+   "bbox": null
+  },
+  {
+   "text": "Ahmednagar",
+   "label": "city",
+   "score": 0.84228515625,
+   "start": 16,
+   "end": 26,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

@@ -1,0 +1,20 @@
+{
+ "language": "hi",
+ "msg_type": "shortage_claim",
+ "trip_id": null,
+ "fields": {
+  "location": "Indore",
+  "truck_no": null,
+  "net_weight_kg": null,
+  "gross_weight_kg": null,
+  "tare_weight_kg": null,
+  "slip_no": null,
+  "amount_inr": null,
+  "shortage_kg": 250,
+  "issue": "Sharma Traders claims 250 kg short on 'kal wali gaadi'; S062 repeats S061 (250 kg). Earlier claims S059/S060 said 300 kg and 150 kg for the same delivery. Two Sharma trips could match (T1 MH15GH4521 in transit, T4 MH15EF2210 soybean, ETA 04 Dec, still open). No delivery or weighbridge slip on file."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.4,
+ "draft_text": "सेठ/Raju जी, Sharma Traders (Indore) ने कल वाली गाड़ी में माल कम होने का दावा किया है। उनके तीन संदेश (S059–S061) में 300, 150 और 250 किलो बताए गए हैं, और S062 उसी 250 किलो का दोहराव है। यह किस ट्रिप का है, T1 (MH15GH4521) या T4 (MH15EF2210)? दोनों Indore जा रहे हैं। हमारे कांटे की पर्ची (weighbridge slip) और लोडिंग वजन भेजें, तभी जवाब दे पाऊंगा। अभी कोई कटौती स्वीकार न करें।"
+}

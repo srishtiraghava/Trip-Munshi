@@ -1,0 +1,12 @@
+{
+ "language": "unknown",
+ "msg_type": "other",
+ "trip_id": "T6",
+ "fields": {
+  "issue": "emoji-only message, no operational content"
+ },
+ "action_type": "record_evidence",
+ "amount_inr": null,
+ "confidence": 0.6,
+ "draft_text": ""
+}

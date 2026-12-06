@@ -1,0 +1,10 @@
+{
+ "language": "unknown",
+ "msg_type": "other",
+ "trip_id": "T5",
+ "fields": {},
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.3,
+ "draft_text": "Imran bhai, T5 (MH12PQ3345) ka kya status hai? Koi problem ho to batao."
+}

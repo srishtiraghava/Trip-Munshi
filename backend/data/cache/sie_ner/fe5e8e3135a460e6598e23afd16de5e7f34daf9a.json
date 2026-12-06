@@ -1,0 +1,57 @@
+{
+ "entities": [
+  {
+   "text": "Malegaon",
+   "label": "location",
+   "score": 0.8896484375,
+   "start": 4,
+   "end": 12,
+   "bbox": null
+  },
+  {
+   "text": "brake fail",
+   "label": "vehicle problem",
+   "score": 0.5322265625,
+   "start": 21,
+   "end": 31,
+   "bbox": null
+  },
+  {
+   "text": "mistri",
+   "label": "person",
+   "score": 0.9453125,
+   "start": 44,
+   "end": 50,
+   "bbox": null
+  },
+  {
+   "text": "Brother",
+   "label": "person",
+   "score": 0.689453125,
+   "start": 62,
+   "end": 69,
+   "bbox": null
+  },
+  {
+   "text": "Malegaon",
+   "label": "location",
+   "score": 0.85693359375,
+   "start": 70,
+   "end": 78,
+   "bbox": null
+  },
+  {
+   "text": "mistri",
+   "label": "person",
+   "score": 0.92529296875,
+   "start": 97,
+   "end": 103,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

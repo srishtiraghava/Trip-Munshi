@@ -1,0 +1,14 @@
+{
+ "language": "pa",
+ "msg_type": "breakdown_delay",
+ "trip_id": "T1",
+ "fields": {
+  "location": "near Nashik (driver's words; conflicts with last report, Shirpur cross at 12:53)",
+  "truck_no": "MH15GH4521",
+  "issue": "brake failure, mechanic called"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.7,
+ "draft_text": "ਰਮੇਸ਼ ਜੀ, ਬ੍ਰੇਕ ਫੇਲ ਹੋਣ ਦੀ ਖ਼ਬਰ ਮਿਲ ਗਈ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਟਰੱਕ ਸੁਰੱਖਿਅਤ ਥਾਂ 'ਤੇ ਰੋਕੋ ਅਤੇ ਚਲਾਓ ਨਾ। ਆਪਣੀ ਹੁਣ ਦੀ ਸਹੀ ਲੋਕੇਸ਼ਨ ਭੇਜੋ, ਕਿਉਂਕਿ ਆਖ਼ਰੀ ਰਿਪੋਰਟ ਸ਼ਿਰਪੁਰ ਦੀ ਸੀ। ਮਿਸਤਰੀ ਕਦੋਂ ਤੱਕ ਪਹੁੰਚੇਗਾ ਅਤੇ ਬ੍ਰੇਕ ਠੀਕ ਹੋਣ ਵਿੱਚ ਕਿੰਨਾ ਸਮਾਂ ਲੱਗੇਗਾ? ਸ਼ਰਮਾ ਟਰੇਡਰਜ਼ (ਇੰਦੌਰ) ਨੂੰ ਦੇਰੀ ਬਾਰੇ ਦੱਸਣ ਲਈ ਇਹ ਜਾਣਕਾਰੀ ਚਾਹੀਦੀ ਹੈ।"
+}

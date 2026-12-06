@@ -1,0 +1,14 @@
+{
+ "language": "pa",
+ "msg_type": "status_update",
+ "trip_id": "T6",
+ "fields": {
+  "location": "Dhule",
+  "truck_no": "MH12RS6677",
+  "issue": "Driver reports Dhule crossing, but T6 (Pune to Bhiwandi, via Lonavala/Panvel) does not route through Dhule and is already marked at_unloading at Bhiwandi since 2026-12-04. Message also names MH41AK7788, which is T2 (already delivered, driver Sunil Pawar)."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.3,
+ "draft_text": "ਬਾਈ ਜੀ, ਤੁਹਾਡਾ ਸੁਨੇਹਾ ਮਿਲ ਗਿਆ। ਕ੍ਰਿਪਾ ਕਰਕੇ ਦੱਸੋ ਕਿ ਤੁਹਾਡਾ ਟਰੱਕ MH12RS6677 ਇਸ ਵੇਲੇ ਕਿੱਥੇ ਹੈ ਅਤੇ ਕੀ ਇਹ ਅਜੇ ਭਿਵੰਡੀ ਵਿੱਚ ਹੀ ਹੈ। ਨਾਲ ਹੀ MH41AK7788 ਬਾਰੇ ਵੀ ਦੱਸੋ, ਕਿਉਂਕਿ ਉਹ ਟਰੱਕ ਸਾਡੇ ਰਿਕਾਰਡ ਵਿੱਚ ਪਹਿਲਾਂ ਹੀ ਡਿਲੀਵਰ ਹੋ ਚੁੱਕਾ ਹੈ।"
+}

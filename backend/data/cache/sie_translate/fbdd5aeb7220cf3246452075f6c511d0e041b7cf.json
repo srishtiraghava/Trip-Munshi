@@ -1,0 +1,15 @@
+{
+ "model": "google/madlad400-3b-mt",
+ "text": "The brake has failed near Malegana, we have called the mechanic",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 22,
+  "completion_tokens": 15,
+  "total_tokens": 37,
+  "credits_charged": 10,
+  "rate_book_version": "2026-12-03-production-bootstrap-v70",
+  "credits_charged_decimal": "10.000000"
+ },
+ "attempt_id": "2ad257dcd7e84b749a378bffc0ab55bc",
+ "ttft_ms": 252.71870699999965
+}

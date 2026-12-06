@@ -1,0 +1,13 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": "T6",
+ "fields": {
+  "location": "Lonavala",
+  "truck_no": "MH12RS6677"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.3,
+ "draft_text": "Raju bhai, MH12RS6677 (T6, Pune to Bhiwandi) ke baare mein ek WhatsApp aaya hai: \"Lonavala cross kar gayi hai, ja rahe hai\" (+919833300003, 18:32). Ye number kisi driver ka nahi hai, aur T6 ke driver Balu Jadhav ka number +919000000036 hai. Record ke hisaab se ye gaadi 4 Dec ko 08:00 par Bhiwandi gate 3 pahunch chuki hai aur abhi at_unloading hai, to ye message galat ya purana lag raha hai. Please check karke batayein ki gaadi kahan hai, aur Balu se confirm kar lein."
+}

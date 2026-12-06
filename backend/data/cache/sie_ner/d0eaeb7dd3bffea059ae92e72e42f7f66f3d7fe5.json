@@ -1,0 +1,25 @@
+{
+ "entities": [
+  {
+   "text": "Nasik",
+   "label": "city",
+   "score": 0.71875,
+   "start": 46,
+   "end": 51,
+   "bbox": null
+  },
+  {
+   "text": "mechanic",
+   "label": "person",
+   "score": 0.85888671875,
+   "start": 66,
+   "end": 74,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

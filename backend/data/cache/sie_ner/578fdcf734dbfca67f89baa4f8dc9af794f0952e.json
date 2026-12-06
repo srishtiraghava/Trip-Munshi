@@ -1,0 +1,17 @@
+{
+ "entities": [
+  {
+   "text": "mechanic",
+   "label": "person",
+   "score": 0.71826171875,
+   "start": 83,
+   "end": 91,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

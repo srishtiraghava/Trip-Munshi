@@ -1,0 +1,33 @@
+{
+ "entities": [
+  {
+   "text": "Sir",
+   "label": "person",
+   "score": 0.89501953125,
+   "start": 48,
+   "end": 51,
+   "bbox": null
+  },
+  {
+   "text": "money",
+   "label": "money amount",
+   "score": 0.767578125,
+   "start": 67,
+   "end": 72,
+   "bbox": null
+  },
+  {
+   "text": "I",
+   "label": "person",
+   "score": 0.72900390625,
+   "start": 81,
+   "end": 82,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

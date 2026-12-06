@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "breakdown_delay",
+ "trip_id": "T5",
+ "fields": {
+  "location": "Jalna (ahead)",
+  "truck_no": "MH12PQ3345",
+  "issue": "Road blocked by police, about 2 hours of jam ahead of Jalna; ETA 2026-12-06 12:00 with 6h late grace on K-DECCAN"
+ },
+ "action_type": "record_evidence",
+ "amount_inr": null,
+ "confidence": 0.7,
+ "draft_text": ""
+}

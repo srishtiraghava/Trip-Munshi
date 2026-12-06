@@ -1,0 +1,25 @@
+{
+ "entities": [
+  {
+   "text": "Gary",
+   "label": "person",
+   "score": 0.97265625,
+   "start": 47,
+   "end": 51,
+   "bbox": null
+  },
+  {
+   "text": "stuff",
+   "label": "goods",
+   "score": 0.5869140625,
+   "start": 68,
+   "end": 73,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

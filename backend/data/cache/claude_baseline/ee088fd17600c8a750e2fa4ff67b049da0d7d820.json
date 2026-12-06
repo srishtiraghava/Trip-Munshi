@@ -1,0 +1,15 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": "T5",
+ "fields": {
+  "truck_no": "MH12PQ3345",
+  "location": "Dhule",
+  "other_truck_no": "MH12RS6677",
+  "issue": "Sender claims MH12PQ3345 and MH12RS6677 both crossed Dhule. T5 (MH12PQ3345) route is Pune-Ahmednagar-Aurangabad-Jalna-Amravati-Nagpur, which does not pass Dhule. T6 (MH12RS6677) is already at Bhiwandi unloading gate 3 since 2026-12-04. Same Dhule-cross text appears repeatedly today from several drivers, possibly a copy-paste or group-forward."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.3,
+ "draft_text": "Raju ji, Imran (MH12PQ3345) ne WhatsApp pe likha hai ki MH12PQ3345 aur MH12RS6677 dono Dhule cross kar gayi. Lekin T5 ka route Pune-Nagpur hai (Dhule se nahi jaata) aur MH12RS6677 pehle se Bhiwandi gate 3 pe unloading mein hai. Aaj subah se kai drivers ka yahi message aa raha hai (brake fail, Dhule cross). Kripya confirm karein ki ye sahi hai ya message galat group se aaya hai. Jab tak confirm nahi hota, koi customer ya consignee ko message nahi bheja gaya hai."
+}

@@ -1,0 +1,15 @@
+{
+ "model": "google/madlad400-3b-mt",
+ "text": "Punctured near Saputara, changing tires",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 19,
+  "completion_tokens": 12,
+  "total_tokens": 31,
+  "credits_charged": 8,
+  "rate_book_version": "2026-12-03-production-bootstrap-v70",
+  "credits_charged_decimal": "8.000000"
+ },
+ "attempt_id": "4e8d1f5e4f31479da9425ce199e3586e",
+ "ttft_ms": 210.52181100000666
+}

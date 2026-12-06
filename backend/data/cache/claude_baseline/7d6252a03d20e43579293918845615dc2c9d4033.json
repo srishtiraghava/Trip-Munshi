@@ -1,0 +1,13 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": null,
+ "fields": {
+  "truck_no": "MH15 (partial)",
+  "issue": "Unknown sender asking location and ETA of an MH15 truck; three active trips use MH15 plates (T1, T3, T4)"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.3,
+ "draft_text": "Namaste, aap kaunse truck ki baat kar rahe hain? Please poori truck number aur apna naam/company batayein, phir hum status bata denge."
+}

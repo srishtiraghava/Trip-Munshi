@@ -1,0 +1,20 @@
+{
+ "language": "hi",
+ "msg_type": "status_update",
+ "trip_id": "T6",
+ "fields": {
+  "location": "Panvel",
+  "truck_no": null,
+  "net_weight_kg": null,
+  "gross_weight_kg": null,
+  "tare_weight_kg": null,
+  "slip_no": null,
+  "amount_inr": null,
+  "shortage_kg": null,
+  "issue": "Trip T6 shows arrival at Bhiwandi Warehousing gate 3 on 2026-12-04 08:00 and status at_unloading, but driver Balu (+919000000036) is sending 'left Panvel' messages on 2026-12-06 (12:32, 13:24, 13:53, 16:02, 16:41, 18:01), which repeat the same text. Current location and unloading status are unclear."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.6,
+ "draft_text": "भाई, T6 (MH12RS6677) का रिकॉर्ड Bhiwandi Warehousing gate 3 पर 4 दिसंबर सुबह 8 बजे पहुंचना दिखा रहा है। आज आपके संदेश में Panvel से निकलने की बात लिखी है। कृपया बताएं: ट्रक अभी कहां है, और unloading हुई या नहीं?"
+}

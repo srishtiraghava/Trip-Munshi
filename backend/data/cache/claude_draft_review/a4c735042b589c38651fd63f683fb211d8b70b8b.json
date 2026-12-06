@@ -1,0 +1,7 @@
+{
+ "back_translation": "Hello Khan Foods ji, vehicle MH41AK7788 arrived on 4 Dec 2026 at 08:00 AM. The first 24 hours were free. After that, a detention charge of 18 hours applies. The rate is ₹1500 per 24 hours (₹62.5 per hour), so 18 hours × ₹62.5 = ₹1125 total amount. Please make the payment at the earliest. Thank you, Shree Sai Roadlines, Nashik",
+ "fluency": 4,
+ "politeness": 4,
+ "faithfulness": 4,
+ "issues": "1) The message states 18 billable hours but gives no departure or exit time, so the figure cannot be verified from the message itself. 2) No invoice number, payment method, or bank/UPI details are given, which a detention invoice would normally include. 3) 'कृपया शीघ्र भुगतान करें' is polite, but 'at the earliest' is somewhat direct for a payment demand; a softer phrasing or a due date would be more typical. Arithmetic is correct: 1500/24 = 62.5 and 18 × 62.5 = 1125."
+}

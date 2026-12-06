@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": "T3",
+ "fields": {
+  "location": "Dhule (crossed, heading onward)",
+  "truck_no": "MH15JK9034",
+  "issue": "Conflicts with S116 (02:46): same driver reported brake failure near Malegaon, which is before Dhule on the route. Seven minutes cannot cover that distance. Brake status and actual position need confirmation."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.6,
+ "draft_text": "Raju bhai, T3 (MH15JK9034, driver Ganesh Shinde) ka 02:53 ka message aaya hai: \"Dhule cross kar liya, aage nikal gaye hain.\" Lekin 02:46 par usi driver ne Malegaon ke paas brake fail hone ki baat kahi thi, aur Malegaon Dhule se pehle hai. Truck abhi kahan hai aur brake ka kya status hai, ye confirm karna zaroori hai. Driver se direct call karke check karein."
+}

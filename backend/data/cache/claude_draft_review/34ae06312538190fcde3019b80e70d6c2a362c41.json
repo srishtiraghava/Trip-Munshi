@@ -1,0 +1,7 @@
+{
+ "back_translation": "Respected Mahajan Cold Storage, Shri Sai Roadlines, Nashik, informs that truck MH15JK9034 (pomegranate consignment) is stopped at Dhule due to brake failure. The new estimated arrival time is 06 Dec, 06:00 PM. We are informing you for your convenience. Thank you. Shri Sai Roadlines, Nashik",
+ "fluency": 4,
+ "politeness": 3,
+ "faithfulness": 4,
+ "issues": "1) No apology for the delay to a cold-storage consignee receiving perishable pomegranates. 2) 'ਨਵਾਂ' (new) implies a prior ETA, but the original ETA is never stated, so the consignee cannot see how much the delay is. 3) The date '06 Dec' has no year and no time zone. 4) No contact person or phone number for follow-up. 5) 'ਆਪ ਜੀ ਦੀ ਸਹੂਲਤ ਲਈ' ('for your convenience') is an odd frame for a delay notice that the consignee is unlikely to experience as convenient. 6) 'ਸੂਚਿਤ ਕੀਤਾ ਜਾਂਦਾ ਹੈ' and 'ਸੂਚਿਤ ਕਰ ਰਹੇ ਹਾਂ' repeat the same verb, which reads as stiff. 7) Ends with a Latin period after 'ਹੈ.' rather than the Gurmukhi full stop '।', a minor inconsistency. The translation itself is faithful; the problems are content gaps and register."
+}

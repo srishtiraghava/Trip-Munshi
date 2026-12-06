@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": "T1",
+ "fields": {
+  "location": "Shirpur",
+  "truck_no": "MH15GH4521",
+  "issue": "Sender +919811100001 is not in the party registry; T1's registered driver is D-RAMESH (+919000000031). Route position is consistent with the trip."
+ },
+ "action_type": "record_evidence",
+ "amount_inr": null,
+ "confidence": 0.75,
+ "draft_text": ""
+}

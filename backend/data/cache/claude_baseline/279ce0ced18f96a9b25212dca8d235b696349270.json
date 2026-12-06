@@ -1,0 +1,15 @@
+{
+ "language": "en",
+ "msg_type": "expense_receipt",
+ "trip_id": "T1",
+ "fields": {
+  "location": "Sendhwa Toll Plaza NH-52",
+  "truck_no": "MH15GH4521",
+  "amount_inr": 785,
+  "issue": null
+ },
+ "action_type": "record_evidence",
+ "amount_inr": 785,
+ "confidence": 0.95,
+ "draft_text": ""
+}

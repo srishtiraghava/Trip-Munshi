@@ -1,0 +1,25 @@
+{
+ "entities": [
+  {
+   "text": "Indore",
+   "label": "city",
+   "score": 0.89892578125,
+   "start": 0,
+   "end": 6,
+   "bbox": null
+  },
+  {
+   "text": "Sharma traders",
+   "label": "person",
+   "score": 0.73388671875,
+   "start": 21,
+   "end": 35,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

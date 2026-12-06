@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": null,
+ "fields": {
+  "issue": "Repeated truck status enquiry from unidentified sender (+919811100001), no truck number given; 4 messages since 08:22 today",
+  "location": null,
+  "truck_no": null
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.2,
+ "draft_text": "Namaste, aapki gaadi ki jaankari abhi check ki ja rahi hai. Kripya apna naam aur truck number bhejein, taaki hum turant sahi update de sakein."
+}

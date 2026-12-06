@@ -1,0 +1,15 @@
+{
+ "model": "google/madlad400-3b-mt",
+ "text": "Saheb Male Gave Sodle Dhulyakade Nigalalo Ahe.",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 25,
+  "completion_tokens": 16,
+  "total_tokens": 41,
+  "credits_charged": 11,
+  "rate_book_version": "2026-12-03-production-bootstrap-v70",
+  "credits_charged_decimal": "11.000000"
+ },
+ "attempt_id": "d99e896f56c44ae7ac774bde50fd4cd1",
+ "ttft_ms": 264.9622559999898
+}

@@ -1,0 +1,25 @@
+{
+ "entities": [
+  {
+   "text": "Bhai",
+   "label": "person",
+   "score": 0.810546875,
+   "start": 0,
+   "end": 4,
+   "bbox": null
+  },
+  {
+   "text": "Lasalgaon",
+   "label": "location",
+   "score": 0.81396484375,
+   "start": 16,
+   "end": 25,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

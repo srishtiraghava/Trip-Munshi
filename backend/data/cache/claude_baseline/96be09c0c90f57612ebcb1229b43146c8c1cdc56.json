@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": null,
+ "fields": {
+  "location": "Dhule",
+  "truck_no": "MH38XX1296",
+  "issue": "none reported; driver says all fine"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.6,
+ "draft_text": ""
+}

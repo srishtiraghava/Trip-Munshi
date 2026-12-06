@@ -1,0 +1,15 @@
+{
+ "model": "google/madlad400-3b-mt",
+ "text": "Dust arrived, food will eat out.",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 15,
+  "completion_tokens": 11,
+  "total_tokens": 26,
+  "credits_charged": 7,
+  "rate_book_version": "2026-12-03-production-bootstrap-v70",
+  "credits_charged_decimal": "7.000000"
+ },
+ "attempt_id": "ba8b2898e1dc442a97f43c3bc3b1cc05",
+ "ttft_ms": 192.40833099999577
+}

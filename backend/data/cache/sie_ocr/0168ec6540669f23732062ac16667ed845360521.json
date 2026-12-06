@@ -1,0 +1,17 @@
+{
+ "entities": [
+  {
+   "text": "KRISHNA WEIGHBRIDGE, PIMPALGAON\nSlip No: 1182\nVehicle No: MH15JK9034\nMaterial: Pomegranate crates\nGross Wt: 17,450 kg\nTare Wt: 8,250 kg\nNet Wt: 9,200 kg\nDate: 05/12/2026 05:05",
+   "label": "markdown",
+   "score": 1.0,
+   "start": null,
+   "end": null,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "zai-org/GLM-OCR"
+}

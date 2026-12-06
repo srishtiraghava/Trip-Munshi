@@ -1,0 +1,25 @@
+{
+ "entities": [
+  {
+   "text": "Saputara",
+   "label": "city",
+   "score": 0.921875,
+   "start": 0,
+   "end": 8,
+   "bbox": null
+  },
+  {
+   "text": "Saputara",
+   "label": "city",
+   "score": 0.93603515625,
+   "start": 63,
+   "end": 71,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "breakdown_delay",
+ "trip_id": "T3",
+ "fields": {
+  "location": "Malegaon",
+  "truck_no": "MH15JK9034",
+  "issue": "brake failure, mechanic called"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.45,
+ "draft_text": "Raju ji, Ganesh Shinde (driver, trip T3, MH15JK9034, Nashik se Jalgaon, pomegranate) ne 02:46 par bataya ki Malegaon ke paas brake fail ho gaya hai aur mistri bulaya hai. Do cheezein clear nahi hain: (1) Ganesh ke pichhle messages mein wo Dhule cross kar chuke the, to abhi asli location Malegaon hai ya Dhule ke aage? (2) T3 ka ETA 5 Dec 18:00 tha, to naya ETA kya hai? Confirm karein to Mahajan Cold Storage (Jalgaon) ko delay ki soochna bhejoon. Tab tak koi message consignee ko nahi bheja gaya."
+}

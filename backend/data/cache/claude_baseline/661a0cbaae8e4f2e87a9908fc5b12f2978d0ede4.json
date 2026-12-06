@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "breakdown_delay",
+ "trip_id": "T3",
+ "fields": {
+  "location": "beyond Dhule",
+  "truck_no": null,
+  "issue": "police closed road ahead of Dhule, about 4 hours jam (driver's sarcastic message, ambiguous)"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.5,
+ "draft_text": "Ganesh bhai, aapka message mila. Kripya batayein ki gaadi ka number kya hai (MH15JK9034 hai?) aur Dhule ke aage road kab tak khulne ki umeed hai. Jam ki confirmation ke baad hi Jalgaon party ko update bhejenge."
+}

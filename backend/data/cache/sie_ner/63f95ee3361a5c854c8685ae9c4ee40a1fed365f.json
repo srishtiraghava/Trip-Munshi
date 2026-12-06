@@ -1,0 +1,17 @@
+{
+ "entities": [
+  {
+   "text": "Dhule",
+   "label": "location",
+   "score": 0.822265625,
+   "start": 46,
+   "end": 51,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

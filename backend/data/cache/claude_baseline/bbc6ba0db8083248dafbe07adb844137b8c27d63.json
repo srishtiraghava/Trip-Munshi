@@ -1,0 +1,14 @@
+{
+ "language": "hi",
+ "msg_type": "breakdown_delay",
+ "trip_id": "T4",
+ "fields": {
+  "location": "Dhule",
+  "truck_no": "MH15EF2210",
+  "issue": "brake failure, mechanic called; conflicts with earlier 01:07 and 01:58 messages saying Dhule was already crossed"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.55,
+ "draft_text": "Raju ji, T4 (MH15EF2210, Mohan Lal, soybean, Nashik to Indore) ka driver ne 02:20 par bataya ki Dhule ke paas brake fail hua hai aur mistri bulaya hai. Lekin 01:07 aur 01:58 ke messages mein wo keh chuka hai ki Dhule cross kar liya. Truck ki exact location, mistri ka status aur ETA confirm karein. Tab tak Sharma Traders (Indore) ko delay ki soochna nahi bheji hai. Ye T4 ka ETA 04 Dec 20:00 tha, to pehle se late hai."
+}

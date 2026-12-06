@@ -1,0 +1,14 @@
+{
+ "language": "pa",
+ "msg_type": "status_update",
+ "trip_id": "T3",
+ "fields": {
+  "location": "Dhule (crossed)",
+  "truck_no": "MH15JK9034",
+  "issue": "Earlier brake failure near Dhule (M11); driver now reports crossing Dhule and moving on. Repair completion not explicitly confirmed. Trip is past its 5 Dec 18:00 ETA."
+ },
+ "action_type": "record_evidence",
+ "amount_inr": null,
+ "confidence": 0.85,
+ "draft_text": ""
+}

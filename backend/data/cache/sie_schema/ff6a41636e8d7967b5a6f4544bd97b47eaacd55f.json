@@ -1,0 +1,12 @@
+{
+ "entities": [],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "data": {
+  "net_weight_kg": "14500",
+  "slip_no": "4412"
+ },
+ "model": "fastino/gliner2-large-v1"
+}

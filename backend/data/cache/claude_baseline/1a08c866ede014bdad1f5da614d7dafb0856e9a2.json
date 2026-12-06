@@ -1,0 +1,14 @@
+{
+ "language": "hi",
+ "msg_type": "breakdown_delay",
+ "trip_id": "T3",
+ "fields": {
+  "location": "Malegaon",
+  "truck_no": "MH15JK9034",
+  "issue": "brake failure, mechanic called"
+ },
+ "action_type": "consignee_warning",
+ "amount_inr": null,
+ "confidence": 0.85,
+ "draft_text": "ਸ਼੍ਰੀਮਾਨ ਜੀ, ਟਰੱਕ MH15JK9034 (ਅਨਾਰ ਦੀ ਲੋਡਿੰਗ) ਮਾਲੇਗਾਓਂ ਨੇੜੇ ਬ੍ਰੇਕ ਫੇਲ ਹੋ ਜਾਣ ਕਾਰਨ ਰੁਕਿਆ ਹੋਇਆ ਹੈ। ਮਿਸਤਰੀ ਬੁਲਾਇਆ ਗਿਆ ਹੈ। ਇਸ ਕਾਰਨ ਜਲਗਾਓਂ ਪਹੁੰਚਣ ਵਿੱਚ ਦੇਰੀ ਹੋਵੇਗੀ। ਨਵਾਂ ਅਨੁਮਾਨਿਤ ਸਮਾਂ ਮਿਲਦਿਆਂ ਹੀ ਅਸੀਂ ਤੁਹਾਨੂੰ ਦੱਸਾਂਗੇ। ਅਸੁਵਿਧਾ ਲਈ ਖ਼ਿਮਾ ਚਾਹੁੰਦੇ ਹਾਂ। ਧੰਨਵਾਦ, ਟਰਾਂਸਪੋਰਟ ਟੀਮ"
+}

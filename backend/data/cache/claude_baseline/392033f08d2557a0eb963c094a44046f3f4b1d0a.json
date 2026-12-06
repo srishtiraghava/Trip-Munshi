@@ -1,0 +1,12 @@
+{
+ "language": "hinglish",
+ "msg_type": "other",
+ "trip_id": null,
+ "fields": {
+  "issue": "Status inquiry about a truck with no truck number. Sender number is not in the parties list, so identity is unknown. May relate to the Dhule brake-failure reports (S118-S130), but this is unverified."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.3,
+ "draft_text": "Namaste, aap kaun si gaadi ke baare mein pooch rahe hain? Kripya truck number aur apna naam bhejiye, hum turant update denge."
+}

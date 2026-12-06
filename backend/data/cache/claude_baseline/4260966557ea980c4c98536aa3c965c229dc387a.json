@@ -1,0 +1,10 @@
+{
+ "language": "unknown",
+ "msg_type": "other",
+ "trip_id": null,
+ "fields": {},
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.15,
+ "draft_text": "Ramesh bhai, aapka message \"asdf\" samajh nahi aaya. Kripya gaadi MH15GH4521 ki sthiti batayein: kahan hain aur kab tak Indore pahunchenge."
+}

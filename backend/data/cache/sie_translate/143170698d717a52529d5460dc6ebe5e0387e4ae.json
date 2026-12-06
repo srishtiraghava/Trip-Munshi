@@ -1,0 +1,15 @@
+{
+ "model": "google/madlad400-3b-mt",
+ "text": "We are out of Nasik, everything is fine",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 18,
+  "completion_tokens": 10,
+  "total_tokens": 28,
+  "credits_charged": 7,
+  "rate_book_version": "2026-12-03-production-bootstrap-v70",
+  "credits_charged_decimal": "7.000000"
+ },
+ "attempt_id": "62d933ef09cb49c49e41506c2a0c8efc",
+ "ttft_ms": 179.06445900000278
+}

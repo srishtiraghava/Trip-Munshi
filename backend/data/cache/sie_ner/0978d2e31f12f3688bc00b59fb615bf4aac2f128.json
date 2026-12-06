@@ -1,0 +1,25 @@
+{
+ "entities": [
+  {
+   "text": "Maleganj",
+   "label": "location",
+   "score": 0.8046875,
+   "start": 52,
+   "end": 60,
+   "bbox": null
+  },
+  {
+   "text": "brother",
+   "label": "person",
+   "score": 0.8544921875,
+   "start": 62,
+   "end": 69,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

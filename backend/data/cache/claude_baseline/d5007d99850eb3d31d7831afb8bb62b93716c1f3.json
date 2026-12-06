@@ -1,0 +1,20 @@
+{
+ "language": "pa",
+ "msg_type": "status_update",
+ "trip_id": "T6",
+ "fields": {
+  "location": "Bhiwandi Warehousing gate 3",
+  "truck_no": "MH12RS6677",
+  "net_weight_kg": 24000,
+  "gross_weight_kg": null,
+  "tare_weight_kg": null,
+  "slip_no": null,
+  "amount_inr": 1800,
+  "shortage_kg": null,
+  "issue": "Unloading not started. Truck waiting at Bhiwandi since arrival on 2026-12-04 08:00 (about 30 hours as of 2026-12-05 14:00). Free waiting 12 h, 18 billable hours at Rs 2,400/day."
+ },
+ "action_type": "detention_invoice",
+ "amount_inr": 1800,
+ "confidence": 0.72,
+ "draft_text": "Dear Deccan Steel Pvt Ltd team,\n\nRegarding Trip T6 (truck MH12RS6677, steel coils, 24,000 kg net, Pune to Bhiwandi). The vehicle reached Bhiwandi Warehousing gate 3 on 04-Dec-2026 at 08:00 and, as of 05-Dec-2026 14:00, unloading has not yet started. Under contract K-DECCAN, 12 free waiting hours apply. Billable waiting is 18 hours at Rs 2,400 per day, which comes to Rs 1,800 so far. The amount continues to accrue until unloading is complete.\n\nInvoice number: [to be issued by accounts]\n\nPlease confirm receipt and arrange unloading at the earliest. We will share the updated detention figure on request.\n\nRegards,\nMunshi, Fleet Operations"
+}

@@ -1,0 +1,14 @@
+{
+ "language": "hi",
+ "msg_type": "breakdown_delay",
+ "trip_id": "T3",
+ "fields": {
+  "location": "Malegaon",
+  "truck_no": "MH15JK9034",
+  "issue": "brake failure near Malegaon, mechanic called; duplicate of S034 (20:02 Dec 6); trip ETA 2026-12-05 18:00 already overdue"
+ },
+ "action_type": "consignee_warning",
+ "amount_inr": null,
+ "confidence": 0.7,
+ "draft_text": "ਨਮਸਕਾਰ ਜੀ। ਟਰੱਕ MH15JK9034 (ਅਨਾਰ, ਨਾਸਿਕ/ਪਿੰਪਲਗਾਂਵ ਤੋਂ ਜਲਗਾਂਵ) ਮਾਲੇਗਾਂਵ ਨੇੜੇ ਬ੍ਰੇਕ ਫੇਲ ਹੋਣ ਕਾਰਨ ਰੁਕਿਆ ਹੋਇਆ ਹੈ ਅਤੇ ਮਕੈਨਿਕ ਬੁਲਾਇਆ ਗਿਆ ਹੈ। ਇਸ ਕਾਰਨ ਡਿਲੀਵਰੀ ਵਿੱਚ ਦੇਰੀ ਹੋ ਰਹੀ ਹੈ। ਮੁਰੰਮਤ ਤੋਂ ਬਾਅਦ ਅਸੀਂ ਨਵਾਂ ਸਮਾਂ ਤੁਹਾਨੂੰ ਤੁਰੰਤ ਦੱਸਾਂਗੇ। ਅਸੁਵਿਧਾ ਲਈ ਮਾਫ਼ੀ ਚਾਹੁੰਦੇ ਹਾਂ। ਧੰਨਵਾਦ।"
+}

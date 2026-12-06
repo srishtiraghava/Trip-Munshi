@@ -1,0 +1,15 @@
+{
+ "model": "google/madlad400-3b-mt",
+ "text": "Hello, yesterday's truck was 300 kg short of goods, our truck was short of goods, we'll cut it",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 33,
+  "completion_tokens": 31,
+  "total_tokens": 64,
+  "credits_charged": 19,
+  "rate_book_version": "2026-12-03-production-bootstrap-v70",
+  "credits_charged_decimal": "19.000000"
+ },
+ "attempt_id": "12ed24d3042847f296d6c97734e2c0cc",
+ "ttft_ms": 487.13374000001863
+}

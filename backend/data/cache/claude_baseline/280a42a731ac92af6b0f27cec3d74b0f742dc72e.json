@@ -1,0 +1,20 @@
+{
+ "language": "hinglish",
+ "msg_type": "breakdown_delay",
+ "trip_id": "T3",
+ "fields": {
+  "location": "Dhule ke aage",
+  "truck_no": null,
+  "issue": "Police ne road band kiya, 4 ghante se jam (duplicate of S100)",
+  "net_weight_kg": null,
+  "gross_weight_kg": null,
+  "tare_weight_kg": null,
+  "slip_no": null,
+  "amount_inr": null,
+  "shortage_kg": null
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.55,
+ "draft_text": "Raju bhai, D-GANESH (Ganesh Shinde, +919000000033) ne bataya hai ki Dhule ke aage police ne road band kiya hai aur 4 ghante se jam hai. Ye message S100 ka hi repeat hai (S101, 20:52). Message mein truck number nahi hai. Ganesh ki registered gaadi MH15JK9034 (T3, Nashik se Jalgaon, pomegranate, Mahajan Cold Storage) hai, lekin is driver ne pehle MH38XX1296 ka bhi zikr kiya tha. Please gaadi number confirm karein. Agar T3 hai to Mahajan Cold Storage ko delay ki soochna dena hoga. Abhi ETA se lagbhag 3 ghante late hai, jo Mahalaxmi contract ke 12 ghante grace ke andar hai, isliye abhi party ko warning nahi bheji gayi hai."
+}

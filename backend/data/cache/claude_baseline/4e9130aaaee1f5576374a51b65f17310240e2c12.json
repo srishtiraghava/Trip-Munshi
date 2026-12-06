@@ -1,0 +1,13 @@
+{
+ "language": "pa",
+ "msg_type": "status_update",
+ "trip_id": "T3",
+ "fields": {
+  "location": "Dhule",
+  "issue": "Driver reports leaving Dhule at 12:03, but earlier messages from the same number say Dhule was passed at 06:11 and Malegaon at 11:02 and 11:54. Dhule comes after Malegaon on the route, so the timeline conflicts. T3 ETA was 2026-12-05 18:00 and the truck is still in transit about 18 hours later."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.6,
+ "draft_text": ""
+}

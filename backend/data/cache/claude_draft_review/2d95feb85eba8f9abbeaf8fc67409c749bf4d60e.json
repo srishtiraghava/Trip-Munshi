@@ -1,0 +1,7 @@
+{
+ "back_translation": "Sat Sri Akal ji, Patil Onion Company ji. On behalf of Shri Sai Roadlines, Nashik, a warm request: the outstanding payment of ₹28,000 for trip T2 of truck MH41AK7788, which was due by 18 Nov 2026, is now 18 days overdue. Please make the payment soon and cooperate. Thank you. Shri Sai Roadlines, Nashik",
+ "fluency": 4,
+ "politeness": 4,
+ "faithfulness": 5,
+ "issues": "1) 'ਬਕਾਇਆ' appears twice in close succession, which reads a little repetitive. 2) The full stop is used as the sentence terminator where Punjabi usually uses '।' or a consistent '.'; the punctuation is mixed. 3) No payment method, bank details, or contact person is given, so the recipient has no way to act on 'please pay soon'. 4) 'ਜਲਦੀ' with the imperative 'ਦਿਓ' is firm; for a payment reminder this is acceptable but a softer opener such as 'ਜੇ ਹੋ ਸਕੇ ਤਾਂ' would read more courteously. 5) The date is written in Latin script (18 Nov 2026) inside Punjabi text, which is common in trade messages but is a mixed-script choice. 6) The message does not state today's date, so '18 ਦਿਨ' cannot be checked against a reference point."
+}

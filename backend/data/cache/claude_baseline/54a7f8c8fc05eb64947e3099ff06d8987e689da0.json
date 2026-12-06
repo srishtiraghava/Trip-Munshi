@@ -1,0 +1,15 @@
+{
+ "language": "pa",
+ "msg_type": "shortage_claim",
+ "trip_id": "T3",
+ "fields": {
+  "location": "Jalgaon",
+  "truck_no": "MH15JK9034",
+  "shortage_kg": 200,
+  "issue": "Consignee reports 200 kg short against their weighbridge (kaanta); no loaded net weight or our weighbridge slip on record for T3"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.6,
+ "draft_text": "ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਜੀ। ਤੁਸੀਂ ਦੱਸਿਆ ਕਿ ਕੱਲ੍ਹ ਵਾਲੀ ਗੱਡੀ ਵਿੱਚ 200 ਕਿੱਲੋ ਮਾਲ ਘੱਟ ਆਇਆ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਆਪਣੇ ਕੰਡੇ ਦੀ ਪਰਚੀ (ਵੇਅਬ੍ਰਿਜ ਸਲਿੱਪ) ਭੇਜੋ। ਅਸੀਂ ਆਪਣੀ ਲੋਡਿੰਗ ਦੀ ਪਰਚੀ ਨਾਲ ਮਿਲਾ ਕੇ ਜਲਦੀ ਜਵਾਬ ਦਿਆਂਗੇ। ਧੰਨਵਾਦ।"
+}

@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": "T4",
+ "fields": {
+  "location": "Dhule",
+  "truck_no": "MH14XX4942",
+  "issue": "Truck number MH14XX4942 does not match T4 truck MH15EF2210 (driver D-MOHAN's only trip). Verify with driver. Route checkpoint Dhule is on T4's route; earlier checkpoint Malegaon (S078, MH36XX2992) also has a mismatched truck number."
+ },
+ "action_type": "record_evidence",
+ "amount_inr": null,
+ "confidence": 0.6,
+ "draft_text": ""
+}

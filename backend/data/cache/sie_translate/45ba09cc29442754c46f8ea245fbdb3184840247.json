@@ -1,0 +1,15 @@
+{
+ "model": "google/madlad400-3b-mt",
+ "text": "Ahmednagar has passed, have gone ahead",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 13,
+  "completion_tokens": 9,
+  "total_tokens": 22,
+  "credits_charged": 6,
+  "rate_book_version": "2026-12-03-production-bootstrap-v70",
+  "credits_charged_decimal": "6.000000"
+ },
+ "attempt_id": "4f1f443b4db2479c98430af12dc19e7a",
+ "ttft_ms": 164.71346400000186
+}

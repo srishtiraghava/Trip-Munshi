@@ -1,0 +1,49 @@
+{
+ "entities": [
+  {
+   "text": "Dhule",
+   "label": "city",
+   "score": 0.85595703125,
+   "start": 4,
+   "end": 9,
+   "bbox": null
+  },
+  {
+   "text": "mistri",
+   "label": "person",
+   "score": 0.96826171875,
+   "start": 41,
+   "end": 47,
+   "bbox": null
+  },
+  {
+   "text": "Brother",
+   "label": "person",
+   "score": 0.5634765625,
+   "start": 59,
+   "end": 66,
+   "bbox": null
+  },
+  {
+   "text": "Dhule",
+   "label": "city",
+   "score": 0.8740234375,
+   "start": 67,
+   "end": 72,
+   "bbox": null
+  },
+  {
+   "text": "mistri",
+   "label": "person",
+   "score": 0.970703125,
+   "start": 93,
+   "end": 99,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

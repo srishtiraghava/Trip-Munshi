@@ -1,0 +1,89 @@
+{
+ "entities": [
+  {
+   "text": "SHREE DHARAM KANTA",
+   "label": "truck number",
+   "score": 0.52099609375,
+   "start": 0,
+   "end": 18,
+   "bbox": null
+  },
+  {
+   "text": "NASHIK",
+   "label": "city",
+   "score": 0.74560546875,
+   "start": 20,
+   "end": 26,
+   "bbox": null
+  },
+  {
+   "text": "4471",
+   "label": "truck number",
+   "score": 0.5263671875,
+   "start": 36,
+   "end": 40,
+   "bbox": null
+  },
+  {
+   "text": "MH15EF2210",
+   "label": "truck number",
+   "score": 0.54638671875,
+   "start": 53,
+   "end": 63,
+   "bbox": null
+  },
+  {
+   "text": "Gross Wt",
+   "label": "weight",
+   "score": 0.81201171875,
+   "start": 82,
+   "end": 90,
+   "bbox": null
+  },
+  {
+   "text": "34,600 kg",
+   "label": "weight",
+   "score": 0.86865234375,
+   "start": 92,
+   "end": 101,
+   "bbox": null
+  },
+  {
+   "text": "Tare Wt",
+   "label": "weight",
+   "score": 0.63720703125,
+   "start": 102,
+   "end": 109,
+   "bbox": null
+  },
+  {
+   "text": "9,750 kg",
+   "label": "weight",
+   "score": 0.8583984375,
+   "start": 111,
+   "end": 119,
+   "bbox": null
+  },
+  {
+   "text": "Net Wt",
+   "label": "weight",
+   "score": 0.74951171875,
+   "start": 120,
+   "end": 126,
+   "bbox": null
+  },
+  {
+   "text": "24,850 kg",
+   "label": "weight",
+   "score": 0.8681640625,
+   "start": 128,
+   "end": 137,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": "T5",
+ "fields": {
+  "location": "Ahmednagar",
+  "truck_no": null,
+  "issue": "Driver reports leaving Ahmednagar at 15:41, but his 12:43 message said he had left Jalna, which is further along the route. T5 ETA at Nagpur was 12:00 on 2026-12-06, so the truck is already late."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.6,
+ "draft_text": "Raju ji, T5 (MH12PQ3345, driver Imran Shaikh, Pune to Nagpur for Deccan Steel) ka location conflict hai. Imran ne 12:43 par Jalna se nikalne ki baat kahi thi, lekin 15:41 par bola Ahmednagar se nikle hain. Dono location route par ulte kram mein hain. Truck ka ETA Nagpur 12:00 tha aur ab tak late hai, Vidarbha Infra ko delay ka notice dena hai ya nahi, ye aap confirm kar dijiye. Imran se phone par location aur ETA poochh lijiye."
+}

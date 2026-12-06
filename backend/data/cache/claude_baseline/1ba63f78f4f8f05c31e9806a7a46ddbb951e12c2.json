@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "breakdown_delay",
+ "trip_id": "T6",
+ "fields": {
+  "location": "Panvel",
+  "issue": "brake failure, mechanic called",
+  "truck_no": "MH12RS6677"
+ },
+ "action_type": "consignee_warning",
+ "amount_inr": null,
+ "confidence": 0.8,
+ "draft_text": "Dear Sir/Madam, this is to inform you that truck MH12RS6677 (Pune to Bhiwandi, steel coils) has suffered a brake failure near Panvel and a mechanic has been called. The delivery will be delayed. We will share the revised arrival time once the repair is complete. Regards, fleet desk."
+}

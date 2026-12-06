@@ -1,0 +1,25 @@
+{
+ "entities": [
+  {
+   "text": "2 quintals",
+   "label": "weight",
+   "score": 0.85302734375,
+   "start": 148,
+   "end": 158,
+   "bbox": null
+  },
+  {
+   "text": "weighbridge",
+   "label": "location",
+   "score": 0.54638671875,
+   "start": 189,
+   "end": 200,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

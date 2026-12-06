@@ -1,0 +1,14 @@
+{
+ "language": "pa",
+ "msg_type": "status_update",
+ "trip_id": "T6",
+ "fields": {
+  "location": "Lonavala",
+  "truck_no": "MH12RS6677",
+  "issue": "Driver reports leaving Lonavala on 2026-12-06 and earlier leaving Panvel (12:32, 13:24, 16:02), but T6 is marked at_unloading at Bhiwandi since 2026-12-04 08:00. The route order is also inconsistent: Panvel was reported after Lonavala and then Lonavala again at 16:41."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.6,
+ "draft_text": "Raju ji, driver Balu Jadhav (MH12RS6677, T6 Pune-Bhiwandi) ne aaj 16:41 par Lonavala se nikalne ki khabar di hai, aur pehle bhi Panvel ki kai updates bheji hain. System mein T6 Bhiwandi Warehousing gate 3 par 4 December se at_unloading dikh raha hai. Kripya confirm karein ki truck abhi kahan hai aur trip status sahi hai ya nahi, taaki consignee ko sahi update de sakein."
+}

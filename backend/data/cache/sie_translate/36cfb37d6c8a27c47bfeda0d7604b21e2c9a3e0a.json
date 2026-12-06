@@ -1,0 +1,15 @@
+{
+ "model": "google/madlad400-3b-mt",
+ "text": "Good morning sahab 🙏",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 8,
+  "completion_tokens": 5,
+  "total_tokens": 13,
+  "credits_charged": 4,
+  "rate_book_version": "2026-12-03-production-bootstrap-v70",
+  "credits_charged_decimal": "4.000000"
+ },
+ "attempt_id": "1d9796b3d2234e8a96d8b244ad04596c",
+ "ttft_ms": 104.38498799999252
+}

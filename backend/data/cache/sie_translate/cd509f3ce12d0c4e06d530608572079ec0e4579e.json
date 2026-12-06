@@ -1,0 +1,15 @@
+{
+ "model": "google/madlad400-3b-mt",
+ "text": "Punctured near Malegaon, changing tires",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 19,
+  "completion_tokens": 12,
+  "total_tokens": 31,
+  "credits_charged": 8,
+  "rate_book_version": "2026-12-03-production-bootstrap-v70",
+  "credits_charged_decimal": "8.000000"
+ },
+ "attempt_id": "3dd68fb8695c497ca803d53c74a02002",
+ "ttft_ms": 209.01369399999226
+}

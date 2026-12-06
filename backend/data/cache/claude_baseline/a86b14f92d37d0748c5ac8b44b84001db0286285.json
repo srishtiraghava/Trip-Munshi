@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "breakdown_delay",
+ "trip_id": "T1",
+ "fields": {
+  "location": "Nashik (driver's claim; last checkpoint was Malegaon at 19:55)",
+  "truck_no": "MH15GH4521",
+  "issue": "brake failure, mechanic called"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.6,
+ "draft_text": "Raju bhai, MH15GH4521 (T1, Nashik se Indore, driver Ramesh Yadav) ka brake fail hone ka message aaya hai aur mistri bulaya gaya hai. Driver ne location Nashik ke paas bataya hai, lekin last checkpoint Malegaon 19:55 ka tha, isliye live location confirm karna zaroori hai. Sharma Traders (Indore) ko delay ki soochna abhi nahi bheji gayi hai; aap bataiye bhejni hai ya nahi. Note: +919000000033 se Malegaon/Dhule ke brake-fail aur police jam wale kuch duplicate messages aaye hain, unki bhi check karein."
+}

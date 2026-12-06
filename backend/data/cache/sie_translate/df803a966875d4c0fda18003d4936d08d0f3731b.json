@@ -1,0 +1,15 @@
+{
+ "model": "google/madlad400-3b-mt",
+ "text": "Nasik brake failed, mechanic called",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 22,
+  "completion_tokens": 9,
+  "total_tokens": 31,
+  "credits_charged": 7,
+  "rate_book_version": "2026-12-03-production-bootstrap-v70",
+  "credits_charged_decimal": "7.000000"
+ },
+ "attempt_id": "e19371e82fc04b0d97c993ea4c9e4533",
+ "ttft_ms": 164.4010210000033
+}

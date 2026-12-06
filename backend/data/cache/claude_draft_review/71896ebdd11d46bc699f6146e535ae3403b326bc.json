@@ -1,0 +1,7 @@
+{
+ "back_translation": "Hello Khan Foods ji, vehicle MH41AK7788 has been standing for unloading since 4 Dec 2026 08:00. As per the contract, after 24 hours of free time, 18 hours of detention at ₹1500 per day comes to ₹1125. Please arrange to have the vehicle emptied as soon as possible. - Shree Sai Roadlines, Nashik",
+ "fluency": 4,
+ "politeness": 4,
+ "faithfulness": 4,
+ "issues": "1) The message gives no end time or current timestamp, so the 18 detention hours cannot be verified from the message alone. Arithmetic is consistent (18/24 × ₹1500 = ₹1125). 2) No invoice number, reference, or payment due date is given for a detention invoice. 3) Terse phrasing, though natural for WhatsApp business use. 'Kripya' and 'kripa karein' keep the register polite."
+}

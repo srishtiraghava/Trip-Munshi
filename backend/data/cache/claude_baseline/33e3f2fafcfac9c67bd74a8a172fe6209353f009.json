@@ -1,0 +1,15 @@
+{
+ "language": "pa",
+ "msg_type": "payment_query",
+ "trip_id": "T2",
+ "fields": {
+  "location": "Surat",
+  "truck_no": "MH41AK7788",
+  "amount_inr": 38000,
+  "issue": "Driver Sunil Pawar asks when Surat trip payment will come and requests advance. Invoice dated 2026-10-28 is past the 30-day credit period. Advance request is internal, not a customer matter."
+ },
+ "action_type": "payment_followup",
+ "amount_inr": 38000,
+ "confidence": 0.85,
+ "draft_text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ। ਪਾਟਿਲ ਓਨੀਅਨ ਕੰਪਨੀ ਜੀ, ਟਰੱਕ MH41AK7788 ਦਾ ਲੋਡ ਲਾਸਲਗਾਓਂ ਤੋਂ ਸੂਰਤ (ਖ਼ਾਨ ਬ੍ਰਦਰਜ਼) ਲਈ 26 ਅਕਤੂਬਰ 2026 ਨੂੰ ਪਹੁੰਚਾਇਆ ਗਿਆ ਸੀ। ਸਾਡਾ ਇਨਵੌਇਸ 28 ਅਕਤੂਬਰ 2026 ਦਾ ਹੈ, ਭਾੜਾ ₹38,000। 30 ਦਿਨ ਦਾ ਕ੍ਰੈਡਿਟ ਸਮਾਂ ਲੰਘ ਚੁੱਕਾ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਭੁਗਤਾਨ ਦੀ ਤਾਰੀਖ਼ ਦੱਸੋ। ਧੰਨਵਾਦ।"
+}

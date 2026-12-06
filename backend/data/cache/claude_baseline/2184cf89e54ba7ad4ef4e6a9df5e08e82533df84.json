@@ -1,0 +1,14 @@
+{
+ "language": "en",
+ "msg_type": "breakdown_delay",
+ "trip_id": "T5",
+ "fields": {
+  "location": "Aurangabad (ahead of)",
+  "truck_no": "MH12PQ3345",
+  "issue": "Traffic jam ~3 hours, police blocked road ahead of Aurangabad; delay expected at delivery"
+ },
+ "action_type": "consignee_warning",
+ "amount_inr": null,
+ "confidence": 0.8,
+ "draft_text": "ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਜੀ, ਵਿਦਰਭ ਇਨਫਰਾ ਪ੍ਰੋਜੈਕਟਸ ਜੀ। ਟਰੱਕ MH12PQ3345 (ਸਟੀਲ ਰਾਡਸ, ਪੁਣੇ ਤੋਂ ਨਾਗਪੁਰ) ਔਰੰਗਾਬਾਦ ਕੋਲ ਲਗਭਗ 3 ਘੰਟਿਆਂ ਤੋਂ ਜਾਮ ਵਿੱਚ ਫਸਿਆ ਹੋਇਆ ਹੈ, ਪੁਲਿਸ ਨੇ ਸੜਕ ਬੰਦ ਕੀਤੀ ਹੋਈ ਹੈ। ਇਸ ਕਰਕੇ ਡਿਲੀਵਰੀ ਵਿੱਚ ਦੇਰੀ ਹੋਵੇਗੀ। ਨਵਾਂ ਅਨੁਮਾਨਿਤ ਸਮਾਂ ਡਰਾਈਵਰ ਤੋਂ ਪੁਸ਼ਟੀ ਕਰਕੇ ਜਲਦੀ ਦੱਸਾਂਗੇ। ਧੰਨਵਾਦ।"
+}

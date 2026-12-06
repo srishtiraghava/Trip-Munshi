@@ -1,0 +1,13 @@
+{
+ "language": "unknown",
+ "msg_type": "other",
+ "trip_id": "T4",
+ "fields": {
+  "truck_no": "MH15EF2210",
+  "issue": "Message contains only 'ok' with no status, location, or delay information"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.4,
+ "draft_text": "Mohan bhai, aapka 'ok' mil gaya. Truck MH15EF2210 (Nashik se Indore, soybean) ka abhi kya status hai? Kahan pahunche hain aur unloading kab tak hogi? Kripya jawab dijiye."
+}

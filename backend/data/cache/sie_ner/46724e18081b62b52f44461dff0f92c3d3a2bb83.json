@@ -1,0 +1,33 @@
+{
+ "entities": [
+  {
+   "text": "Panvel",
+   "label": "city",
+   "score": 0.90869140625,
+   "start": 0,
+   "end": 6,
+   "bbox": null
+  },
+  {
+   "text": "Panvel",
+   "label": "city",
+   "score": 0.90283203125,
+   "start": 50,
+   "end": 56,
+   "bbox": null
+  },
+  {
+   "text": "brother",
+   "label": "person",
+   "score": 0.84326171875,
+   "start": 58,
+   "end": 65,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

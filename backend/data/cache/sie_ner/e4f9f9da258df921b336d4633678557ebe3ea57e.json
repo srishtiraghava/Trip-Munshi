@@ -1,0 +1,41 @@
+{
+ "entities": [
+  {
+   "text": "Brother",
+   "label": "person",
+   "score": 0.84033203125,
+   "start": 81,
+   "end": 88,
+   "bbox": null
+  },
+  {
+   "text": "Nashik",
+   "label": "location",
+   "score": 0.77099609375,
+   "start": 103,
+   "end": 109,
+   "bbox": null
+  },
+  {
+   "text": "Male Gaon",
+   "label": "location",
+   "score": 0.71630859375,
+   "start": 119,
+   "end": 128,
+   "bbox": null
+  },
+  {
+   "text": "Dhule",
+   "label": "location",
+   "score": 0.7705078125,
+   "start": 141,
+   "end": 146,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

@@ -1,0 +1,20 @@
+{
+ "language": "unknown",
+ "msg_type": "other",
+ "trip_id": "T1",
+ "fields": {
+  "location": null,
+  "truck_no": "MH15GH4521",
+  "net_weight_kg": null,
+  "gross_weight_kg": null,
+  "tare_weight_kg": null,
+  "slip_no": null,
+  "amount_inr": null,
+  "shortage_kg": null,
+  "issue": "Empty message ('...') from driver; second unclear message from this driver today (S143 'asdf')"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.3,
+ "draft_text": "Ramesh bhai, aapka message khali aaya (sirf '...'). Kripya batayein: gaadi abhi kahan hai, koi problem hai kya, aur Indore kab tak pahunchenge? Agar phone mein dikkat ho to call karein."
+}

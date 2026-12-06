@@ -1,0 +1,14 @@
+{
+ "language": "hi",
+ "msg_type": "breakdown_delay",
+ "trip_id": null,
+ "fields": {
+  "location": "beyond Nashik",
+  "truck_no": null,
+  "issue": "road blocked by police, traffic jam for 3 hours"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.4,
+ "draft_text": "ਸੁਨੀਲ ਜੀ, ਤੁਹਾਡਾ ਸੁਨੇਹਾ ਮਿਲ ਗਿਆ। ਕਿਰਪਾ ਕਰਕੇ ਆਪਣਾ ਟਰੱਕ ਨੰਬਰ ਅਤੇ ਟ੍ਰਿਪ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ, ਅਤੇ ਦੱਸੋ ਕਿ ਸੜਕ ਕਦੋਂ ਖੁੱਲ੍ਹੇਗੀ। ਆਪਣੀ ਸਹੀ ਲੋਕੇਸ਼ਨ ਵੀ ਭੇਜੋ।"
+}

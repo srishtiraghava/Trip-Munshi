@@ -1,0 +1,15 @@
+{
+ "model": "google/madlad400-3b-mt",
+ "text": "Lasalgaon crossed, have advanced",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 14,
+  "completion_tokens": 8,
+  "total_tokens": 22,
+  "credits_charged": 6,
+  "rate_book_version": "2026-12-03-production-bootstrap-v70",
+  "credits_charged_decimal": "6.000000"
+ },
+ "attempt_id": "78817879953349d9bdcaf0e803d0d2c0",
+ "ttft_ms": 150.5010839999983
+}

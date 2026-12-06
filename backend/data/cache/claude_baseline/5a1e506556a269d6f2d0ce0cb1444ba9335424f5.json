@@ -1,0 +1,12 @@
+{
+ "language": "hinglish",
+ "msg_type": "other",
+ "trip_id": null,
+ "fields": {
+  "issue": "ETA query for goods ('maal kab tak aayega'); sender not in parties list; no truck number or trip reference given"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.3,
+ "draft_text": "Namaste, aap kaunsi gaadi ki baat kar rahe hain? Kripya truck number (jaise MH..) ya bilty/challan number bhejiye, taaki hum aapko sahi update de sakein."
+}

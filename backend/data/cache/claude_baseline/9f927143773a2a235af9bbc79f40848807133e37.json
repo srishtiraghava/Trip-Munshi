@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": null,
+ "fields": {
+  "location": "Dhule",
+  "truck_no": "MH15EF2210, MH15GH4521",
+  "issue": "Driver reports two trucks crossed Dhule; sender's own truck is MH15EF2210 (T4) but MH15GH4521 is assigned to Ramesh (T1); repeated similar Dhule/brake-fail messages from several drivers this morning"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.4,
+ "draft_text": "Mohan bhai, aapke message mein do trucks ka zikr hai (MH15EF2210 aur MH15GH4521). Kripya confirm karein ki aapka truck kaun sa hai aur Dhule kis time cross hua. Aapke truck ki location aur status bhi bhejiye."
+}

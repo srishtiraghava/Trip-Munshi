@@ -1,0 +1,14 @@
+{
+ "language": "hi",
+ "msg_type": "status_update",
+ "trip_id": null,
+ "fields": {
+  "location": "Lasalgaon",
+  "truck_no": null,
+  "issue": "Driver Sunil Pawar (D-SUNIL) says departed Lasalgaon; his only trip T2 (MH41AK7788) is already delivered, so this looks like an unrecorded new trip"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.5,
+ "draft_text": "सुनील भाई, आपका संदेश मिल गया। हमारे रिकॉर्ड में आपकी T2 (MH41AK7788) गाड़ी की डिलीवरी पहले ही हो चुकी है। कृपया बताएं कि Lasalgaon से यह कौन सा नया माल है — पार्टी का नाम, माल का प्रकार, गंतव्य और ट्रक नंबर — ताकि हम ट्रिप दर्ज कर सकें।"
+}

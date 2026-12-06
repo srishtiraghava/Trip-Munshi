@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": null,
+ "fields": {
+  "location": "Saputara",
+  "truck_no": "MH24XX3645",
+  "issue": "none reported"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.5,
+ "draft_text": "Sunil ji, aapka message mila: Saputara cross kar gaye. Truck number MH24XX3645 hamare trip records mein nahi mil raha. Kripya confirm karein ki yeh gaadi kaunsi trip par hai."
+}

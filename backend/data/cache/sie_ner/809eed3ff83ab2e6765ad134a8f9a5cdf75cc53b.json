@@ -1,0 +1,17 @@
+{
+ "entities": [
+  {
+   "text": "Malegaon",
+   "label": "city",
+   "score": 0.859375,
+   "start": 63,
+   "end": 71,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

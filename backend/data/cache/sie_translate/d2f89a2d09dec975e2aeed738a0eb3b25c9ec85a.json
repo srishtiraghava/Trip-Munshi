@@ -1,0 +1,15 @@
+{
+ "model": "google/madlad400-3b-mt",
+ "text": "Gary's standing, the stuff hasn't landed yet, what do we do?",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 19,
+  "completion_tokens": 22,
+  "total_tokens": 41,
+  "credits_charged": 13,
+  "rate_book_version": "2026-12-03-production-bootstrap-v70",
+  "credits_charged_decimal": "13.000000"
+ },
+ "attempt_id": "f5d9fd3487c5444c96c02efe69ebe6df",
+ "ttft_ms": 352.38935999998944
+}

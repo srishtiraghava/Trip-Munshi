@@ -1,0 +1,17 @@
+{
+ "entities": [
+  {
+   "text": "SENDHWA TOLL PLAZA NH-52\nVehicle: MH15GH4521\nClass: 3-Axle\nAmount: ₹785\nDate: 05/12/2026 16:02",
+   "label": "markdown",
+   "score": 1.0,
+   "start": null,
+   "end": null,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "zai-org/GLM-OCR"
+}

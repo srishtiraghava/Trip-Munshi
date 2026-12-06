@@ -1,0 +1,20 @@
+{
+ "language": "hi",
+ "msg_type": "shortage_claim",
+ "trip_id": "T1",
+ "fields": {
+  "location": "Indore",
+  "truck_no": "MH15GH4521",
+  "net_weight_kg": 18000,
+  "gross_weight_kg": null,
+  "tare_weight_kg": null,
+  "slip_no": null,
+  "amount_inr": null,
+  "shortage_kg": 150,
+  "issue": "Consignee Sharma Traders claims 150 kg short on yesterday's vehicle (earlier S059 said 300 kg). Their weighbridge reading is cited. No loading or unloading weighbridge slip for T1 is on record, and 150 kg (about 0.83%) is above the K-MAHA tolerance of 0.5% (about 90 kg). T1 is still marked in_transit with no unloaded event. T4 also goes to Sharma but its ETA was Dec 4, so T1 is the better match."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.6,
+ "draft_text": "नमस्ते जी। कल वाली गाड़ी MH15GH4521 का माल हम अपने लोडिंग वज़न स्लिप से मिलान कर रहे हैं। आपने पहले 300 किलो और अब 150 किलो कम बताया है, कृपया सही आंकड़ा और अपनी अनलोडिंग कांटे की पर्ची भेज दें। मिलान पूरा होते ही हम आपको जवाब देंगे। धन्यवाद।"
+}

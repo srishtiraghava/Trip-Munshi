@@ -1,0 +1,12 @@
+{
+ "language": "hi",
+ "msg_type": "arrival_unloading",
+ "trip_id": null,
+ "fields": {
+  "issue": "truck standing, goods not yet unloaded; truck not identified"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.5,
+ "draft_text": "नमस्ते सेठ, कौन सी गाड़ी की बात है? कृपया गाड़ी नंबर बताइए। क्या यह MH12RS6677 (बालू जाधव, भिवंडी) है या MH15JK9034 (गणेश शिंदे, जलगांव)? गाड़ी नंबर मिलते ही मैं आगे की कार्रवाई करूंगा।"
+}

@@ -1,0 +1,7 @@
+{
+ "back_translation": "Dear Deccan Infra, regarding truck MH12RS6677, which arrived on 4 Dec 2026 at 08:00, the first 12 hours were free. Detention for 30 billable hours (1.25 days) at 2400 INR per day totals 3000 INR. Kindly arrange payment at the earliest. Regards, Shree Sai Roadlines, Nashik",
+ "fluency": 4,
+ "politeness": 4,
+ "faithfulness": 3,
+ "issues": "1) The message is already in English, so the back-translation matches the original. 2) The 30 billable hours cannot be checked: no departure or exit time is given, so the total dwell time (12 free + 30 billable = 42 hours) is unstated and unverifiable. 3) No invoice number or reference is given, which makes the claim hard to match to records or to pay against. 4) No payment details or due date are stated, only 'at the earliest'. 5) The arithmetic is correct: 1.25 days x 2400 INR = 3000 INR. 6) 'Kindly arrange payment at the earliest' is slightly abrupt for a first request, though acceptable in Indian business English."
+}

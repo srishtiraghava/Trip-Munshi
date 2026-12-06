@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": null,
+ "fields": {
+  "location": "Malegaon",
+  "truck_no": "MH16XX7525",
+  "issue": "truck number does not match driver's assigned trip T4 (MH15EF2210)"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.3,
+ "draft_text": "नमस्ते मोहन भाई, आपका संदेश मिला, गाड़ी मालेगांव पार कर गई है। लेकिन गाड़ी नंबर MH16XX7525 हमारे रिकॉर्ड में आपकी ट्रिप से मेल नहीं खाता (आपकी असाइन की गई गाड़ी MH15EF2210 है)। कृपया गाड़ी नंबर दोबारा confirm करें।"
+}

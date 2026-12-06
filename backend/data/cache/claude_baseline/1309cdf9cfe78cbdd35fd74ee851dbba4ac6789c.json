@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": null,
+ "fields": {
+  "location": "Dhule",
+  "truck_no": "MH15EF2210, MH15JK9034",
+  "issue": "Driver reports two trucks (T4 MH15EF2210 and T3 MH15JK9034) crossed Dhule; the message refers to two trips, and earlier messages today from several phones gave conflicting brake-failure reports."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.5,
+ "draft_text": "Raju ji, Mohan Lal (+919000000034) ne bataya hai ki MH15EF2210 aur MH15JK9034 dono Dhule cross kar chuki hain. Ye message do trips se juda hai, aur aaj subah se Dhule/Malegaon ke brake-fail wale messages alag-alag numbers se aaye hain jo aapas mein match nahi karte. T4 (MH15EF2210) ki ETA 4 Dec 20:00 thi, toh ye trip kaafi late hai. Kripya confirm karein: kaunsi gaadi kahan hai, kya kisi ko brake fail hone ki problem hai, aur kya mistri/tow ki zaroorat hai. Jab tak confirm nahi hota, consignee ko koi update nahi bheja jayega."
+}

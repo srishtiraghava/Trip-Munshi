@@ -1,0 +1,44 @@
+{
+ "model": "Qwen/Qwen3-Reranker-0.6B",
+ "scores": [
+  {
+   "item_id": "T2",
+   "score": 0.07097934186458588,
+   "rank": 0
+  },
+  {
+   "item_id": "T3",
+   "score": 0.07096299529075623,
+   "rank": 1
+  },
+  {
+   "item_id": "T1",
+   "score": 0.07080477476119995,
+   "rank": 2
+  },
+  {
+   "item_id": "T5",
+   "score": 0.07062272727489471,
+   "rank": 3
+  },
+  {
+   "item_id": "T6",
+   "score": 0.07041364163160324,
+   "rank": 4
+  },
+  {
+   "item_id": "T4",
+   "score": 0.052486520260572433,
+   "rank": 5
+  }
+ ],
+ "usage": {
+  "input_tokens": 987,
+  "input_tokens_details": {
+   "content_tokens": 633
+  },
+  "credits_charged": 2,
+  "credits_charged_decimal": "2.000000",
+  "rate_book_version": "2026-12-03-production-bootstrap-v70"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": "T6",
+ "fields": {
+  "location": "Lonavala",
+  "truck_no": "MH12RS6677",
+  "issue": "Driver reports leaving Lonavala as 'sab theek hai', but T6 is already marked arrived at Bhiwandi gate 3 on 2026-12-04 and the driver's Panvel and Lonavala reports on 2026-12-06 run opposite to the Pune to Bhiwandi route order. Trip record and driver location conflict."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.6,
+ "draft_text": "Raju ji, T6 (MH12RS6677, driver Balu Jadhav) ki location update aayi hai: 13:53 par 'Lonavala se nikal gaye, sab theek hai'. Lekin system mein T6 Bhiwandi gate 3 par 4 Dec ko arrived dikh raha hai, aur driver ke 6 Dec ke messages (Panvel, phir Lonavala) route ke ulte kram mein hain. Kripya check karein ki truck abhi kahan hai aur unloading hui ya nahi. Jab tak confirm na ho, Bhiwandi Warehousing ko koi message nahi bhej raha."
+}

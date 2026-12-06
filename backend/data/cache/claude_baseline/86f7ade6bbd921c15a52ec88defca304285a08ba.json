@@ -1,0 +1,15 @@
+{
+ "language": "hinglish",
+ "msg_type": "payment_query",
+ "trip_id": "T2",
+ "fields": {
+  "truck_no": "MH41AK7788",
+  "location": "Surat",
+  "amount_inr": 38000,
+  "issue": "Driver asking whether payment for Surat trip received; invoice dated 2026-10-28 with 30 credit days, due 2026-11-27, no payment recorded"
+ },
+ "action_type": "payment_followup",
+ "amount_inr": 38000,
+ "confidence": 0.8,
+ "draft_text": "ਸਤਿ ਸ਼੍ਰੀ ਅਕਾਲ ਜੀ, Patil Onion Company ਜੀ। ਲਾਸਲਗਾਓਂ ਤੋਂ ਸੂਰਤ ਦੇ ਲੋਡ (ਟਰੱਕ MH41AK7788, 25-26 ਅਕਤੂਬਰ) ਦਾ ਭਾੜਾ ₹38,000 ਦਾ ਇਨਵੌਇਸ 28 ਅਕਤੂਬਰ ਨੂੰ ਬਣਿਆ ਸੀ। 30 ਦਿਨ ਦੀ ਕ੍ਰੈਡਿਟ ਮਿਆਦ 27 ਨਵੰਬਰ ਨੂੰ ਪੂਰੀ ਹੋ ਚੁੱਕੀ ਹੈ, ਅਤੇ ਸਾਡੇ ਰਿਕਾਰਡ ਵਿੱਚ ਅਜੇ ਤੱਕ ਇਸ ਦਾ ਭੁਗਤਾਨ ਦਰਜ ਨਹੀਂ ਹੋਇਆ। ਕਿਰਪਾ ਕਰਕੇ ਭੁਗਤਾਨ ਦੀ ਸਥਿਤੀ ਜਾਂ ਤਾਰੀਖ਼ ਸਾਨੂੰ ਦੱਸ ਦਿਓ। ਧੰਨਵਾਦ।"
+}

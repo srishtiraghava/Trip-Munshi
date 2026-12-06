@@ -1,0 +1,10 @@
+{
+ "language": "en",
+ "msg_type": "other",
+ "trip_id": null,
+ "fields": {},
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.3,
+ "draft_text": "Thank you for your message. We could not match this number to an active shipment in our records. Please share your truck number, the origin and destination, and your name or the consignor's name so we can check the status for you."
+}

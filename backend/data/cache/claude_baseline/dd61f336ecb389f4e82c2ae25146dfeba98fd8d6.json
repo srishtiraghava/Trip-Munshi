@@ -1,0 +1,20 @@
+{
+ "language": "hi",
+ "msg_type": "shortage_claim",
+ "trip_id": "T1",
+ "fields": {
+  "location": "Indore",
+  "truck_no": null,
+  "net_weight_kg": null,
+  "gross_weight_kg": null,
+  "tare_weight_kg": null,
+  "slip_no": null,
+  "amount_inr": null,
+  "shortage_kg": 300,
+  "issue": "Consignee Sharma Traders reports 300 kg short on yesterday's delivery per their weighbridge and says they will deduct it. No truck number given. T4 (also to Sharma, soybean) is a possible match but its ETA was Dec 4, so T1 is the likelier trip. No own weighbridge slip is on record for T1."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.5,
+ "draft_text": "नमस्ते जी, आपका संदेश मिल गया है। कृपया गाड़ी का नंबर और अपने कांटे की पर्ची (slip) की फोटो भेजें, ताकि हम अपना लोडिंग/कांटा रिकॉर्ड मिलाकर देख सकें। जब तक मिलान न हो जाए, कृपया कोई कटौती न करें। धन्यवाद।"
+}

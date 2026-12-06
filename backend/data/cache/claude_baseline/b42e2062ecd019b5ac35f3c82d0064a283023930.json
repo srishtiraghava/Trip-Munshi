@@ -1,0 +1,14 @@
+{
+ "language": "hi",
+ "msg_type": "status_update",
+ "trip_id": "T1",
+ "fields": {
+  "location": "Nashik (passed)",
+  "truck_no": "MH15GH4521",
+  "issue": "Repeat of S006 (08:30) and S004 (07:33). Still ~500 km from Indore against a 10:00 ETA, which looks unrealistic. Still within the 12h late grace for K-MAHA, so no warning yet."
+ },
+ "action_type": "record_evidence",
+ "amount_inr": null,
+ "confidence": 0.9,
+ "draft_text": "रमेश भाई, आपका संदेश मिल गया है। ट्रिप की जानकारी रिकॉर्ड कर ली है। सावधानी से चलाइए, और अगला अपडेट भेजते रहिए।"
+}

@@ -1,0 +1,15 @@
+{
+ "model": "google/madlad400-3b-mt",
+ "text": "Sir, last morning you were standing in the picnic area, and the last goods were not empty.",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 28,
+  "completion_tokens": 24,
+  "total_tokens": 52,
+  "credits_charged": 15,
+  "rate_book_version": "2026-12-03-production-bootstrap-v70",
+  "credits_charged_decimal": "15.000000"
+ },
+ "attempt_id": "cdfba77b0ea04f9bbf197b0dd9282c88",
+ "ttft_ms": 383.56427700000495
+}

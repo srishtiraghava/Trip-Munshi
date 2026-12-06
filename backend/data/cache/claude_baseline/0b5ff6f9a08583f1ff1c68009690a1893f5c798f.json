@@ -1,0 +1,14 @@
+{
+ "language": "en",
+ "msg_type": "status_update",
+ "trip_id": "T4",
+ "fields": {
+  "location": "Malegaon",
+  "truck_no": "MH15EF2210",
+  "issue": "T4 ETA was 2026-12-04 20:00 and is now about 2 days overdue; still in_transit. Driver's 18:33 'left Malegaon' repeats the 15:17 report (S022) for the same town, so the progress is unclear."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.7,
+ "draft_text": ""
+}

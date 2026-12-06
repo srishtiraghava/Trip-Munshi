@@ -1,0 +1,21 @@
+{
+ "entities": [],
+ "relations": [],
+ "classifications": [
+  {
+   "label": "breakdown_delay",
+   "score": 0.94970703125
+  },
+  {
+   "label": "status_update",
+   "score": 0.04766845703125
+  },
+  {
+   "label": "payment_query",
+   "score": 0.0028228759765625
+  }
+ ],
+ "objects": [],
+ "id": "item-0",
+ "model": "knowledgator/gliclass-instruct-large-v1.0"
+}

@@ -1,0 +1,25 @@
+{
+ "entities": [
+  {
+   "text": "Bhai",
+   "label": "person",
+   "score": 0.78369140625,
+   "start": 0,
+   "end": 4,
+   "bbox": null
+  },
+  {
+   "text": "Aurangabad",
+   "label": "city",
+   "score": 0.8251953125,
+   "start": 16,
+   "end": 26,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

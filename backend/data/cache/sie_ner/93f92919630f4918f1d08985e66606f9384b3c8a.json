@@ -1,0 +1,33 @@
+{
+ "entities": [
+  {
+   "text": "We",
+   "label": "person",
+   "score": 0.73681640625,
+   "start": 38,
+   "end": 40,
+   "bbox": null
+  },
+  {
+   "text": "Aurangabad",
+   "label": "location",
+   "score": 0.7998046875,
+   "start": 52,
+   "end": 62,
+   "bbox": null
+  },
+  {
+   "text": "we",
+   "label": "person",
+   "score": 0.84228515625,
+   "start": 64,
+   "end": 66,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

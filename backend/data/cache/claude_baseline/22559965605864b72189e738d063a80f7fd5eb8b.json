@@ -1,0 +1,15 @@
+{
+ "language": "hinglish",
+ "msg_type": "breakdown_delay",
+ "trip_id": null,
+ "fields": {
+  "location": "Nashik ke aage (near Nashik, on route)",
+  "truck_no": null,
+  "issue": "Road blocked by police for 3+ hours, traffic jam",
+  "driver": "Sunil Pawar"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.5,
+ "draft_text": "Raju ji, Sunil Pawar (+919000000032) ne Nashik ke aage 3 ghante se jam aur police dwara road band hone ki soochna di hai. Lekin system mein Sunil ka trip T2 (MH41AK7788) 26 Oct ko deliver ho chuka hai. Kya Sunil abhi kisi naye trip par hai? Truck number aur trip ID confirm karein, phir consignee ko delay ki soochna bheji ja sakti hai."
+}

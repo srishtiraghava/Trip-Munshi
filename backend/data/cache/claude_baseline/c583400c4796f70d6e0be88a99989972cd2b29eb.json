@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": "T2",
+ "fields": {
+  "location": "Saputara",
+  "truck_no": "MH41AK7788",
+  "issue": "Sender +917000000004 is not in the party or driver records. T2 is already marked delivered (unloaded 2026-10-26), but this message reports the truck in transit. S088 and S090 also came from unregistered numbers for the same truck."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.35,
+ "draft_text": "Raju bhai, +917000000004 se MH41AK7788 ke Saputara cross karne ka message aaya hai. Yeh number humare records mein nahi hai, aur is truck ki trip T2 (Lasalgaon-Surat, Patil Onion) October mein delivered ho chuki hai. Same truck ke liye S088 aur S090 bhi unregistered numbers se aaye the. Kripya confirm karein ki yeh kaun hai aur gaadi abhi kahan hai."
+}

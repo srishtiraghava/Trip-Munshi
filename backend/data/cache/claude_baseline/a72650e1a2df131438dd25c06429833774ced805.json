@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": "T5",
+ "fields": {
+  "location": "Ahmednagar",
+  "truck_no": "MH43XX5253",
+  "issue": "Truck number does not match trip T5 (MH12PQ3345). Driver Imran's earlier message S075 also gave a different plate (MH48XX9391). Route position is consistent with T5 (Pune-Ahmednagar-Aurangabad-Nagpur)."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.55,
+ "draft_text": "Imran bhai, aapka message mila, Ahmednagar cross kar gaye, sab theek hai. Lekin gaadi number MH43XX5253 hamare record mein T5 (MH12PQ3345) se match nahi kar raha. Kripya truck number confirm karein."
+}

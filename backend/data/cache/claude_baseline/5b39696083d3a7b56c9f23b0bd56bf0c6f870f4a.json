@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": null,
+ "fields": {
+  "location": "Aurangabad",
+  "truck_no": "MH31XX7902",
+  "issue": "Truck MH31XX7902 does not match driver Imran Shaikh's assigned trip T5 (MH12PQ3345). Checkpoint report only; no delay or cargo issue stated."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.6,
+ "draft_text": "Imran bhai, aapne MH31XX7902 Aurangabad cross kiya likha hai, lekin aapki gaadi MH12PQ3345 (Pune se Nagpur, T5) hai. Kya aap truck number confirm kar sakte hain? Ye Raju sahab ko bhi batana hai."
+}

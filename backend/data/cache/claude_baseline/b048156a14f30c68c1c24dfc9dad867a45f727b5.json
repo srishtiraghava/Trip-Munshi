@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": null,
+ "fields": {
+  "location": "Dhule",
+  "truck_no": "MH12PQ3345, MH15GH4521",
+  "issue": "Driver D-IMRAN reports two trucks crossed Dhule. MH12PQ3345 is on T5 (Pune-Nagpur, route does not pass Dhule). MH15GH4521 is on T1 (Nashik-Indore, passes Dhule). Message is ambiguous about which trip it concerns."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.35,
+ "draft_text": "Raju ji, D-IMRAN (Imran Shaikh) ne S125 mein likha hai: \"MH12PQ3345 aur MH15GH4521 dono Dhule cross kar gayi hai.\" Dhyan dein: MH12PQ3345 T5 (Pune-Nagpur) par hai, jiska route Dhule se nahi jata, aur MH15GH4521 T1 (Nashik-Indore) par hai. Kya Imran ka truck sach mein Dhule ke raaste par hai, ya message galat hai? Please confirm. Tab tak koi customer ya consignee ko update nahi bheja gaya hai."
+}

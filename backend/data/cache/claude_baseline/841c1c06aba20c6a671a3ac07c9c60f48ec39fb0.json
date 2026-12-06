@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": "T3",
+ "fields": {
+  "location": "Dhule",
+  "truck_no": "MH15JK9034, MH15EF2210",
+  "issue": "Sender reports both MH15JK9034 and MH15EF2210 crossed Dhule. MH15EF2210 is T4 (driver Mohan), not this sender's truck. Earlier messages today from several drivers report conflicting brake-failure locations (Malegaon/Dhule) and a police road block, none confirmed."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.5,
+ "draft_text": "Raju ji, Ganesh ka message (S122): MH15JK9034 (T3) aur MH15EF2210 (T4) dono Dhule cross kar chuki hain. T3 ka ETA 5 Dec 18:00 tha, abhi bhi in_transit dikh raha hai, status check karein. Aaj subah se brake-fail ki alag-alag reports aa rahi hain (Malegaon/Dhule, drivers Ramesh, Mohan, Ganesh), aur Aurangabad ke paas road block ka message bhi hai (Imran, T5). Koi bhi confirm nahi hai. Kripya verify karein aur driver se seedha baat karein."
+}

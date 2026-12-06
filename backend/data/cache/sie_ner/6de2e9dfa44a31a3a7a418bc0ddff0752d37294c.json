@@ -1,0 +1,33 @@
+{
+ "entities": [
+  {
+   "text": "Dear Sir Akal",
+   "label": "person",
+   "score": 0.7373046875,
+   "start": 85,
+   "end": 98,
+   "bbox": null
+  },
+  {
+   "text": "200 kg",
+   "label": "weight",
+   "score": 0.8935546875,
+   "start": 122,
+   "end": 128,
+   "bbox": null
+  },
+  {
+   "text": "cargo",
+   "label": "goods",
+   "score": 0.65478515625,
+   "start": 134,
+   "end": 139,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

@@ -1,0 +1,17 @@
+{
+ "entities": [
+  {
+   "text": "crew",
+   "label": "person",
+   "score": 0.8759765625,
+   "start": 75,
+   "end": 79,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

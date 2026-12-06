@@ -1,0 +1,33 @@
+{
+ "entities": [
+  {
+   "text": "Brake failure",
+   "label": "vehicle problem",
+   "score": 0.86474609375,
+   "start": 0,
+   "end": 13,
+   "bbox": null
+  },
+  {
+   "text": "Saputara",
+   "label": "city",
+   "score": 0.86279296875,
+   "start": 19,
+   "end": 27,
+   "bbox": null
+  },
+  {
+   "text": "mechanic",
+   "label": "person",
+   "score": 0.54736328125,
+   "start": 29,
+   "end": 37,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

@@ -1,0 +1,14 @@
+{
+ "language": "hi",
+ "msg_type": "breakdown_delay",
+ "trip_id": "T3",
+ "fields": {
+  "location": "Dhule",
+  "truck_no": "MH15JK9034",
+  "issue": "brake failure, mechanic called; conflicts with S109/S117 saying Dhule was already crossed"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.45,
+ "draft_text": "Ganesh bhai, aapka message mil gaya. Please batayiye: Truck MH15JK9034 abhi exact kahan khadi hai (Dhule mein kis jagah, highway ya dhaba ka naam)? Pehle aapne Dhule cross karne ki baat ki thi, ab brake fail ki baat hai, isliye confirm karna zaroori hai. Gaadi safe hai ya nahi, mistri kab tak pahunchega, aur kitni der lagegi? Location ka pin/ screenshot bhi bhejiye. Pomegranate load Jalgaon ke liye hai, ETA (5 Dec) already nikal chuka hai."
+}

@@ -1,0 +1,14 @@
+{
+ "language": "hi",
+ "msg_type": "breakdown_delay",
+ "trip_id": "T4",
+ "fields": {
+  "location": "Malegaon",
+  "truck_no": "MH15EF2210",
+  "issue": "tyre puncture near Malegaon, tyre being replaced"
+ },
+ "action_type": "consignee_warning",
+ "amount_inr": null,
+ "confidence": 0.8,
+ "draft_text": "नमस्ते, Sharma Traders जी। आपका माल लेकर आ रहा ट्रक MH15EF2210 (ट्रिप T4, सोयाबीन) मालेगांव के पास पंक्चर हो गया है और टायर बदला जा रहा है। इस वजह से देरी हो रही है। ट्रक चलने लगते ही नया अनुमानित समय आपको बताया जाएगा। असुविधा के लिए खेद है।"
+}

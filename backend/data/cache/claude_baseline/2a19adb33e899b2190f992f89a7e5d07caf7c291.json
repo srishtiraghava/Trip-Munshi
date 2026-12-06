@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": "T5",
+ "fields": {
+  "location": "Jalna",
+  "truck_no": "MH48XX9391",
+  "issue": "none reported"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.5,
+ "draft_text": "Imran bhai, aapka message mila, Jalna cross ho gaya. Hamare record mein Pune-Nagpur trip (T5) ki gaadi MH12PQ3345 hai, aap MH48XX9391 bata rahe hain. Kripya truck number confirm kar dijiye."
+}

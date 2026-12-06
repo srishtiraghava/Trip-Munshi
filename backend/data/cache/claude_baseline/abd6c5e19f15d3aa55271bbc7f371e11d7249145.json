@@ -1,0 +1,10 @@
+{
+ "language": "en",
+ "msg_type": "other",
+ "trip_id": null,
+ "fields": {},
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.9,
+ "draft_text": "Namaste, we have received your message. Please share your truck number (or the trip/LR number) so we can check the latest location and update you. Thank you."
+}

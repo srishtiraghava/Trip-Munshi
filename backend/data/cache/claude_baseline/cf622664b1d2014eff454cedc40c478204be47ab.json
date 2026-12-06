@@ -1,0 +1,13 @@
+{
+ "language": "en",
+ "msg_type": "payment_query",
+ "trip_id": "T2",
+ "fields": {
+  "truck_no": "MH41AK7788",
+  "issue": "Driver asking whether Surat trip payment (freight INR 38000) has arrived; invoice dated 2026-10-28 is 40 days old, past the 30-day credit period"
+ },
+ "action_type": "payment_followup",
+ "amount_inr": 38000,
+ "confidence": 0.85,
+ "draft_text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ। ਪਟੀਲ ਆਨੀਅਨ ਕੰਪਨੀ ਜੀ, ਟ੍ਰਿਪ T2 (ਲਾਸਲਗਾਓਂ ਤੋਂ ਸੂਰਤ, ਟਰੱਕ MH41AK7788) ਦਾ ਭਾੜਾ ₹38,000 ਦਾ ਭੁਗਤਾਨ ਅਜੇ ਤੱਕ ਸਾਡੇ ਕੋਲ ਨਹੀਂ ਆਇਆ। ਇਨਵੌਇਸ 28 ਅਕਤੂਬਰ ਨੂੰ ਭੇਜਿਆ ਗਿਆ ਸੀ ਅਤੇ 30 ਦਿਨਾਂ ਦੀ ਕ੍ਰੈਡਿਟ ਮਿਆਦ ਪੂਰੀ ਹੋ ਚੁੱਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਭੁਗਤਾਨ ਦੀ ਸਥਿਤੀ ਦੱਸੋ ਅਤੇ ਜਲਦੀ ਭੁਗਤਾਨ ਕਰਵਾਓ। ਧੰਨਵਾਦ।"
+}

@@ -1,0 +1,41 @@
+{
+ "entities": [],
+ "relations": [],
+ "classifications": [
+  {
+   "label": "driver reports truck location or progress on the road",
+   "score": 0.8232421875
+  },
+  {
+   "label": "asking about payment, freight balance, due amount or promising to pay",
+   "score": 0.11376953125
+  },
+  {
+   "label": "receiver complains goods are short, missing or damaged",
+   "score": 0.032745361328125
+  },
+  {
+   "label": "weighbridge slip showing gross, tare and net weight",
+   "score": 0.0160980224609375
+  },
+  {
+   "label": "truck breakdown, accident, puncture, brake failure, traffic jam or police delay",
+   "score": 0.004116058349609375
+  },
+  {
+   "label": "greeting or unrelated chat",
+   "score": 0.0038661956787109375
+  },
+  {
+   "label": "truck reached destination, waiting to unload, or unloading done",
+   "score": 0.003398895263671875
+  },
+  {
+   "label": "bill or receipt for diesel, toll, repair or food",
+   "score": 0.0029773712158203125
+  }
+ ],
+ "objects": [],
+ "id": "item-0",
+ "model": "knowledgator/gliclass-instruct-large-v1.0"
+}

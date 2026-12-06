@@ -1,0 +1,17 @@
+{
+ "entities": [
+  {
+   "text": "Panvel",
+   "label": "city",
+   "score": 0.6162109375,
+   "start": 0,
+   "end": 6,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

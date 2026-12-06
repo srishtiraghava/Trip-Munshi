@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "breakdown_delay",
+ "trip_id": "T6",
+ "fields": {
+  "location": "Panvel",
+  "truck_no": null,
+  "issue": "Police road closure ahead of Panvel, about 4 hours of jam (sarcastic wording; literal meaning is a road block)"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.5,
+ "draft_text": "ਬਾਲੂ ਜੀ, ਤੁਹਾਡਾ ਸੁਨੇਹਾ ਮਿਲ ਗਿਆ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਆਪਣਾ ਟਰੱਕ ਨੰਬਰ ਅਤੇ ਹੁਣ ਗੱਡੀ ਕਿੱਥੇ ਹੈ, ਇਹ ਦੱਸੋ। ਪਨਵੇਲ ਵਿੱਚ ਜਾਮ ਕਿੰਨਾ ਲੰਬਾ ਹੈ ਅਤੇ ਕਦੋਂ ਤੱਕ ਖੁੱਲ੍ਹਣ ਦੀ ਉਮੀਦ ਹੈ?"
+}

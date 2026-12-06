@@ -1,0 +1,25 @@
+{
+ "entities": [
+  {
+   "text": "Sir",
+   "label": "person",
+   "score": 0.7392578125,
+   "start": 0,
+   "end": 3,
+   "bbox": null
+  },
+  {
+   "text": "Surat",
+   "label": "location",
+   "score": 0.7880859375,
+   "start": 5,
+   "end": 10,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

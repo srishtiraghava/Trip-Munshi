@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": "T5",
+ "fields": {
+  "location": "Aurangabad",
+  "truck_no": "MH12PQ3345",
+  "issue": "Sender +919833300003 is not a registered party or driver; it has also reported other trucks today, so the source should be verified"
+ },
+ "action_type": "record_evidence",
+ "amount_inr": null,
+ "confidence": 0.8,
+ "draft_text": ""
+}

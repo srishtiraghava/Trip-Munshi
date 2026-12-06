@@ -1,0 +1,14 @@
+{
+ "language": "hi",
+ "msg_type": "status_update",
+ "trip_id": null,
+ "fields": {
+  "location": "Lasalgaon",
+  "truck_no": null,
+  "issue": "Driver D-SUNIL (Sunil Pawar) reports crossing Lasalgaon, moving on. His only trip on record, T2 (MH41AK7788, Lasalgaon to Surat), was delivered on 26 Oct 2026, so this message does not match any open trip."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.5,
+ "draft_text": "Raju bhai, Sunil Pawar (+919000000032) ne abhi message kiya hai: \"Lasalgaon पार कर लिया, आगे निकल गए हैं\". Hamare system mein unki T2 (MH41AK7788, Lasalgaon se Surat) 26 Oct ko delivered ho chuki hai, aur koi naya active trip record nahi hai. Kya yeh koi naya load hai jo abhi system mein enter nahi hua? Kripya trip ID aur truck number confirm karein taaki status update sahi trip par chadh sake."
+}

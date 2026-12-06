@@ -1,0 +1,15 @@
+{
+ "language": "pa",
+ "msg_type": "breakdown_delay",
+ "trip_id": "T3",
+ "fields": {
+  "location": "near Dhule",
+  "truck_no": "MH15JK9034",
+  "issue": "brake failure; mechanic called; expected to reach Jalgaon tomorrow (2026-12-06)",
+  "cargo": "pomegranate"
+ },
+ "action_type": "consignee_warning",
+ "amount_inr": null,
+ "confidence": 0.85,
+ "draft_text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ। ਅਸੀਂ ਮਹਾਲਕਸ਼ਮੀ ਐਗਰੋ ਟਰੇਡਰਜ਼ ਵੱਲੋਂ ਬੋਲ ਰਹੇ ਹਾਂ। ਗੱਡੀ MH15JK9034 (ਅਨਾਰ, ਨਾਸਿਕ ਤੋਂ ਜਲਗਾਓਂ) ਧੂਲੇ ਨੇੜੇ ਬ੍ਰੇਕ ਖ਼ਰਾਬ ਹੋਣ ਕਾਰਨ ਰੁਕ ਗਈ ਹੈ। ਮਿਸਤਰੀ ਬੁਲਾਇਆ ਗਿਆ ਹੈ। ਮਾਲ ਕੱਲ੍ਹ ਤੱਕ ਪਹੁੰਚਣ ਦੀ ਉਮੀਦ ਹੈ, ਇਸ ਦੇਰੀ ਲਈ ਅਸੀਂ ਮੁਆਫ਼ੀ ਚਾਹੁੰਦੇ ਹਾਂ। ਕੋਈ ਵੀ ਅਪਡੇਟ ਤੁਹਾਨੂੰ ਤੁਰੰਤ ਦਿੱਤੀ ਜਾਵੇਗੀ। ਧੰਨਵਾਦ।"
+}

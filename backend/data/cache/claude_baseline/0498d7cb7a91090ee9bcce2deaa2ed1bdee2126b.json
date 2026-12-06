@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": "T3",
+ "fields": {
+  "location": "Malegaon",
+  "truck_no": "MH15JK9034",
+  "issue": "Sender number +919822200002 is not in the party list; S087 reported the same truck past Dhule at 16:08, which conflicts with Malegaon (before Dhule on the route) at 16:55"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.5,
+ "draft_text": "Raju sahab, MH15JK9034 (T3, driver Ganesh Shinde) ki location ka message +919822200002 se aaya hai, jo hamare party list mein nahi hai. Message mein 'Malegaon cross' likha hai, lekin S087 mein 16:08 par isi truck ka 'Dhule cross' bataya gaya tha. Route ke hisaab se Malegaon, Dhule se pehle aata hai, to dono mein se ek galat lag raha hai. Kripya Ganesh se seedha confirm karein aur bataayein ki ye number kiska hai. Jab tak confirm na ho, is location ko trip record mein final na maanein."
+}

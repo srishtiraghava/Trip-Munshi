@@ -1,0 +1,14 @@
+{
+ "language": "hi",
+ "msg_type": "status_update",
+ "trip_id": "T6",
+ "fields": {
+  "location": "Panvel",
+  "truck_no": "MH12RS6677",
+  "issue": "Driver says he left Panvel and all is fine (12:32 on 6 Dec). System shows trip T6 as at_unloading with arrival at Bhiwandi gate 3 on 4 Dec 08:00, which conflicts with the driver still being en route two days later. Verify before any consignee or customer message."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.7,
+ "draft_text": "Raju ji, T6 (MH12RS6677, driver Balu Jadhav) ka message 12:32 par aaya hai ki Panvel se nikal gaye hain, sab theek hai. Lekin system mein Bhiwandi gate 3 par 4 Dec 08:00 ko arrival dikha hai. Kripya check karein: truck abhi raste mein hai ya system entry galat hai. Agar truck abhi raste mein hai to Deccan Steel (K-DECCAN) ke liye late delivery penalty lag sakti hai (6 ghante grace ke baad ₹2000/din)."
+}

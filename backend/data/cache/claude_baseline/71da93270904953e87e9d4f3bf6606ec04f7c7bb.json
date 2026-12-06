@@ -1,0 +1,13 @@
+{
+ "language": "pa",
+ "msg_type": "status_update",
+ "trip_id": "T4",
+ "fields": {
+  "location": "Shirpur",
+  "truck_no": "MH15EF2210"
+ },
+ "action_type": "record_evidence",
+ "amount_inr": null,
+ "confidence": 0.9,
+ "draft_text": ""
+}

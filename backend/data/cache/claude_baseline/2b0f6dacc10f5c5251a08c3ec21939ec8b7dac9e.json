@@ -1,0 +1,15 @@
+{
+ "language": "pa",
+ "msg_type": "payment_query",
+ "trip_id": "T2",
+ "fields": {
+  "truck_no": "MH41AK7788",
+  "net_weight_kg": 16000,
+  "amount_inr": 38000,
+  "issue": "Freight unpaid past 30-day credit; invoice dated 2026-10-28, due about 2026-11-27, now about 10 days overdue. Driver asking for payment status (5th time today)."
+ },
+ "action_type": "payment_followup",
+ "amount_inr": 38000,
+ "confidence": 0.85,
+ "draft_text": "ਨਮਸਕਾਰ ਜੀ। ਲਾਸਲਗਾਓਂ ਤੋਂ ਸੂਰਤ ਦੀ ਟ੍ਰਿਪ (ਟਰੱਕ MH41AK7788, ਪਿਆਜ਼ 16000 ਕਿਲੋ) ਦਾ ਭਾੜਾ ₹38,000 ਅਜੇ ਬਕਾਇਆ ਹੈ। ਇਨਵੌਇਸ ਮਿਤੀ 28 ਅਕਤੂਬਰ 2026 ਹੈ ਅਤੇ 30 ਦਿਨਾਂ ਦੀ ਕ੍ਰੈਡਿਟ ਮਿਆਦ ਪੂਰੀ ਹੋ ਚੁੱਕੀ ਹੈ। ਸਾਡੇ ਰਿਕਾਰਡ ਵਿੱਚ ਇਸ ਦੀ ਅਦਾਇਗੀ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਹੈ। ਕ੍ਰਿਪਾ ਕਰਕੇ ਜਲਦੀ ਭੁਗਤਾਨ ਕਰੋ ਜਾਂ ਭੁਗਤਾਨ ਦੀ ਤਾਰੀਖ ਦੱਸੋ। ਧੰਨਵਾਦ ਜੀ।"
+}

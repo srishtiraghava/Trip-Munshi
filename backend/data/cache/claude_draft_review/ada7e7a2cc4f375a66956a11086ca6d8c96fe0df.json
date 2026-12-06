@@ -1,0 +1,7 @@
+{
+ "back_translation": "Sat Sri Akal, Mahajan Cold Storage ji. Vehicle MH15JK9034 (pomegranate) has stopped near Dhule due to brake failure. New estimated time: 06 Dec 06:00 PM. We apologize for the inconvenience caused. - Shree Sai Roadlines, Nashik",
+ "fluency": 4,
+ "politeness": 4,
+ "faithfulness": 4,
+ "issues": "1) The estimated time is not labeled as arrival at destination or resumption of travel, so the consignee cannot tell which one it refers to. 2) The date has no year and no time zone is given. 3) No contact person or number is provided for follow-up. 4) The apology is brief and does not say what action is being taken, such as arranging a replacement vehicle or inspecting the cargo. 5) Heavy code-mixing (English vehicle number, 'brake failure', 'Dec') is common in this register but reads slightly clipped. 6) 'Sat Sri Akal' is an acceptable greeting, but a formal business warning may prefer a plainer opening. No invented facts were found."
+}

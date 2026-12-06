@@ -1,0 +1,41 @@
+{
+ "entities": [
+  {
+   "text": "Sir",
+   "label": "person",
+   "score": 0.916015625,
+   "start": 60,
+   "end": 63,
+   "bbox": null
+  },
+  {
+   "text": "money",
+   "label": "money amount",
+   "score": 0.7236328125,
+   "start": 73,
+   "end": 78,
+   "bbox": null
+  },
+  {
+   "text": "Surat",
+   "label": "location",
+   "score": 0.70556640625,
+   "start": 87,
+   "end": 92,
+   "bbox": null
+  },
+  {
+   "text": "I",
+   "label": "person",
+   "score": 0.71630859375,
+   "start": 104,
+   "end": 105,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

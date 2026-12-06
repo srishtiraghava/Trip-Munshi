@@ -1,0 +1,17 @@
+{
+ "entities": [
+  {
+   "text": "We",
+   "label": "person",
+   "score": 0.58642578125,
+   "start": 32,
+   "end": 34,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

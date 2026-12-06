@@ -1,0 +1,14 @@
+{
+ "language": "en",
+ "msg_type": "status_update",
+ "trip_id": "T6",
+ "fields": {
+  "location": "Panvel (departed)",
+  "truck_no": "MH12RS6677",
+  "issue": "Driver says he left Panvel, but T6 is recorded as at_unloading at Bhiwandi Warehousing gate 3 since 2026-12-04 08:00, and M14 says the load is still not unloaded. Message may be stale or about a different leg. Confirm with driver before acting."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.55,
+ "draft_text": "Balu bhai, aapka message mila: 'Panvel se abhi nikle, aage ja rahe hain'. Lekin hamare record mein gaadi MH12RS6677 Bhiwandi gate 3 par pehle se pahunch chuki hai aur maal abhi utra nahi hai. Kripya batayein ki abhi gaadi kahan hai aur kis jagah se nikle hain."
+}

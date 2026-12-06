@@ -1,0 +1,17 @@
+{
+ "entities": [
+  {
+   "text": "Jalna",
+   "label": "location",
+   "score": 0.7841796875,
+   "start": 22,
+   "end": 27,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

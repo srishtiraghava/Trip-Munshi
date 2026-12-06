@@ -1,0 +1,13 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": "T1",
+ "fields": {
+  "location": "Malegaon",
+  "truck_no": "MH29XX3004"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.5,
+ "draft_text": ""
+}

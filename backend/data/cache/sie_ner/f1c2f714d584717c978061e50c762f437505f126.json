@@ -1,0 +1,25 @@
+{
+ "entities": [
+  {
+   "text": "Malegaon",
+   "label": "city",
+   "score": 0.9052734375,
+   "start": 14,
+   "end": 22,
+   "bbox": null
+  },
+  {
+   "text": "brake fail ho gaya",
+   "label": "vehicle problem",
+   "score": 0.51416015625,
+   "start": 31,
+   "end": 49,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

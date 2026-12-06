@@ -1,0 +1,13 @@
+{
+ "language": "pa",
+ "msg_type": "status_update",
+ "trip_id": "T5",
+ "fields": {
+  "location": "Ahmednagar",
+  "truck_no": "MH12PQ3345"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.6,
+ "draft_text": ""
+}

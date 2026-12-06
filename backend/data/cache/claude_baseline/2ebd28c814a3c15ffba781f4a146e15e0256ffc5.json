@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "breakdown_delay",
+ "trip_id": "T3",
+ "fields": {
+  "location": "Dhule",
+  "truck_no": "MH15JK9034",
+  "issue": "brake failure, mechanic called; earlier message also mentioned Malegaon and a police road blockade near Dhule"
+ },
+ "action_type": "consignee_warning",
+ "amount_inr": null,
+ "confidence": 0.6,
+ "draft_text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ। ਗੱਡੀ MH15JK9034 (ਨਾਸਿਕ ਤੋਂ ਜਲਗਾਓਂ) ਧੂਲੇ ਨੇੜੇ ਬ੍ਰੇਕ ਫੇਲ ਹੋਣ ਕਾਰਨ ਰੁਕੀ ਹੋਈ ਹੈ। ਮਕੈਨਿਕ ਬੁਲਾਇਆ ਗਿਆ ਹੈ। ਪਹੁੰਚਣ ਦਾ ਸਮਾਂ ਅਜੇ ਪੱਕਾ ਨਹੀਂ ਹੈ, ਜਿਵੇਂ ਹੀ ਪਤਾ ਲੱਗੇਗਾ ਤੁਹਾਨੂੰ ਸੂਚਿਤ ਕੀਤਾ ਜਾਵੇਗਾ। ਅਸੁਵਿਧਾ ਲਈ ਮੁਆਫ਼ੀ ਚਾਹੁੰਦੇ ਹਾਂ।"
+}

@@ -1,0 +1,14 @@
+{
+ "language": "pa",
+ "msg_type": "breakdown_delay",
+ "trip_id": "T4",
+ "fields": {
+  "location": "Dhule",
+  "truck_no": "MH15EF2210",
+  "issue": "brake failure, mechanic called"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.6,
+ "draft_text": "Raju ji, T4 (MH15EF2210, Nashik se Indore, soybean, driver Mohan Lal) ka message aaya hai: Dhule ke paas brake fail ho gaya, mistri bulaya hai. Isi driver ne pehle (S036, S037) Malegaon ke paas puncture aur Dhule mein brake failure bataya tha, aur trip ki ETA (4 Dec, 20:00) kaafi nikal chuki hai. Kya Mohan se phone par confirm karein? Confirm hone par main Sharma Traders (Indore) ko delay ki soochna bhejunga."
+}

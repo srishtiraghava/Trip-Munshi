@@ -1,0 +1,15 @@
+{
+ "model": "google/madlad400-3b-mt",
+ "text": "Saab Mali Gown Shat Teda Tuli Val Jare Han",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 18,
+  "completion_tokens": 14,
+  "total_tokens": 32,
+  "credits_charged": 9,
+  "rate_book_version": "2026-12-03-production-bootstrap-v70",
+  "credits_charged_decimal": "9.000000"
+ },
+ "attempt_id": "d5d4e36d281a43f39dfcf797da0ec39f",
+ "ttft_ms": 254.6097789999635
+}

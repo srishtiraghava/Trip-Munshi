@@ -1,0 +1,17 @@
+{
+ "entities": [
+  {
+   "text": "SHREE DHARAM KANTA, NASHIK\nSlip No: 4471\nVehicle No: MH15EF2210\nMaterial: Soybean\nGross Wt: 34,600 kg\nTare Wt: 9,750 kg\nNet Wt: 24,850 kg\nDate: 03/12/2026 08:52",
+   "label": "markdown",
+   "score": 1.0,
+   "start": null,
+   "end": null,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "zai-org/GLM-OCR"
+}

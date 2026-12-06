@@ -1,0 +1,25 @@
+{
+ "entities": [
+  {
+   "text": "Ahmednagar",
+   "label": "city",
+   "score": 0.6640625,
+   "start": 5,
+   "end": 15,
+   "bbox": null
+  },
+  {
+   "text": "Aurangabad",
+   "label": "city",
+   "score": 0.85400390625,
+   "start": 28,
+   "end": 38,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

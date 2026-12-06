@@ -1,0 +1,25 @@
+{
+ "entities": [
+  {
+   "text": "Nashik",
+   "label": "city",
+   "score": 0.91943359375,
+   "start": 14,
+   "end": 20,
+   "bbox": null
+  },
+  {
+   "text": "brake fail ho gaya",
+   "label": "vehicle problem",
+   "score": 0.5087890625,
+   "start": 29,
+   "end": 47,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

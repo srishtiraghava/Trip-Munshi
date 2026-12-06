@@ -1,0 +1,15 @@
+{
+ "model": "google/madlad400-3b-mt",
+ "text": "Sir, Mali dressed off, headed for the tulle, yes.",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 25,
+  "completion_tokens": 16,
+  "total_tokens": 41,
+  "credits_charged": 11,
+  "rate_book_version": "2026-12-03-production-bootstrap-v70",
+  "credits_charged_decimal": "11.000000"
+ },
+ "attempt_id": "3b07e1b878a94c8bae4acdc0057b6864",
+ "ttft_ms": 271.3172769999801
+}

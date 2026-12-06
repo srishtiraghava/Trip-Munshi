@@ -1,0 +1,10 @@
+{
+ "language": "unknown",
+ "msg_type": "other",
+ "trip_id": null,
+ "fields": {},
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.3,
+ "draft_text": ""
+}

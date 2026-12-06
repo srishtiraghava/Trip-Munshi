@@ -1,0 +1,14 @@
+{
+ "language": "hi",
+ "msg_type": "breakdown_delay",
+ "trip_id": "T5",
+ "fields": {
+  "location": "Ahmednagar (claimed, road ahead blocked)",
+  "truck_no": "MH12PQ3345",
+  "issue": "Road blocked by police, jam for 3 hours ahead of Ahmednagar. Location conflicts with driver's 17:29 message saying Jalna was passed. ETA 2026-12-06 12:00 already missed."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.6,
+ "draft_text": "Raju ji, T5 (MH12PQ3345, ड्राइवर Imran Shaikh, Pune→Nagpur, Deccan Steel) के बारे में: ड्राइवर ने 22:11 पर बताया कि अहमदनगर के आगे 3 घंटे से जाम है और पुलिस ने रोड बंद किया है। पर 17:29 पर उसने 'जालना से निकल गए' लिखा था, जो रूट में अहमदनगर से आगे है। पहले लोकेशन कन्फर्म करें। ETA 6 दिसंबर 12:00 था, अब देरी तय है। Vidarbha Infra Projects को देरी की सूचना भेजूं या नहीं?"
+}

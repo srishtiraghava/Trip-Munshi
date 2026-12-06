@@ -1,0 +1,15 @@
+{
+ "language": "en",
+ "msg_type": "expense_receipt",
+ "trip_id": "T5",
+ "fields": {
+  "location": "Ahmednagar",
+  "truck_no": "MH12PQ3345",
+  "amount_inr": 11280,
+  "issue": "Diesel 120.00 L @ Rs 94.00 at HP Petrol Pump, Bill No 88213"
+ },
+ "action_type": "record_evidence",
+ "amount_inr": 11280,
+ "confidence": 0.92,
+ "draft_text": ""
+}

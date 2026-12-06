@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": null,
+ "fields": {
+  "location": "Malegaon",
+  "truck_no": "MH36XX2992",
+  "issue": "Driver reports truck crossed Malegaon, all fine. Truck number does not match trip T4 (MH15EF2210), which this driver is assigned to."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.5,
+ "draft_text": "Mohan bhai, aapka message mila. Hamare record mein aapki gaadi MH15EF2210 (soybean, Nashik se Indore, T4) hai, lekin aapne MH36XX2992 likha hai. Kya yeh gaadi alag hai ya number galat likha gaya? Please confirm karein."
+}

@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": "T6",
+ "fields": {
+  "location": "Panvel (ahead)",
+  "truck_no": "MH12RS6677",
+  "issue": "Traffic jam for 3 hours, road blocked by police"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.5,
+ "draft_text": "Dear Bhiwandi Warehousing, this is to inform you that truck MH12RS6677 (Pune to Bhiwandi, steel coils) is delayed by a traffic jam of about 3 hours ahead of Panvel, caused by a police road block. We will update the revised arrival time shortly. Regards, Transport desk."
+}

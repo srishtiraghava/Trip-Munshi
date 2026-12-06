@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": "T3",
+ "fields": {
+  "location": "Dhule",
+  "truck_no": "MH15XX6995",
+  "issue": "Truck number does not match T3 (MH15JK9034); sender is driver Ganesh Shinde, whose only trip is T3. Confirm truck and trip before filing."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.5,
+ "draft_text": ""
+}

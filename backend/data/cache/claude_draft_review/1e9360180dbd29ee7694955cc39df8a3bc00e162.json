@@ -1,0 +1,7 @@
+{
+ "back_translation": "Hello Khan Foods, truck MH41AK7788 arrived on 4 Dec 2026 at 08:00 AM. The first 24 hours were free, and the remaining 18 hours are payable. Rate 1500 INR per day ÷ 24 hours = 62.5 INR per hour × 18 hours = total detention charge 1125 INR. Please make the payment at the earliest. Thank you. Shree Sai Roadlines, Nashik",
+ "fluency": 4,
+ "politeness": 4,
+ "faithfulness": 3,
+ "issues": "1) The message never gives the departure or exit time, or the total dwell time, so the 18 billable hours cannot be verified from the message itself. 2) It does not state when the free period starts or that it runs from arrival. 3) No invoice number, reference, or bill date. 4) No payment method or bank details. 5) 'शीघ्र' (promptly) gives no concrete due date. 6) The arithmetic is correct: 1500/24 = 62.5, × 18 = 1125."
+}

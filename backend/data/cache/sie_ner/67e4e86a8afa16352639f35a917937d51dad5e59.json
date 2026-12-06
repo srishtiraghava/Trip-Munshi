@@ -1,0 +1,33 @@
+{
+ "entities": [
+  {
+   "text": "Sir",
+   "label": "person",
+   "score": 0.78662109375,
+   "start": 43,
+   "end": 46,
+   "bbox": null
+  },
+  {
+   "text": "Shirpur",
+   "label": "location",
+   "score": 0.79345703125,
+   "start": 63,
+   "end": 70,
+   "bbox": null
+  },
+  {
+   "text": "we",
+   "label": "person",
+   "score": 0.51220703125,
+   "start": 72,
+   "end": 74,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

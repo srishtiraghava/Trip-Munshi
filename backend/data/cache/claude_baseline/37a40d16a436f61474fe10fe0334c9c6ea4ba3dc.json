@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": null,
+ "fields": {
+  "location": "Panvel",
+  "truck_no": "MH38XX9325",
+  "issue": "Truck passed Panvel, all fine. Truck number does not match trip T6 (MH12RS6677). T6 shows arrived at Bhiwandi on 2026-12-04, which conflicts with a Panvel crossing reported on 2026-12-07."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.4,
+ "draft_text": "ਬਾਲੂ ਜੀ, ਤੁਹਾਡਾ ਸੁਨੇਹਾ ਮਿਲ ਗਿਆ, ਪੰਵੇਲ ਪਾਰ ਕਰਨ ਦੀ ਖ਼ਬਰ ਲਈ ਧੰਨਵਾਦ। ਤੁਸੀਂ ਗੱਡੀ ਨੰਬਰ MH38XX9325 ਦੱਸਿਆ ਹੈ, ਪਰ ਸਾਡੇ ਰਿਕਾਰਡ ਵਿੱਚ ਤੁਹਾਡੀ ਗੱਡੀ MH12RS6677 ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਪੁਸ਼ਟੀ ਕਰੋ ਕਿ ਕਿਹੜੀ ਗੱਡੀ ਚਲਾ ਰਹੇ ਹੋ ਅਤੇ ਇਸ ਵੇਲੇ ਕਿੱਥੇ ਹੋ।"
+}

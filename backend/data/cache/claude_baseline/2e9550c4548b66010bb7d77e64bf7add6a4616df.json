@@ -1,0 +1,14 @@
+{
+ "language": "pa",
+ "msg_type": "breakdown_delay",
+ "trip_id": "T5",
+ "fields": {
+  "location": "Ahmednagar",
+  "truck_no": "MH12PQ3345",
+  "issue": "Police road blockade near Ahmednagar, about 4 hours jam (driver's message is sarcastic in tone but reports a real delay)"
+ },
+ "action_type": "consignee_warning",
+ "amount_inr": null,
+ "confidence": 0.6,
+ "draft_text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ। ਟਰੱਕ MH12PQ3345 (ਪੁਣੇ ਤੋਂ ਨਾਗਪੁਰ, ਸਮਾਨ: ਸਟੀਲ ਰਾਡ) ਅਹਮਦਨਗਰ ਕੋਲ ਪੁਲਿਸ ਵੱਲੋਂ ਸੜਕ ਬੰਦ ਹੋਣ ਕਾਰਨ ਲਗਭਗ 4 ਘੰਟੇ ਜਾਮ ਵਿੱਚ ਫਸਿਆ ਹੋਇਆ ਹੈ। ਦੇਰੀ ਲਈ ਮਾਫ਼ੀ ਚਾਹੁੰਦੇ ਹਾਂ। ਨਵਾਂ ਅਨੁਮਾਨਿਤ ਪਹੁੰਚਣ ਦਾ ਸਮਾਂ ਜਲਦੀ ਸਾਂਝਾ ਕਰਾਂਗੇ। ਧੰਨਵਾਦ।"
+}

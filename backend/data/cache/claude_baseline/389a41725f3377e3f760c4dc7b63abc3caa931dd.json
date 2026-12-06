@@ -1,0 +1,20 @@
+{
+ "language": "hi",
+ "msg_type": "status_update",
+ "trip_id": "T3",
+ "fields": {
+  "location": "Malegaon",
+  "truck_no": null,
+  "net_weight_kg": null,
+  "gross_weight_kg": null,
+  "tare_weight_kg": null,
+  "slip_no": null,
+  "amount_inr": null,
+  "shortage_kg": null,
+  "issue": null
+ },
+ "action_type": "record_evidence",
+ "amount_inr": null,
+ "confidence": 0.9,
+ "draft_text": ""
+}

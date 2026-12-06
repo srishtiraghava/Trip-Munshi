@@ -1,0 +1,7 @@
+{
+ "back_translation": "Namaste Sharma Traders ji, we are writing on behalf of Shree Sai Roadlines, Nashik. Regarding the shortage of 200 that you reported for truck MH15EF2210, we request that, according to slip number 4471, the net amount comes to ₹24,850. Please verify the shortage and inform us. Thank you. — Shree Sai Roadlines, Nashik",
+ "fluency": 4,
+ "politeness": 5,
+ "faithfulness": 3,
+ "issues": "1) The quantity '200' has no unit (bags, kg, cartons, or rupees), so the shortage is ambiguous. 2) It is unclear whether ₹24,850 is before or after deducting the shortage, since 'शुद्ध राशि' does not say what it is net of. 3) The message does not state what the dispute is about (goods, weight, or amount), which a clerk would normally spell out. Tone and register are appropriate, and the wording is natural otherwise."
+}

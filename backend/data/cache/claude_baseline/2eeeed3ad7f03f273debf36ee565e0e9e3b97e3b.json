@@ -1,0 +1,13 @@
+{
+ "language": "pa",
+ "msg_type": "status_update",
+ "trip_id": "T3",
+ "fields": {
+  "location": "Malegaon",
+  "issue": "Timeline conflict: driver reported leaving Dhule at 12:03, but this 14:45 message says leaving Malegaon. T3 ETA (2026-12-05 18:00) has passed and status is still in_transit."
+ },
+ "action_type": "record_evidence",
+ "amount_inr": null,
+ "confidence": 0.7,
+ "draft_text": ""
+}

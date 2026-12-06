@@ -1,0 +1,17 @@
+{
+ "entities": [
+  {
+   "text": "HP PETROL PUMP, AHMEDNAGAR\nBill No: 88213\nVehicle: MH12PQ3345\nProduct: Diesel\nQty: 120.00 L  Rate: 94.00\nAmount: Rs. 11,280.00",
+   "label": "markdown",
+   "score": 1.0,
+   "start": null,
+   "end": null,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "zai-org/GLM-OCR"
+}

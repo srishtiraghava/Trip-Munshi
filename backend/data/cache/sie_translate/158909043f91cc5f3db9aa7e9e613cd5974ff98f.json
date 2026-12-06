@@ -1,0 +1,15 @@
+{
+ "model": "google/madlad400-3b-mt",
+ "text": "Sir, yesterday the pivandy was still standing, yes, the haili was not empty.",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 25,
+  "completion_tokens": 23,
+  "total_tokens": 48,
+  "credits_charged": 14,
+  "rate_book_version": "2026-12-03-production-bootstrap-v70",
+  "credits_charged_decimal": "14.000000"
+ },
+ "attempt_id": "0ff117f3833a4600bd6c8179100791ad",
+ "ttft_ms": 370.4245580000247
+}

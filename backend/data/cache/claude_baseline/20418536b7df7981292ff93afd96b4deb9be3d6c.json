@@ -1,0 +1,15 @@
+{
+ "language": "en",
+ "msg_type": "breakdown_delay",
+ "trip_id": "T4",
+ "fields": {
+  "location": "Dhule",
+  "truck_no": "MH15EF2210",
+  "issue": "brake failure, mechanic called",
+  "note": "Driver's S036 at 21:08 reported a puncture near Malegaon; S037 places the brake failure near Dhule 16 minutes later. Location needs confirmation."
+ },
+ "action_type": "consignee_warning",
+ "amount_inr": null,
+ "confidence": 0.6,
+ "draft_text": "नमस्ते, Sharma Traders जी। आपका माल लेकर आ रहा ट्रक MH15EF2210 (Nashik से Indore, सोयाबीन) रास्ते में ब्रेक खराब होने के कारण रुका हुआ है और मैकेनिक को बुलाया गया है। इस वजह से डिलीवरी में देरी होगी। नया अनुमानित समय जैसे ही मिलेगा, हम तुरंत सूचित करेंगे। असुविधा के लिए खेद है।"
+}

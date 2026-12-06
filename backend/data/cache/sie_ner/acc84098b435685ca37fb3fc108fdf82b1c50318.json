@@ -1,0 +1,25 @@
+{
+ "entities": [
+  {
+   "text": "Shabash",
+   "label": "location",
+   "score": 0.85546875,
+   "start": 0,
+   "end": 7,
+   "bbox": null
+  },
+  {
+   "text": "Panvel",
+   "label": "location",
+   "score": 0.7861328125,
+   "start": 9,
+   "end": 15,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

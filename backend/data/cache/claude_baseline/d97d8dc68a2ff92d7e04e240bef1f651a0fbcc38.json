@@ -1,0 +1,14 @@
+{
+ "language": "hi",
+ "msg_type": "breakdown_delay",
+ "trip_id": "T1",
+ "fields": {
+  "location": "Malegaon ke aage (Nashik-Indore route)",
+  "truck_no": "MH15GH4521",
+  "issue": "Road blocked by police, traffic jam for about 3 hours; earlier brake failure near Nashik reported in S031"
+ },
+ "action_type": "consignee_warning",
+ "amount_inr": null,
+ "confidence": 0.7,
+ "draft_text": "नमस्ते, महालक्ष्मी एग्रो ट्रेडर्स की ओर से सूचना: ट्रक MH15GH4521 (प्याज़, नाशिक से इंदौर) मालेगांव के आगे पुलिस द्वारा रोड बंद होने के कारण लगभग 3 घंटे से जाम में फंसा है। वाहन चालक के संपर्क में है। नया अनुमानित समय मिलते ही हम आपको तुरंत बताएंगे। असुविधा के लिए खेद है।"
+}

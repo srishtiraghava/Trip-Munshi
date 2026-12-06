@@ -1,0 +1,20 @@
+{
+ "language": "en",
+ "msg_type": "weighbridge_slip",
+ "trip_id": "T4",
+ "fields": {
+  "location": "Nashik",
+  "truck_no": "MH15EF2210",
+  "net_weight_kg": 24850,
+  "gross_weight_kg": 34600,
+  "tare_weight_kg": 9750,
+  "slip_no": "4471",
+  "amount_inr": null,
+  "shortage_kg": null,
+  "issue": null
+ },
+ "action_type": "record_evidence",
+ "amount_inr": null,
+ "confidence": 0.93,
+ "draft_text": ""
+}

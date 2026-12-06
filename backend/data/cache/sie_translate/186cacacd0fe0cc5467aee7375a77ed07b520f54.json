@@ -1,0 +1,15 @@
+{
+ "model": "google/madlad400-3b-mt",
+ "text": "Sir, the male gives the gown stick, the female gives the ball, yes.",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 22,
+  "completion_tokens": 18,
+  "total_tokens": 40,
+  "credits_charged": 12,
+  "rate_book_version": "2026-12-03-production-bootstrap-v70",
+  "credits_charged_decimal": "12.000000"
+ },
+ "attempt_id": "ab50f61363bd4eecba6350d4473c9fbf",
+ "ttft_ms": 296.7166500000076
+}

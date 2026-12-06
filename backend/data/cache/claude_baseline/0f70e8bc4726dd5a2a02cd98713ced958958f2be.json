@@ -1,0 +1,12 @@
+{
+ "language": "hinglish",
+ "msg_type": "arrival_unloading",
+ "trip_id": "T4",
+ "fields": {
+  "location": "Indore"
+ },
+ "action_type": "record_evidence",
+ "amount_inr": null,
+ "confidence": 0.9,
+ "draft_text": ""
+}

@@ -1,0 +1,25 @@
+{
+ "entities": [
+  {
+   "text": "Bhai",
+   "label": "person",
+   "score": 0.755859375,
+   "start": 0,
+   "end": 4,
+   "bbox": null
+  },
+  {
+   "text": "Shirpur",
+   "label": "location",
+   "score": 0.81103515625,
+   "start": 16,
+   "end": 23,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

@@ -1,0 +1,15 @@
+{
+ "language": "hinglish",
+ "msg_type": "breakdown_delay",
+ "trip_id": null,
+ "fields": {
+  "location": "Saputara",
+  "issue": "brake failure, mechanic called",
+  "truck_no": null,
+  "driver": "Sunil Pawar (+919000000032)"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.35,
+ "draft_text": "Raju bhai, Sunil Pawar (+919000000032) ne Saputara ke paas brake failure ki report ki hai aur mistri bulaya hai. Lekin system mein Sunil ka ek hi trip hai, T2 (MH41AK7788, Lasalgaon se Surat, Patil Onion ke liye), jo 26 Oct ko deliver ho chuka hai aur 28 Oct ko invoice ho gaya. Is message ka trip match nahi ho raha. Kya yeh naya trip hai jo system mein nahi hai, ya T2 se judi koi purani report hai? Truck ka number bhi confirm kar dijiye. Jab tak confirm na ho, Khan Brothers ya Patil Onion ko koi delay notice nahi bheja jayega. Sunil se seedha baat karke location aur truck ki status poochh lijiye."
+}

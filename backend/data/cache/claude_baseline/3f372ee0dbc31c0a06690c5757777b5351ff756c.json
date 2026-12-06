@@ -1,0 +1,12 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": null,
+ "fields": {
+  "issue": "Asks about truck status ('gaadi ka kya hua'); truck number not given; sender number not in parties list; same sender asked at S133"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.3,
+ "draft_text": "Namaste, aap ki gaadi ka truck number bata dijiye, hum abhi check karke update dete hain."
+}

@@ -1,0 +1,20 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": "T3",
+ "fields": {
+  "location": "Dhule",
+  "truck_no": "MH15JK9034",
+  "net_weight_kg": null,
+  "gross_weight_kg": null,
+  "tare_weight_kg": null,
+  "slip_no": null,
+  "amount_inr": null,
+  "shortage_kg": null,
+  "issue": "Sender says MH15JK9034 and MH41AK7788 both crossed Dhule. MH41AK7788 is T2, already delivered on 2026-10-26, so the second truck is inconsistent. T3 ETA (2026-12-05 18:00) has passed with no arrival logged. Earlier S106-S120 repeat brake-failure and road-block messages from several driver numbers with identical wording are unreliable."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.6,
+ "draft_text": "Raju ji, Ganesh (+919000000033) ne bataya ki MH15JK9034 (T3, Nashik-Jalgaon, Mahalaxmi Agro) Dhule cross kar chuki hai. Lekin usne MH41AK7788 ka bhi zikr kiya hai, jo T2 hai aur 26 Oct ko deliver ho chuki hai. T3 ka ETA 5 Dec 18:00 tha, aur abhi tak arrival record nahi hai. Aaj 23:37 se 04:03 tak S106-S120 mein ek hi jaisi brake-fail aur road-block wali messages kai driver numbers se aaye hain, isliye unhe verify karna zaroori hai. Kya aap Ganesh se seedha call karke truck number aur current location confirm kar sakte hain? Tab tak T3 ka status 'in_transit' hi rakha hai, koi customer message nahi bheja gaya."
+}

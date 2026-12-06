@@ -1,0 +1,17 @@
+{
+ "language": "hi",
+ "msg_type": "shortage_claim",
+ "trip_id": "T4",
+ "fields": {
+  "location": "Indore",
+  "truck_no": "MH15EF2210",
+  "net_weight_kg": 24850,
+  "slip_no": "4471",
+  "shortage_kg": 200,
+  "issue": "Consignee claims 2 quintal (200 kg) short soybean on their scale and is deducting it from payment. Our Nashik dharam kanta slip 4471 (03/12/2026) shows net 24,850 kg."
+ },
+ "action_type": "shortage_dispute",
+ "amount_inr": null,
+ "confidence": 0.8,
+ "draft_text": "नमस्ते जी, सोयाबीन की गाड़ी MH15EF2210 (ट्रिप T4) के बारे में आपका संदेश मिला। हमारे पास नासिक के श्री धर्म कांटा की पर्ची नंबर 4471 (दिनांक 03/12/2026) है, जिसमें शुद्ध वजन 24,850 kg दर्ज है। कृपया अपने कांटे की पर्ची (सकल, टare और शुद्ध वजन के साथ) भेज दें, ताकि मिलान करके सही आंकड़ा तय हो सके। जब तक मिलान नहीं हो जाता, कृपया भुगतान में कटौती न करें। हम जल्द ही इस पर बात करेंगे। धन्यवाद।"
+}

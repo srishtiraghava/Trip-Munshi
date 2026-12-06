@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": "T2",
+ "fields": {
+  "location": "Nashik",
+  "truck_no": "MH41AK7788",
+  "issue": "Sender +919833300003 is not in the party list; trip T2 is already marked delivered (unloaded 2026-10-26), and a separate unknown sender (S088) reported the same truck at Lasalgaon today"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.3,
+ "draft_text": "Raju bhai, truck MH41AK7788 (T2, driver Sunil Pawar) ke baare mein do unknown numbers se aaj message aaye hain: S088 mein Lasalgaon cross, S090 mein Nashik cross. Lekin T2 system mein 26 Oct ko deliver ho chuka hai. Kya yeh koi naya trip hai ya purana status? Driver Sunil se confirm karke batayein. Sender +919833300003 ko abhi koi reply nahi bheja."
+}

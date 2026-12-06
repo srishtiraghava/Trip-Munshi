@@ -1,0 +1,14 @@
+{
+ "language": "pa",
+ "msg_type": "payment_query",
+ "trip_id": "T2",
+ "fields": {
+  "location": "Surat",
+  "truck_no": "MH41AK7788",
+  "issue": "Driver Sunil Pawar asks when the Surat trip payment will arrive and requests advance money. Same message repeated several times (S051-S056). Invoice dated 2026-10-28 is past the 30-day credit period for K-PATIL."
+ },
+ "action_type": "payment_followup",
+ "amount_inr": 38000,
+ "confidence": 0.8,
+ "draft_text": "ਨਮਸਤੇ ਜੀ, ਪਾਟਿਲ ਆਨੀਅਨ ਕੰਪਨੀ, ਲਾਸਲਗਾਂਵ। ਟ੍ਰਿਪ T2 (ਲਾਸਲਗਾਂਵ ਤੋਂ ਸੂਰਤ, ਟਰੱਕ MH41AK7788, 16000 ਕਿਲੋ ਪਿਆਜ਼) ਦਾ ਭਾੜਾ ₹38,000 ਦਾ ਬਿੱਲ 28 ਅਕਤੂਬਰ 2026 ਨੂੰ ਭੇਜਿਆ ਗਿਆ ਸੀ। ਸਾਡੀ 30 ਦਿਨਾਂ ਦੀ ਕ੍ਰੈਡਿਟ ਮਿਆਦ ਪੂਰੀ ਹੋ ਚੁੱਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਇਸ ਭੁਗਤਾਨ ਦੀ ਸਥਿਤੀ ਦੱਸੋ ਅਤੇ ਜਲਦੀ ਭੁਗਤਾਨ ਕਰਨ ਦੀ ਮਿਹਰਬਾਨੀ ਕਰੋ। ਧੰਨਵਾਦ ਜੀ।"
+}

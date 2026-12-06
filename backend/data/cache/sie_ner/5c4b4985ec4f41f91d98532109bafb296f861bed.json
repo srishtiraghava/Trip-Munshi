@@ -1,0 +1,41 @@
+{
+ "entities": [
+  {
+   "text": "Bhai",
+   "label": "person",
+   "score": 0.70849609375,
+   "start": 0,
+   "end": 4,
+   "bbox": null
+  },
+  {
+   "text": "MH15JK9034",
+   "label": "truck number",
+   "score": 0.6630859375,
+   "start": 5,
+   "end": 15,
+   "bbox": null
+  },
+  {
+   "text": "MH15EF2210",
+   "label": "truck number",
+   "score": 0.6611328125,
+   "start": 20,
+   "end": 30,
+   "bbox": null
+  },
+  {
+   "text": "Dhule",
+   "label": "location",
+   "score": 0.81298828125,
+   "start": 36,
+   "end": 41,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

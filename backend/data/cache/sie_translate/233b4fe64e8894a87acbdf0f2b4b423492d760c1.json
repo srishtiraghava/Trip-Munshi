@@ -1,0 +1,15 @@
+{
+ "model": "google/madlad400-3b-mt",
+ "text": "Brother, we have left Nashik, crossed Male Gaon, will reach Dhule by evening.",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 29,
+  "completion_tokens": 21,
+  "total_tokens": 50,
+  "credits_charged": 14,
+  "rate_book_version": "2026-12-03-production-bootstrap-v70",
+  "credits_charged_decimal": "14.000000"
+ },
+ "attempt_id": "ea69dc81cb3c4c13b2ab95fa9f077b9b",
+ "ttft_ms": 336.1612189999903
+}

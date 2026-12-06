@@ -1,0 +1,25 @@
+{
+ "entities": [
+  {
+   "text": "Ahmednagar",
+   "label": "city",
+   "score": 0.9609375,
+   "start": 0,
+   "end": 10,
+   "bbox": null
+  },
+  {
+   "text": "Ahmednagar",
+   "label": "city",
+   "score": 0.95263671875,
+   "start": 40,
+   "end": 50,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

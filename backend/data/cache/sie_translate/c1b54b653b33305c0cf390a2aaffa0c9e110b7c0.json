@@ -1,0 +1,15 @@
+{
+ "model": "google/madlad400-3b-mt",
+ "text": "There's been a traffic jam in front of Ahmednagar for 3 hours, police have closed the road",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 22,
+  "completion_tokens": 22,
+  "total_tokens": 44,
+  "credits_charged": 14,
+  "rate_book_version": "2026-12-03-production-bootstrap-v70",
+  "credits_charged_decimal": "14.000000"
+ },
+ "attempt_id": "e67929c2beb84ec7ae163abeacedd047",
+ "ttft_ms": 353.44923100001324
+}

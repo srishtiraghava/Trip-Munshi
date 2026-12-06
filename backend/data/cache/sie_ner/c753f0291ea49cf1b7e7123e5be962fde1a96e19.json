@@ -1,0 +1,25 @@
+{
+ "entities": [
+  {
+   "text": "MH15JK9034",
+   "label": "truck_no",
+   "score": 0.560546875,
+   "start": 6,
+   "end": 16,
+   "bbox": null
+  },
+  {
+   "text": "Dhule",
+   "label": "location",
+   "score": 0.93212890625,
+   "start": 25,
+   "end": 30,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

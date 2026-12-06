@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": "T4",
+ "fields": {
+  "location": "Malegaon",
+  "truck_no": "MH15EF2210",
+  "issue": "Sender +919833300003 is not a registered driver number; trip T4 driver is D-MOHAN (+919000000034). Route position matches T4."
+ },
+ "action_type": "record_evidence",
+ "amount_inr": null,
+ "confidence": 0.6,
+ "draft_text": ""
+}

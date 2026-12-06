@@ -1,0 +1,41 @@
+{
+ "entities": [
+  {
+   "text": "AHMEDNAGAR",
+   "label": "city",
+   "score": 0.8486328125,
+   "start": 23,
+   "end": 33,
+   "bbox": null
+  },
+  {
+   "text": "88213",
+   "label": "truck number",
+   "score": 0.73583984375,
+   "start": 43,
+   "end": 48,
+   "bbox": null
+  },
+  {
+   "text": "94.00",
+   "label": "money amount",
+   "score": 0.60888671875,
+   "start": 106,
+   "end": 111,
+   "bbox": null
+  },
+  {
+   "text": "Rs. 11,280.00",
+   "label": "money amount",
+   "score": 0.78564453125,
+   "start": 120,
+   "end": 133,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

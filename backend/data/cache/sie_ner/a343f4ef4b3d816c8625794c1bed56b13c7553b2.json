@@ -1,0 +1,41 @@
+{
+ "entities": [
+  {
+   "text": "Sir",
+   "label": "person",
+   "score": 0.96826171875,
+   "start": 56,
+   "end": 59,
+   "bbox": null
+  },
+  {
+   "text": "you",
+   "label": "person",
+   "score": 0.74267578125,
+   "start": 74,
+   "end": 77,
+   "bbox": null
+  },
+  {
+   "text": "picnic area",
+   "label": "location",
+   "score": 0.796875,
+   "start": 99,
+   "end": 110,
+   "bbox": null
+  },
+  {
+   "text": "last goods",
+   "label": "goods",
+   "score": 0.8583984375,
+   "start": 120,
+   "end": 130,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

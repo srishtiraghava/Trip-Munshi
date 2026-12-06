@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": "T3",
+ "fields": {
+  "location": "Dhule (crossed, moving ahead)",
+  "truck_no": "MH15JK9034",
+  "issue": "Driver reports crossing Dhule and moving on. Earlier messages from this number (S099, S100/S101, S102) report a brake failure near Malegaon and a 4-hour police road block past Dhule, but they are sarcastic and unverified. Trip T3 ETA (2026-12-05 18:00) has already passed and the status is still in_transit."
+ },
+ "action_type": "record_evidence",
+ "amount_inr": null,
+ "confidence": 0.8,
+ "draft_text": ""
+}

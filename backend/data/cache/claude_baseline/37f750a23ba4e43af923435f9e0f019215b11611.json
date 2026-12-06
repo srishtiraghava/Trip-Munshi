@@ -1,0 +1,13 @@
+{
+ "language": "hinglish",
+ "msg_type": "breakdown_delay",
+ "trip_id": "T1",
+ "fields": {
+  "location": "Shirpur",
+  "issue": "tyre puncture near Shirpur, tyre being changed"
+ },
+ "action_type": "consignee_warning",
+ "amount_inr": null,
+ "confidence": 0.8,
+ "draft_text": "नमस्ते, Sharma Traders जी। आपके माल से भरा ट्रक MH15GH4521 (Nashik से Indore) शिरपुर के पास टायर पंक्चर होने की वजह से रुका हुआ है, अभी टायर बदला जा रहा है। इस वजह से डिलीवरी में देरी होगी। नई अनुमानित समय की जानकारी हम जल्द भेजेंगे। असुविधा के लिए खेद है। — Mahalaxmi Transport"
+}

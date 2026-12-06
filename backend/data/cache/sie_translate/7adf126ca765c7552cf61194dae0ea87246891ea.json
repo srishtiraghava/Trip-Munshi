@@ -1,0 +1,15 @@
+{
+ "model": "google/madlad400-3b-mt",
+ "text": "There has been a traffic jam in front of Nashik for 3 hours, police have closed the road",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 22,
+  "completion_tokens": 21,
+  "total_tokens": 43,
+  "credits_charged": 13,
+  "rate_book_version": "2026-12-03-production-bootstrap-v70",
+  "credits_charged_decimal": "13.000000"
+ },
+ "attempt_id": "c2580124cbc44d1daefea14acbccc14c",
+ "ttft_ms": 339.41131800000335
+}

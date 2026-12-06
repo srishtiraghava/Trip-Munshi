@@ -1,0 +1,13 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": "T6",
+ "fields": {
+  "location": "Panvel",
+  "issue": "T6 is logged as arrived at Bhiwandi gate 3 on 2026-12-04 and status at_unloading, but driver D-BALU reports leaving Panvel on 2026-12-06 (also S010 at 10:40 and S015 at 12:32). Event log may be stale or incomplete. Verify before any consignee message."
+ },
+ "action_type": "record_evidence",
+ "amount_inr": null,
+ "confidence": 0.6,
+ "draft_text": ""
+}

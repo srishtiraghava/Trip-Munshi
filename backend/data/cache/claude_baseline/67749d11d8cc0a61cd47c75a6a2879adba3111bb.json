@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": "T3",
+ "fields": {
+  "location": "Dhule",
+  "truck_no": "MH15JK9034",
+  "issue": "Message pairs MH15JK9034 with MH41AK7788, which is T2's truck (already delivered 26 Oct, driver Sunil). Earlier messages today from several drivers report brake failure and Dhule crossings with conflicting truck pairs."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.6,
+ "draft_text": "Raju bhai, D-GANESH (MH15JK9034) ka message aaya hai: Dhule cross kar gayi, saath mein MH41AK7788 ka bhi zikr hai. MH41AK7788 T2 (driver Sunil) ka truck hai jo 26 Oct ko deliver ho chuka hai aur Ganesh ki gaadi nahi hai. Aaj subah se Dhule aur brake fail ke kai messages aaye hain, aur unki truck pairs aapas mein match nahi karti. Please Ganesh ko seedha phone karke confirm karein aur gaadiyon ki live location check karein. Tab tak koi consignee message na bheja jaye."
+}

@@ -1,0 +1,17 @@
+{
+ "entities": [
+  {
+   "text": "Nashik",
+   "label": "location",
+   "score": 0.76123046875,
+   "start": 35,
+   "end": 41,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

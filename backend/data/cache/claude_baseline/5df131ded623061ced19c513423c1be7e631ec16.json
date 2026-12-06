@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": "T3",
+ "fields": {
+  "location": "Dhule",
+  "truck_no": "MH15JK9034",
+  "issue": "Message also names MH15GH4521 (T1, driver Ramesh Yadav) as crossing Dhule. Earlier today several drivers sent near-identical brake-failure reports at Malegaon and Dhule, and the Dhule-crossing messages conflict with them."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.5,
+ "draft_text": "Raju bhai, Ganesh (MH15JK9034, T3) ne Dhule cross karne ki update di hai, aur usne MH15GH4521 (T1, Ramesh) ka bhi zikr kiya hai. Aaj subah se kai drivers ke brake-fail wale messages aaye hain, jo aapas mein match nahi karte. Kya aap Ganesh aur Ramesh se seedha phone par status confirm kar sakte hain? Jab tak confirm nahi hota, main koi customer message nahi bhejunga."
+}

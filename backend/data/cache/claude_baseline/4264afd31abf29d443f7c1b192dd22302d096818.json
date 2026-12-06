@@ -1,0 +1,20 @@
+{
+ "language": "hinglish",
+ "msg_type": "weighbridge_slip",
+ "trip_id": "T3",
+ "fields": {
+  "location": "Pimpalgaon (Krishna Weighbridge)",
+  "truck_no": "MH15JK9034",
+  "net_weight_kg": 9200,
+  "gross_weight_kg": 17450,
+  "tare_weight_kg": 8250,
+  "slip_no": "1182",
+  "amount_inr": null,
+  "shortage_kg": null,
+  "issue": null
+ },
+ "action_type": "record_evidence",
+ "amount_inr": null,
+ "confidence": 0.9,
+ "draft_text": ""
+}

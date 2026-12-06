@@ -1,0 +1,12 @@
+{
+ "language": "en",
+ "msg_type": "other",
+ "trip_id": null,
+ "fields": {
+  "issue": "Unknown sender asking for truck location; number +919822200002 is not a registered party and no truck number was given"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.3,
+ "draft_text": "Hello, we have received your message. Could you please share your truck number and the trip or consignment details so we can check and update you on its location?"
+}

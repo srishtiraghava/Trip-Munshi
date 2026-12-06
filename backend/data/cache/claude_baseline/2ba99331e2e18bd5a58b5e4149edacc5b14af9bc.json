@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "breakdown_delay",
+ "trip_id": null,
+ "fields": {
+  "location": "Saputara",
+  "issue": "brake failure, mechanic called",
+  "truck_no": null
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.4,
+ "draft_text": "Raju ji, Sunil Pawar (+919000000032) ne Saputara ke paas brake fail hone ki khabar di hai aur mistri bulaya hai. Lekin system mein unki gaadi MH41AK7788 (T2) ka status 'delivered' hai aur 26 Oct ko unloading ho chuki hai, aur wo 22:23 par Saputara ke paas puncture ki baat bhi kar chuke hain. Kaunsi trip chal rahi hai, aur kya driver ko abhi madad ki zaroorat hai? Confirm karke batayein, tab tak koi consignee ko message nahi bheja gaya hai."
+}

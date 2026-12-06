@@ -1,0 +1,12 @@
+{
+ "language": "en",
+ "msg_type": "other",
+ "trip_id": "T1",
+ "fields": {
+  "issue": "Greeting only (Jai Hind sahab), no trip update, location, or document"
+ },
+ "action_type": "record_evidence",
+ "amount_inr": null,
+ "confidence": 0.6,
+ "draft_text": ""
+}

@@ -1,0 +1,33 @@
+{
+ "entities": [
+  {
+   "text": "Sir",
+   "label": "person",
+   "score": 0.8935546875,
+   "start": 46,
+   "end": 49,
+   "bbox": null
+  },
+  {
+   "text": "Mali",
+   "label": "person",
+   "score": 0.794921875,
+   "start": 51,
+   "end": 55,
+   "bbox": null
+  },
+  {
+   "text": "tulle",
+   "label": "goods",
+   "score": 0.53125,
+   "start": 84,
+   "end": 89,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

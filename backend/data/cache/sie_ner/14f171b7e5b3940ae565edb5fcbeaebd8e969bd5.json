@@ -1,0 +1,33 @@
+{
+ "entities": [
+  {
+   "text": "Ganesh",
+   "label": "person",
+   "score": 0.912109375,
+   "start": 126,
+   "end": 132,
+   "bbox": null
+  },
+  {
+   "text": "Dhule",
+   "label": "city",
+   "score": 0.810546875,
+   "start": 156,
+   "end": 161,
+   "bbox": null
+  },
+  {
+   "text": "carpenter",
+   "label": "person",
+   "score": 0.76318359375,
+   "start": 203,
+   "end": 212,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

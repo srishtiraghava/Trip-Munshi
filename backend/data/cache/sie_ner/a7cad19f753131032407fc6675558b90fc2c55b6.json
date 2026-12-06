@@ -1,0 +1,33 @@
+{
+ "entities": [
+  {
+   "text": "Brake failure",
+   "label": "vehicle problem",
+   "score": 0.85498046875,
+   "start": 0,
+   "end": 13,
+   "bbox": null
+  },
+  {
+   "text": "Dhule",
+   "label": "city",
+   "score": 0.93359375,
+   "start": 19,
+   "end": 24,
+   "bbox": null
+  },
+  {
+   "text": "mechanic",
+   "label": "person",
+   "score": 0.640625,
+   "start": 26,
+   "end": 34,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

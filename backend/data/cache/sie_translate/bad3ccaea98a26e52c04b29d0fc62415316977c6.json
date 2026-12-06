@@ -1,0 +1,15 @@
+{
+ "model": "google/madlad400-3b-mt",
+ "text": "The crew is not allowed to leave the ship, and the ship is not allowed to leave the ship.",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 26,
+  "completion_tokens": 22,
+  "total_tokens": 48,
+  "credits_charged": 14,
+  "rate_book_version": "2026-12-03-production-bootstrap-v70",
+  "credits_charged_decimal": "14.000000"
+ },
+ "attempt_id": "3ede1329b90e47e18a67dba807e55b3e",
+ "ttft_ms": 355.0947090000136
+}

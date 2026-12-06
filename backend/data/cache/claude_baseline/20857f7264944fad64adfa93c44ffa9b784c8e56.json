@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": "T1",
+ "fields": {
+  "location": "Malegaon",
+  "truck_no": "MH15GH4521",
+  "issue": "Sequence mismatch: T1 already reported past Dhule (S092, 18:12) and Shirpur (S096, 19:23), but this message places it at Malegaon, which comes before Dhule on the route. Sender +919811100001 is not the registered driver number for T1 (D-RAMESH, +919000000031)."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.4,
+ "draft_text": "Raju bhai, MH15GH4521 (T1, driver Ramesh Yadav) ka message aaya hai ki gaadi Malegaon cross kar gayi, lekin pichle messages mein Dhule (6:12 PM) aur Shirpur (7:23 PM) cross hone ki report hai. Message +919811100001 se aaya hai, jo Ramesh ka registered number nahi hai. Kripya verify karein ki yeh sahi hai ya nahi, aur Ramesh se seedha confirm karwayein."
+}

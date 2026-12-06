@@ -1,0 +1,15 @@
+{
+ "model": "google/madlad400-3b-mt",
+ "text": "Dear Sir Akal, yesterday’s train had 300 kg less cargo, less than we had on our shore.",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 40,
+  "completion_tokens": 28,
+  "total_tokens": 68,
+  "credits_charged": 18,
+  "rate_book_version": "2026-12-03-production-bootstrap-v70",
+  "credits_charged_decimal": "18.000000"
+ },
+ "attempt_id": "68a6a9ee344849379751a15061986538",
+ "ttft_ms": 444.05727900002034
+}

@@ -1,0 +1,13 @@
+{
+ "language": "hinglish",
+ "msg_type": "breakdown_delay",
+ "trip_id": "T6",
+ "fields": {
+  "location": "Lonavala",
+  "issue": "puncture, tyre being changed"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.6,
+ "draft_text": "Raju ji, D-BALU (MH12RS6677, T6 Pune-Bhiwandi) ka message: Lonavala ke paas puncture, tyre badal rahe hain (2026-12-07 02:12). Trip record mein T6 'arrived at Bhiwandi gate 3' 4 Dec 08:00 par status 'at_unloading' hai, aur driver ke 6-7 Dec ke messages Panvel/Lonavala ke raste ke hain. Record aur driver ki location match nahi kar rahi. Kripya confirm karein ki truck abhi kahan hai aur Bhiwandi Warehousing ko delay ka notice bhejna hai ya nahi. Tab tak koi message consignee ko nahi bheja gaya hai."
+}

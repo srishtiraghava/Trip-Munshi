@@ -1,0 +1,20 @@
+{
+ "language": "pa",
+ "msg_type": "shortage_claim",
+ "trip_id": "T3",
+ "fields": {
+  "location": "Mahajan Cold Storage, Jalgaon",
+  "truck_no": "MH15JK9034",
+  "net_weight_kg": null,
+  "gross_weight_kg": null,
+  "tare_weight_kg": null,
+  "slip_no": null,
+  "amount_inr": null,
+  "shortage_kg": 300,
+  "issue": "Consignee claims 300 kg short on 'yesterday's' truck. Their earlier message S063 said 200 kg, so the figure is inconsistent. No loaded_net_kg or loading weighbridge slip is on record for T3, so the shortage cannot be checked against our slip or the 0.5% tolerance in K-MAHA. Trip also shows in_transit with no arrival or unloading event. Possible mix-up with other Mahajan/Nashik trips was not confirmed."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.6,
+ "draft_text": "ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਜੀ। ਤੁਹਾਡਾ ਸੁਨੇਹਾ ਮਿਲ ਗਿਆ ਹੈ। ਪਹਿਲਾਂ ਦੇ ਸੁਨੇਹੇ ਵਿੱਚ 200 ਕਿੱਲੋ ਲਿਖਿਆ ਸੀ ਅਤੇ ਹੁਣ 300 ਕਿੱਲੋ ਲਿਖਿਆ ਹੈ, ਕਿਰਪਾ ਕਰਕੇ ਸਹੀ ਅੰਕੜਾ ਦੱਸੋ। ਅਸੀਂ ਆਪਣੀ ਲੋਡਿੰਗ ਦੀ ਵੇਅਬ੍ਰਿਜ ਪਰਚੀ ਦੀ ਜਾਂਚ ਕਰ ਰਹੇ ਹਾਂ। ਕਿਰਪਾ ਕਰਕੇ ਆਪਣੇ ਕੰਡੇ ਦੀ ਪਰਚੀ ਦਾ ਨੰਬਰ ਅਤੇ ਨੈੱਟ ਵਜ਼ਨ ਭੇਜੋ। ਜਾਂਚ ਪੂਰੀ ਹੋਣ ਤੱਕ ਕਟੌਤੀ ਬਾਰੇ ਕੋਈ ਫੈਸਲਾ ਨਾ ਲਿਆ ਜਾਵੇ, ਇਹ ਸਾਡੀ ਬੇਨਤੀ ਹੈ। ਧੰਨਵਾਦ।"
+}

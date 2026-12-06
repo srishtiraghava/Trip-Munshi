@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "breakdown_delay",
+ "trip_id": "T1",
+ "fields": {
+  "location": "Malegaon (per driver, unverified)",
+  "truck_no": "MH15GH4521",
+  "issue": "brake failure; mechanic called"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.5,
+ "draft_text": "रमेश भाई, आपका मैसेज मिल गया। कृपया बताइए: अभी ट्रक की exact location क्या है (लोकेशन भेजें), brake की problem क्या है, मिस्त्री पहुंचा या नहीं, और अनुमानित कितने घंटे की देरी होगी? साथ में एक फोटो भी भेजें। मैं मालिक साहब (राजू जी) को भी बता रहा हूँ।"
+}

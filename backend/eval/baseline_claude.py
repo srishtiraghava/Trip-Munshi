@@ -13,13 +13,13 @@ from pathlib import Path
 
 from munshi.core import config
 from munshi import fixtures
-from munshi.adapters import llm
+from munshi.adapters import cache, llm
 from munshi.core.schemas import ActionType, MsgType  # noqa: F401  (keeps enums in sync)
 
 SCHEMA = {
     "type": "object",
     "properties": {
-        "language": {"type": "string", "enum": ["hi", "mr", "hinglish", "en", "unknown"]},
+        "language": {"type": "string", "enum": ["hi", "pa", "hinglish", "en", "unknown"]},
         "msg_type": {"type": "string", "enum": ["status_update", "breakdown_delay", "arrival_unloading",
                                                  "weighbridge_slip", "expense_receipt", "shortage_claim",
                                                  "payment_query", "other"]},
@@ -51,7 +51,7 @@ def run(labels: list[dict]) -> tuple[dict, dict]:
     msgs = json.loads((config.SEED / "messages.json").read_text(encoding="utf-8"))
     history: list[str] = []  # earlier messages, so it can "remember" slips like our DB does
     preds, t0 = {}, time.perf_counter()
-    llm.USAGE.clear()
+    llm.USAGE.clear(); llm.EST.clear(); cache.COUNTS.clear(); cache.SECONDS["total"] = 0.0
     for m in msgs:
         stub = fixtures.for_message(m["id"])
         content = m.get("text") or ""
@@ -60,9 +60,12 @@ def run(labels: list[dict]) -> tuple[dict, dict]:
         if stub.get("ocr"):
             content += f"\n[photo text] {stub['ocr']}"
         user = (f"WORLD:\n{json.dumps(world, ensure_ascii=False)}\n\nEARLIER MESSAGES TODAY:\n" +
-                "\n".join(history[-30:]) +
+                "\n".join(history[-15:]) +
                 f"\n\nNEW MESSAGE {m['id']} from {m['sender_phone']} at {m['received_at']}:\n{content}")
-        out = llm.complete_json(SYSTEM, user, SCHEMA, op="baseline", effort="medium") or {}
+        try:
+            out = llm.complete_json(SYSTEM, user, SCHEMA, op="baseline", effort="medium") or {}
+        except Exception as e:  # a failed call counts as a miss, not a crash
+            out = {"_error": str(e)[:80]}
         history.append(f"{m['id']} {m['sender_phone']} {m['received_at']}: {content[:300]}")
         preds[m["id"]] = {
             "language": out.get("language"), "msg_type": out.get("msg_type"), "trip_id": out.get("trip_id"),
@@ -71,7 +74,10 @@ def run(labels: list[dict]) -> tuple[dict, dict]:
                        "confidence": out.get("confidence"), "status": "pending_approval",
                        "gate_reasons": ["low confidence"] if (out.get("confidence") or 0) < config.CONFIDENCE_THRESHOLD else []},
         }
-    meta = {"wall_s": round(time.perf_counter() - t0, 1), "sie_calls": 0, "llm_calls": len(llm.USAGE),
-            "llm_in_tokens": sum(u["input_tokens"] for u in llm.USAGE),
-            "llm_out_tokens": sum(u["output_tokens"] for u in llm.USAGE)}
+    from eval import costs
+    n = max(1, len(msgs))
+    usd = costs.claude_cost(llm.EST)
+    meta = {"wall_s": round(time.perf_counter() - t0, 1), "sie_calls": 0, "llm_calls": len(llm.EST),
+            "usd_per_100": round(usd / n * 100, 4), "inr_per_100": round(usd / n * 100 * costs.USD_INR, 2),
+            "s_per_msg": round(cache.SECONDS["total"] / n, 2), "call_counts": dict(cache.COUNTS)}
     return preds, meta

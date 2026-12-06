@@ -1,0 +1,15 @@
+{
+ "language": "pa",
+ "msg_type": "shortage_claim",
+ "trip_id": "T3",
+ "fields": {
+  "location": "Jalgaon",
+  "truck_no": "MH15JK9034",
+  "shortage_kg": 200,
+  "issue": "Consignee reports 200 kg short on yesterday's truck (S063, S065 say 200 kg; S064 says 300 kg). Our loaded_net_kg for T3 is null, so no weighbridge slip is on file to compare against. Tolerance for K-MAHA is 0.5%."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.6,
+ "draft_text": "ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਜੀ, ਤੁਹਾਡੀ ਗੱਲ ਨੋਟ ਕਰ ਲਈ ਗਈ ਹੈ। ਅਸੀਂ ਆਪਣੇ ਕੰਡੇ ਦੀ ਪਰਚੀ ਚੈੱਕ ਕਰ ਰਹੇ ਹਾਂ ਅਤੇ ਜਲਦੀ ਜਵਾਬ ਦੇਵਾਂਗੇ। ਕਿਰਪਾ ਕਰਕੇ ਆਪਣੇ ਕੰਡੇ ਦੀ ਪਰਚੀ ਦੀ ਫੋਟੋ ਭੇਜੋ ਅਤੇ ਦੱਸੋ ਕਿ ਕਿੰਨਾ ਮਾਲ ਘੱਟ ਆਇਆ (200 ਜਾਂ 300 ਕਿੱਲੋ)।"
+}

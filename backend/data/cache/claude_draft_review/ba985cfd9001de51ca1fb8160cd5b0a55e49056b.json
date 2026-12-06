@@ -1,0 +1,7 @@
+{
+ "back_translation": "Namaste Sharma Traders ji, regarding the 200 kg shortage in vehicle MH15EF2210: At the time of loading, the government weighbridge slip (slip no. 4471) records a net weight of 24850 kg, and the slip is attached. Kindly re-check your weighbridge once, and we would be grateful if you do not make any deduction until then. - Shree Sai Roadlines, Nashik",
+ "fluency": 4,
+ "politeness": 4,
+ "faithfulness": 5,
+ "issues": "1) Stacked courtesy phrasing: 'कृपया ... कृपा करें' repeats the request marker, which reads stiff and slightly formal for WhatsApp. 2) 'सरकारी कांटा' is rendered as 'government weighbridge'; the source does not name which authority operates it, so the sender should state that clearly if the recipient might doubt it. 3) 'अपने कांटे' is ambiguous to a reader: it reads as the recipient's weighbridge, but the message does not say where the recipient's weighing happened. Otherwise no invented facts and no dropped information: vehicle number, shortage amount, slip number, net weight, attachment, and the request to hold the deduction are all present."
+}

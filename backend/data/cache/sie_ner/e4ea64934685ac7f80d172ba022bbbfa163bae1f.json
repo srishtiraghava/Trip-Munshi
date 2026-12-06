@@ -1,0 +1,25 @@
+{
+ "entities": [
+  {
+   "text": "Sir",
+   "label": "person",
+   "score": 0.87646484375,
+   "start": 44,
+   "end": 47,
+   "bbox": null
+  },
+  {
+   "text": "Ahmedabad",
+   "label": "city",
+   "score": 0.84912109375,
+   "start": 64,
+   "end": 73,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

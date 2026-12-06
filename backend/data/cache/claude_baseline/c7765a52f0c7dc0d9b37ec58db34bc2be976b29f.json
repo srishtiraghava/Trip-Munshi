@@ -1,0 +1,14 @@
+{
+ "language": "en",
+ "msg_type": "status_update",
+ "trip_id": "T5",
+ "fields": {
+  "location": "Jalna",
+  "truck_no": "MH12PQ3345",
+  "issue": "Left Jalna 12:43 with about 450 km to Nagpur against 12:00 ETA; likely beyond the 6h late grace (K-DECCAN)"
+ },
+ "action_type": "record_evidence",
+ "amount_inr": null,
+ "confidence": 0.9,
+ "draft_text": ""
+}

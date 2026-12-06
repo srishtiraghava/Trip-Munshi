@@ -1,0 +1,20 @@
+{
+ "language": "hi",
+ "msg_type": "status_update",
+ "trip_id": "T4",
+ "fields": {
+  "location": "Malegaon",
+  "truck_no": null,
+  "net_weight_kg": null,
+  "gross_weight_kg": null,
+  "tare_weight_kg": null,
+  "slip_no": null,
+  "amount_inr": null,
+  "shortage_kg": null,
+  "issue": "none reported; note T4 ETA 2026-12-04 20:00 has passed and trip still shows in_transit"
+ },
+ "action_type": "record_evidence",
+ "amount_inr": null,
+ "confidence": 0.93,
+ "draft_text": ""
+}

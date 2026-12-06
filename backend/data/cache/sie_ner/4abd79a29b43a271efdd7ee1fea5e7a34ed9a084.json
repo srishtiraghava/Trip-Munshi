@@ -1,0 +1,33 @@
+{
+ "entities": [
+  {
+   "text": "Lasalgaon",
+   "label": "location",
+   "score": 0.95166015625,
+   "start": 0,
+   "end": 9,
+   "bbox": null
+  },
+  {
+   "text": "Lasalgaon",
+   "label": "location",
+   "score": 0.9462890625,
+   "start": 53,
+   "end": 62,
+   "bbox": null
+  },
+  {
+   "text": "brother",
+   "label": "person",
+   "score": 0.85498046875,
+   "start": 64,
+   "end": 71,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

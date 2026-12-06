@@ -1,0 +1,13 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": null,
+ "fields": {
+  "issue": "Unknown sender asking repeatedly for truck location and ETA; no truck number given",
+  "truck_no": null
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.3,
+ "draft_text": "Namaste, aapka number hamare records mein nahi mila. Kripya apni gaadi ka number (jaise MH15XX1234) bhejiye, taaki hum turant status bata sakein."
+}

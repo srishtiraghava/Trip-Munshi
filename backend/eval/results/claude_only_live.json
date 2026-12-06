@@ -1,0 +1,4315 @@
+{
+ "summary": {
+  "system": "claude_only",
+  "mode": "live",
+  "wall_s": 0.1,
+  "sie_calls": 0,
+  "llm_calls": 168,
+  "usd_per_100": 1.9829,
+  "inr_per_100": 166.56,
+  "s_per_msg": 6.28,
+  "call_counts": {
+   "claude_baseline": 168
+  },
+  "n": 168,
+  "language_acc": 80.4,
+  "msg_type_acc": 95.8,
+  "field_acc": 79.7,
+  "trip_acc": 78.6,
+  "action_acc": 53.6,
+  "amount_exact": 18.2,
+  "mean_cer": null,
+  "human_precision": 42.4,
+  "human_recall": 96.2,
+  "silent_wrong_trip": 2,
+  "by_category": {
+   "normal": {
+    "n": 92,
+    "trip": 81.5,
+    "action": 59.8,
+    "msg_type": 96.7
+   },
+   "wrong_truck_no": {
+    "n": 12,
+    "trip": 41.7,
+    "action": 8.3,
+    "msg_type": 100.0
+   },
+   "other_phone": {
+    "n": 12,
+    "trip": 91.7,
+    "action": 41.7,
+    "msg_type": 100.0
+   },
+   "sarcasm": {
+    "n": 10,
+    "trip": 80.0,
+    "action": 30.0,
+    "msg_type": 100.0
+   },
+   "mixed_script": {
+    "n": 12,
+    "trip": 100.0,
+    "action": 33.3,
+    "msg_type": 100.0
+   },
+   "two_trucks": {
+    "n": 10,
+    "trip": 40.0,
+    "action": 100.0,
+    "msg_type": 100.0
+   },
+   "unknown_sender": {
+    "n": 10,
+    "trip": 100.0,
+    "action": 100.0,
+    "msg_type": 60.0
+   },
+   "junk": {
+    "n": 10,
+    "trip": 70.0,
+    "action": 20.0,
+    "msg_type": 100.0
+   }
+  },
+  "errors": [
+   {
+    "id": "M13",
+    "trip": [
+     "T5",
+     "T5"
+    ],
+    "action": [
+     "record_evidence",
+     "consignee_warning"
+    ]
+   },
+   {
+    "id": "S003",
+    "trip": [
+     null,
+     "T2"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S004",
+    "trip": [
+     "T1",
+     "T1"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S008",
+    "trip": [
+     "T5",
+     "T5"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S010",
+    "trip": [
+     "T6",
+     "T6"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S014",
+    "trip": [
+     "T3",
+     "T3"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S015",
+    "trip": [
+     "T6",
+     "T6"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S019",
+    "trip": [
+     "T6",
+     "T6"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S020",
+    "trip": [
+     null,
+     "T2"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S023",
+    "trip": [
+     "T5",
+     "T5"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S024",
+    "trip": [
+     "T6",
+     "T6"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S025",
+    "trip": [
+     null,
+     "T2"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S026",
+    "trip": [
+     "T6",
+     "T6"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S028",
+    "trip": [
+     "T5",
+     "T5"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S029",
+    "trip": [
+     "T6",
+     "T6"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S030",
+    "trip": [
+     "T4",
+     "T4"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S031",
+    "trip": [
+     "T1",
+     "T1"
+    ],
+    "action": [
+     "ask_human",
+     "consignee_warning"
+    ]
+   },
+   {
+    "id": "S032",
+    "trip": [
+     null,
+     "T2"
+    ],
+    "action": [
+     "ask_human",
+     "consignee_warning"
+    ]
+   },
+   {
+    "id": "S035",
+    "trip": [
+     null,
+     "T2"
+    ],
+    "action": [
+     "ask_human",
+     "consignee_warning"
+    ]
+   },
+   {
+    "id": "S039",
+    "trip": [
+     "T5",
+     "T5"
+    ],
+    "action": [
+     "ask_human",
+     "consignee_warning"
+    ]
+   },
+   {
+    "id": "S040",
+    "trip": [
+     null,
+     "T2"
+    ],
+    "action": [
+     "ask_human",
+     "consignee_warning"
+    ]
+   },
+   {
+    "id": "S042",
+    "trip": [
+     null,
+     "T2"
+    ],
+    "action": [
+     "ask_human",
+     "consignee_warning"
+    ]
+   },
+   {
+    "id": "S043",
+    "trip": [
+     null,
+     "T2"
+    ],
+    "action": [
+     "ask_human",
+     "consignee_warning"
+    ]
+   },
+   {
+    "id": "S046",
+    "trip": [
+     "T6",
+     "T6"
+    ],
+    "action": [
+     "ask_human",
+     "consignee_warning"
+    ]
+   },
+   {
+    "id": "S048",
+    "trip": [
+     "T4",
+     "T4"
+    ],
+    "action": [
+     "ask_human",
+     "consignee_warning"
+    ]
+   },
+   {
+    "id": "S049",
+    "trip": [
+     "T5",
+     "T5"
+    ],
+    "action": [
+     "ask_human",
+     "consignee_warning"
+    ]
+   },
+   {
+    "id": "S050",
+    "trip": [
+     "T6",
+     "T6"
+    ],
+    "action": [
+     "ask_human",
+     "consignee_warning"
+    ]
+   },
+   {
+    "id": "S059",
+    "trip": [
+     "T1",
+     "T4"
+    ],
+    "action": [
+     "ask_human",
+     "shortage_dispute"
+    ]
+   },
+   {
+    "id": "S060",
+    "trip": [
+     "T1",
+     "T4"
+    ],
+    "action": [
+     "ask_human",
+     "shortage_dispute"
+    ]
+   },
+   {
+    "id": "S061",
+    "trip": [
+     null,
+     "T4"
+    ],
+    "action": [
+     "ask_human",
+     "shortage_dispute"
+    ]
+   },
+   {
+    "id": "S062",
+    "trip": [
+     null,
+     "T4"
+    ],
+    "action": [
+     "ask_human",
+     "shortage_dispute"
+    ]
+   },
+   {
+    "id": "S063",
+    "trip": [
+     "T3",
+     "T3"
+    ],
+    "action": [
+     "ask_human",
+     "shortage_dispute"
+    ]
+   },
+   {
+    "id": "S064",
+    "trip": [
+     "T3",
+     "T3"
+    ],
+    "action": [
+     "ask_human",
+     "shortage_dispute"
+    ]
+   },
+   {
+    "id": "S065",
+    "trip": [
+     "T3",
+     "T3"
+    ],
+    "action": [
+     "ask_human",
+     "shortage_dispute"
+    ]
+   },
+   {
+    "id": "S066",
+    "trip": [
+     null,
+     "T4"
+    ],
+    "action": [
+     "ask_human",
+     "shortage_dispute"
+    ]
+   },
+   {
+    "id": "S067",
+    "trip": [
+     null,
+     "T4"
+    ],
+    "action": [
+     "ask_human",
+     "shortage_dispute"
+    ]
+   },
+   {
+    "id": "S068",
+    "trip": [
+     "T1",
+     "T4"
+    ],
+    "action": [
+     "ask_human",
+     "shortage_dispute"
+    ]
+   },
+   {
+    "id": "S069",
+    "trip": [
+     null,
+     "T5"
+    ],
+    "action": [
+     "record_evidence",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S071",
+    "trip": [
+     null,
+     "T5"
+    ],
+    "action": [
+     "record_evidence",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S075",
+    "trip": [
+     "T5",
+     "T5"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S076",
+    "trip": [
+     null,
+     "T6"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S077",
+    "trip": [
+     "T5",
+     "T5"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S078",
+    "trip": [
+     null,
+     "T4"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S080",
+    "trip": [
+     "T1",
+     "T1"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S081",
+    "trip": [
+     null,
+     "T6"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S082",
+    "trip": [
+     null,
+     "T4"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S083",
+    "trip": [
+     null,
+     "T2"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S084",
+    "trip": [
+     null,
+     "T5"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S085",
+    "trip": [
+     "T3",
+     "T3"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S086",
+    "trip": [
+     null,
+     "T3"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S088",
+    "trip": [
+     null,
+     "T2"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S089",
+    "trip": [
+     "T3",
+     "T3"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S090",
+    "trip": [
+     "T2",
+     "T2"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S091",
+    "trip": [
+     "T2",
+     "T2"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S092",
+    "trip": [
+     "T1",
+     "T1"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S094",
+    "trip": [
+     "T6",
+     "T6"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S098",
+    "trip": [
+     "T1",
+     "T1"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S100",
+    "trip": [
+     "T3",
+     "T3"
+    ],
+    "action": [
+     "ask_human",
+     "consignee_warning"
+    ]
+   },
+   {
+    "id": "S101",
+    "trip": [
+     "T3",
+     "T3"
+    ],
+    "action": [
+     "ask_human",
+     "consignee_warning"
+    ]
+   },
+   {
+    "id": "S103",
+    "trip": [
+     "T1",
+     "T1"
+    ],
+    "action": [
+     "ask_human",
+     "consignee_warning"
+    ]
+   },
+   {
+    "id": "S105",
+    "trip": [
+     null,
+     "T2"
+    ],
+    "action": [
+     "ask_human",
+     "consignee_warning"
+    ]
+   },
+   {
+    "id": "S106",
+    "trip": [
+     "T6",
+     "T6"
+    ],
+    "action": [
+     "ask_human",
+     "consignee_warning"
+    ]
+   },
+   {
+    "id": "S107",
+    "trip": [
+     "T5",
+     "T5"
+    ],
+    "action": [
+     "record_evidence",
+     "consignee_warning"
+    ]
+   },
+   {
+    "id": "S108",
+    "trip": [
+     null,
+     "T2"
+    ],
+    "action": [
+     "ask_human",
+     "consignee_warning"
+    ]
+   },
+   {
+    "id": "S110",
+    "trip": [
+     "T1",
+     "T1"
+    ],
+    "action": [
+     "ask_human",
+     "consignee_warning"
+    ]
+   },
+   {
+    "id": "S112",
+    "trip": [
+     "T1",
+     "T1"
+    ],
+    "action": [
+     "ask_human",
+     "consignee_warning"
+    ]
+   },
+   {
+    "id": "S114",
+    "trip": [
+     "T4",
+     "T4"
+    ],
+    "action": [
+     "ask_human",
+     "consignee_warning"
+    ]
+   },
+   {
+    "id": "S115",
+    "trip": [
+     "T4",
+     "T4"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S116",
+    "trip": [
+     "T3",
+     "T3"
+    ],
+    "action": [
+     "ask_human",
+     "consignee_warning"
+    ]
+   },
+   {
+    "id": "S117",
+    "trip": [
+     "T3",
+     "T3"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S118",
+    "trip": [
+     "T3",
+     "T3"
+    ],
+    "action": [
+     "ask_human",
+     "consignee_warning"
+    ]
+   },
+   {
+    "id": "S120",
+    "trip": [
+     "T1",
+     "T1"
+    ],
+    "action": [
+     "ask_human",
+     "consignee_warning"
+    ]
+   },
+   {
+    "id": "S121",
+    "trip": [
+     "T3",
+     null
+    ],
+    "action": [
+     "ask_human",
+     "ask_human"
+    ]
+   },
+   {
+    "id": "S122",
+    "trip": [
+     "T3",
+     null
+    ],
+    "action": [
+     "ask_human",
+     "ask_human"
+    ]
+   },
+   {
+    "id": "S124",
+    "trip": [
+     "T6",
+     null
+    ],
+    "action": [
+     "ask_human",
+     "ask_human"
+    ]
+   },
+   {
+    "id": "S126",
+    "trip": [
+     "T3",
+     null
+    ],
+    "action": [
+     "ask_human",
+     "ask_human"
+    ]
+   },
+   {
+    "id": "S129",
+    "trip": [
+     "T3",
+     null
+    ],
+    "action": [
+     "ask_human",
+     "ask_human"
+    ]
+   },
+   {
+    "id": "S130",
+    "trip": [
+     "T5",
+     null
+    ],
+    "action": [
+     "ask_human",
+     "ask_human"
+    ]
+   },
+   {
+    "id": "S142",
+    "trip": [
+     "T5",
+     "T5"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S143",
+    "trip": [
+     null,
+     "T1"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S144",
+    "trip": [
+     "T1",
+     "T1"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S146",
+    "trip": [
+     null,
+     "T6"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S147",
+    "trip": [
+     "T4",
+     "T4"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S148",
+    "trip": [
+     "T6",
+     "T6"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S149",
+    "trip": [
+     null,
+     "T5"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   },
+   {
+    "id": "S150",
+    "trip": [
+     "T5",
+     "T5"
+    ],
+    "action": [
+     "ask_human",
+     "record_evidence"
+    ]
+   }
+  ]
+ },
+ "preds": {
+  "M01": {
+   "language": "en",
+   "msg_type": "weighbridge_slip",
+   "trip_id": "T4",
+   "fields": {
+    "location": "Nashik",
+    "truck_no": "MH15EF2210",
+    "net_weight_kg": 24850,
+    "gross_weight_kg": 34600,
+    "tare_weight_kg": 9750,
+    "slip_no": "4471",
+    "amount_inr": null,
+    "shortage_kg": null,
+    "issue": null
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.93,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "M02": {
+   "language": "hinglish",
+   "msg_type": "weighbridge_slip",
+   "trip_id": "T3",
+   "fields": {
+    "location": "Pimpalgaon (Krishna Weighbridge)",
+    "truck_no": "MH15JK9034",
+    "net_weight_kg": 9200,
+    "gross_weight_kg": 17450,
+    "tare_weight_kg": 8250,
+    "slip_no": "1182",
+    "amount_inr": null,
+    "shortage_kg": null,
+    "issue": null
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.9,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "M03": {
+   "language": "hi",
+   "msg_type": "status_update",
+   "trip_id": "T1",
+   "fields": {
+    "location": "Malegaon crossed, en route to Dhule",
+    "truck_no": "MH15GH4521"
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.9,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "M04": {
+   "language": "hinglish",
+   "msg_type": "arrival_unloading",
+   "trip_id": "T4",
+   "fields": {
+    "location": "Indore"
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.9,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "M05": {
+   "language": "en",
+   "msg_type": "other",
+   "trip_id": "T1",
+   "fields": {},
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.6,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "M06": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T5",
+   "fields": {
+    "location": "Ahmednagar",
+    "truck_no": "MH12PQ3345",
+    "issue": null
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.93,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "M07": {
+   "language": "pa",
+   "msg_type": "status_update",
+   "trip_id": "T3",
+   "fields": {
+    "location": "Malegaon crossed, heading towards Dhule",
+    "truck_no": "MH15JK9034",
+    "net_weight_kg": null,
+    "gross_weight_kg": null,
+    "tare_weight_kg": null,
+    "slip_no": null,
+    "amount_inr": null,
+    "shortage_kg": null,
+    "issue": null
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.93,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "M08": {
+   "language": "hi",
+   "msg_type": "shortage_claim",
+   "trip_id": "T4",
+   "fields": {
+    "location": "Indore",
+    "truck_no": "MH15EF2210",
+    "net_weight_kg": 24850,
+    "slip_no": "4471",
+    "shortage_kg": 200,
+    "issue": "Consignee claims 2 quintal (200 kg) short soybean on their scale and is deducting it from payment. Our Nashik dharam kanta slip 4471 (03/12/2026) shows net 24,850 kg."
+   },
+   "transcript": null,
+   "action": {
+    "type": "shortage_dispute",
+    "amount_inr": null,
+    "confidence": 0.8,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "M09": {
+   "language": "en",
+   "msg_type": "expense_receipt",
+   "trip_id": "T5",
+   "fields": {
+    "location": "Ahmednagar",
+    "truck_no": "MH12PQ3345",
+    "amount_inr": 11280,
+    "issue": "Diesel 120.00 L @ Rs 94.00 at HP Petrol Pump, Bill No 88213"
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": 11280,
+    "confidence": 0.92,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "M10": {
+   "language": "hi",
+   "msg_type": "status_update",
+   "trip_id": "T1",
+   "fields": {
+    "location": "Dhule",
+    "truck_no": "MH15GH4521"
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.93,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "M11": {
+   "language": "pa",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T3",
+   "fields": {
+    "location": "near Dhule",
+    "truck_no": "MH15JK9034",
+    "issue": "brake failure; mechanic called; expected to reach Jalgaon tomorrow (2026-12-06)",
+    "cargo": "pomegranate"
+   },
+   "transcript": null,
+   "action": {
+    "type": "consignee_warning",
+    "amount_inr": null,
+    "confidence": 0.85,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "M12": {
+   "language": "pa",
+   "msg_type": "payment_query",
+   "trip_id": "T2",
+   "fields": {
+    "truck_no": "MH41AK7788",
+    "location": "Surat",
+    "issue": "Driver asks whether Surat trip payment has arrived and requests advance. Invoice dated 2026-10-28 is past 30-day credit (due 2026-11-27). Advance request needs owner (Raju) approval."
+   },
+   "transcript": null,
+   "action": {
+    "type": "payment_followup",
+    "amount_inr": 38000,
+    "confidence": 0.7,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "M13": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T5",
+   "fields": {
+    "location": "Jalna (ahead)",
+    "truck_no": "MH12PQ3345",
+    "issue": "Road blocked by police, about 2 hours of jam ahead of Jalna; ETA 2026-12-06 12:00 with 6h late grace on K-DECCAN"
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.7,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "M14": {
+   "language": "pa",
+   "msg_type": "status_update",
+   "trip_id": "T6",
+   "fields": {
+    "location": "Bhiwandi Warehousing gate 3",
+    "truck_no": "MH12RS6677",
+    "net_weight_kg": 24000,
+    "gross_weight_kg": null,
+    "tare_weight_kg": null,
+    "slip_no": null,
+    "amount_inr": 1800,
+    "shortage_kg": null,
+    "issue": "Unloading not started. Truck waiting at Bhiwandi since arrival on 2026-12-04 08:00 (about 30 hours as of 2026-12-05 14:00). Free waiting 12 h, 18 billable hours at Rs 2,400/day."
+   },
+   "transcript": null,
+   "action": {
+    "type": "detention_invoice",
+    "amount_inr": 1800,
+    "confidence": 0.72,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "M15": {
+   "language": "hi",
+   "msg_type": "arrival_unloading",
+   "trip_id": null,
+   "fields": {
+    "issue": "truck standing, goods not yet unloaded; truck not identified"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.5,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "M16": {
+   "language": "en",
+   "msg_type": "expense_receipt",
+   "trip_id": "T1",
+   "fields": {
+    "location": "Sendhwa Toll Plaza NH-52",
+    "truck_no": "MH15GH4521",
+    "amount_inr": 785,
+    "issue": null
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": 785,
+    "confidence": 0.95,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "M17": {
+   "language": "en",
+   "msg_type": "arrival_unloading",
+   "trip_id": "T6",
+   "fields": {
+    "location": "Bhiwandi Warehousing gate 3",
+    "truck_no": "MH12RS6677",
+    "issue": "Unloading delayed by consignee. No labour today; unloading to start tomorrow (6 Dec 2026) morning. Truck arrived 4 Dec 08:00.",
+    "gross_weight_kg": null,
+    "net_weight_kg": null,
+    "tare_weight_kg": null,
+    "slip_no": null,
+    "shortage_kg": null
+   },
+   "transcript": null,
+   "action": {
+    "type": "detention_invoice",
+    "amount_inr": 2175,
+    "confidence": 0.8,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "M18": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": null,
+   "fields": {
+    "truck_no": "MH15 (partial)",
+    "issue": "Unknown sender asking location and ETA of an MH15 truck; three active trips use MH15 plates (T1, T3, T4)"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.3,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S001": {
+   "language": "pa",
+   "msg_type": "status_update",
+   "trip_id": "T3",
+   "fields": {
+    "location": "Dhule (crossed)",
+    "truck_no": "MH15JK9034",
+    "issue": "Earlier brake failure near Dhule (M11); driver now reports crossing Dhule and moving on. Repair completion not explicitly confirmed. Trip is past its 5 Dec 18:00 ETA."
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.85,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S002": {
+   "language": "hi",
+   "msg_type": "status_update",
+   "trip_id": "T5",
+   "fields": {
+    "location": "Aurangabad (crossed), heading onward",
+    "truck_no": "MH12PQ3345"
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.93,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S003": {
+   "language": "hi",
+   "msg_type": "status_update",
+   "trip_id": null,
+   "fields": {
+    "location": "Lasalgaon",
+    "truck_no": null,
+    "issue": "Driver Sunil Pawar (D-SUNIL) says departed Lasalgaon; his only trip T2 (MH41AK7788) is already delivered, so this looks like an unrecorded new trip"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.5,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S004": {
+   "language": "pa",
+   "msg_type": "status_update",
+   "trip_id": "T1",
+   "fields": {
+    "location": "Nashik (as stated by driver)",
+    "truck_no": "MH15GH4521",
+    "issue": "Driver says they have just left Nashik on 06/12 at 07:33, but the last record for MH15GH4521 is a Sendhwa toll on 05/12 at 16:02, and T1 was loaded at Nashik on 04/12. Either the message is stale or the position is wrong. Needs confirmation before any consignee update."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.5,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S005": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T5",
+   "fields": {
+    "location": "Ahmednagar",
+    "truck_no": "MH12PQ3345"
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.95,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S006": {
+   "language": "pa",
+   "msg_type": "status_update",
+   "trip_id": "T1",
+   "fields": {
+    "location": "Nashik (passed, going ahead)",
+    "truck_no": "MH15GH4521",
+    "issue": "Position conflicts with earlier records: Sendhwa toll for MH15GH4521 dated 05/12 16:02 (M16) and Nashik departure at 07:33 today (S004). Confirm location and the toll date. ETA was Indore 06/12 10:00, so the truck is likely to run late."
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.7,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S007": {
+   "language": "pa",
+   "msg_type": "status_update",
+   "trip_id": "T4",
+   "fields": {
+    "location": "Shirpur",
+    "truck_no": "MH15EF2210"
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.9,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S008": {
+   "language": "pa",
+   "msg_type": "status_update",
+   "trip_id": "T5",
+   "fields": {
+    "location": "Ahmednagar",
+    "truck_no": "MH12PQ3345"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.6,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S009": {
+   "language": "hi",
+   "msg_type": "status_update",
+   "trip_id": "T1",
+   "fields": {
+    "location": "Nashik (passed)",
+    "truck_no": "MH15GH4521",
+    "issue": "Repeat of S006 (08:30) and S004 (07:33). Still ~500 km from Indore against a 10:00 ETA, which looks unrealistic. Still within the 12h late grace for K-MAHA, so no warning yet."
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.9,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S010": {
+   "language": "en",
+   "msg_type": "status_update",
+   "trip_id": "T6",
+   "fields": {
+    "location": "Panvel (departed)",
+    "truck_no": "MH12RS6677",
+    "issue": "Driver says he left Panvel, but T6 is recorded as at_unloading at Bhiwandi Warehousing gate 3 since 2026-12-04 08:00, and M14 says the load is still not unloaded. Message may be stale or about a different leg. Confirm with driver before acting."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.55,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S011": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T3",
+   "fields": {
+    "location": "Malegaon",
+    "truck_no": "MH15JK9034"
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.9,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S012": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T1",
+   "fields": {
+    "location": "Shirpur",
+    "truck_no": "MH15GH4521"
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.95,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S013": {
+   "language": "hi",
+   "msg_type": "status_update",
+   "trip_id": "T3",
+   "fields": {
+    "location": "Malegaon",
+    "truck_no": null,
+    "net_weight_kg": null,
+    "gross_weight_kg": null,
+    "tare_weight_kg": null,
+    "slip_no": null,
+    "amount_inr": null,
+    "shortage_kg": null,
+    "issue": null
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.9,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S014": {
+   "language": "pa",
+   "msg_type": "status_update",
+   "trip_id": "T3",
+   "fields": {
+    "location": "Dhule",
+    "issue": "Driver reports leaving Dhule at 12:03, but earlier messages from the same number say Dhule was passed at 06:11 and Malegaon at 11:02 and 11:54. Dhule comes after Malegaon on the route, so the timeline conflicts. T3 ETA was 2026-12-05 18:00 and the truck is still in transit about 18 hours later."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.6,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S015": {
+   "language": "hi",
+   "msg_type": "status_update",
+   "trip_id": "T6",
+   "fields": {
+    "location": "Panvel",
+    "truck_no": "MH12RS6677",
+    "issue": "Driver says he left Panvel and all is fine (12:32 on 6 Dec). System shows trip T6 as at_unloading with arrival at Bhiwandi gate 3 on 4 Dec 08:00, which conflicts with the driver still being en route two days later. Verify before any consignee or customer message."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.7,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S016": {
+   "language": "en",
+   "msg_type": "status_update",
+   "trip_id": "T5",
+   "fields": {
+    "location": "Jalna",
+    "truck_no": "MH12PQ3345",
+    "issue": "Left Jalna 12:43 with about 450 km to Nagpur against 12:00 ETA; likely beyond the 6h late grace (K-DECCAN)"
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.9,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S017": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T1",
+   "fields": {
+    "location": "Shirpur",
+    "truck_no": "MH15GH4521",
+    "issue": null
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.9,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S018": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T6",
+   "fields": {
+    "location": "Panvel",
+    "issue": "T6 is logged as arrived at Bhiwandi gate 3 on 2026-12-04 and status at_unloading, but driver D-BALU reports leaving Panvel on 2026-12-06 (also S010 at 10:40 and S015 at 12:32). Event log may be stale or incomplete. Verify before any consignee message."
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.6,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S019": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T6",
+   "fields": {
+    "location": "Lonavala",
+    "truck_no": "MH12RS6677",
+    "issue": "Driver reports leaving Lonavala as 'sab theek hai', but T6 is already marked arrived at Bhiwandi gate 3 on 2026-12-04 and the driver's Panvel and Lonavala reports on 2026-12-06 run opposite to the Pune to Bhiwandi route order. Trip record and driver location conflict."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.6,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S020": {
+   "language": "hi",
+   "msg_type": "status_update",
+   "trip_id": null,
+   "fields": {
+    "location": "Nashik",
+    "truck_no": null,
+    "issue": "Driver Sunil Pawar (D-SUNIL) reports crossing Nashik, but his only trip on record (T2, MH41AK7788) was delivered on 2026-10-26. No active trip matches this message."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.4,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S021": {
+   "language": "pa",
+   "msg_type": "status_update",
+   "trip_id": "T3",
+   "fields": {
+    "location": "Malegaon",
+    "issue": "Timeline conflict: driver reported leaving Dhule at 12:03, but this 14:45 message says leaving Malegaon. T3 ETA (2026-12-05 18:00) has passed and status is still in_transit."
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.7,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S022": {
+   "language": "hi",
+   "msg_type": "status_update",
+   "trip_id": "T4",
+   "fields": {
+    "location": "Malegaon",
+    "truck_no": null,
+    "net_weight_kg": null,
+    "gross_weight_kg": null,
+    "tare_weight_kg": null,
+    "slip_no": null,
+    "amount_inr": null,
+    "shortage_kg": null,
+    "issue": "none reported; note T4 ETA 2026-12-04 20:00 has passed and trip still shows in_transit"
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.93,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S023": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T5",
+   "fields": {
+    "location": "Ahmednagar",
+    "truck_no": null,
+    "issue": "Driver reports leaving Ahmednagar at 15:41, but his 12:43 message said he had left Jalna, which is further along the route. T5 ETA at Nagpur was 12:00 on 2026-12-06, so the truck is already late."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.6,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S024": {
+   "language": "en",
+   "msg_type": "status_update",
+   "trip_id": "T6",
+   "fields": {
+    "location": "Panvel",
+    "truck_no": "MH12RS6677",
+    "issue": "Location conflict: T6 is logged as at_unloading at Bhiwandi Warehousing gate 3 since 2026-12-04 08:00, but driver D-BALU keeps reporting 'left Panvel' on 2026-12-06 (S010, S015, S018, S019, S024). Possible stale or misattributed messages, or a missing unloading event."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.5,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S025": {
+   "language": "hi",
+   "msg_type": "status_update",
+   "trip_id": null,
+   "fields": {
+    "location": "Lasalgaon",
+    "truck_no": null,
+    "issue": "Driver D-SUNIL (Sunil Pawar) reports crossing Lasalgaon, moving on. His only trip on record, T2 (MH41AK7788, Lasalgaon to Surat), was delivered on 26 Oct 2026, so this message does not match any open trip."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.5,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S026": {
+   "language": "pa",
+   "msg_type": "status_update",
+   "trip_id": "T6",
+   "fields": {
+    "location": "Lonavala",
+    "truck_no": "MH12RS6677",
+    "issue": "Driver reports leaving Lonavala on 2026-12-06 and earlier leaving Panvel (12:32, 13:24, 16:02), but T6 is marked at_unloading at Bhiwandi since 2026-12-04 08:00. The route order is also inconsistent: Panvel was reported after Lonavala and then Lonavala again at 16:41."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.6,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S027": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T3",
+   "fields": {
+    "location": "Malegaon",
+    "truck_no": null,
+    "net_weight_kg": null,
+    "gross_weight_kg": null,
+    "tare_weight_kg": null,
+    "slip_no": null,
+    "amount_inr": null,
+    "shortage_kg": null,
+    "issue": null
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.9,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S028": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T5",
+   "fields": {
+    "location": "Jalna",
+    "truck_no": "MH12PQ3345",
+    "issue": "Driver reports leaving Jalna; same location already reported at 12:43 today. Trip ETA of 12:00 on 6 Dec has passed."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.6,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S029": {
+   "language": "hi",
+   "msg_type": "status_update",
+   "trip_id": "T6",
+   "fields": {
+    "location": "Panvel",
+    "truck_no": null,
+    "net_weight_kg": null,
+    "gross_weight_kg": null,
+    "tare_weight_kg": null,
+    "slip_no": null,
+    "amount_inr": null,
+    "shortage_kg": null,
+    "issue": "Trip T6 shows arrival at Bhiwandi Warehousing gate 3 on 2026-12-04 08:00 and status at_unloading, but driver Balu (+919000000036) is sending 'left Panvel' messages on 2026-12-06 (12:32, 13:24, 13:53, 16:02, 16:41, 18:01), which repeat the same text. Current location and unloading status are unclear."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.6,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S030": {
+   "language": "en",
+   "msg_type": "status_update",
+   "trip_id": "T4",
+   "fields": {
+    "location": "Malegaon",
+    "truck_no": "MH15EF2210",
+    "issue": "T4 ETA was 2026-12-04 20:00 and is now about 2 days overdue; still in_transit. Driver's 18:33 'left Malegaon' repeats the 15:17 report (S022) for the same town, so the progress is unclear."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.7,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S031": {
+   "language": "pa",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T1",
+   "fields": {
+    "location": "near Nashik (driver's words; conflicts with last report, Shirpur cross at 12:53)",
+    "truck_no": "MH15GH4521",
+    "issue": "brake failure, mechanic called"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.7,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S032": {
+   "language": "hi",
+   "msg_type": "breakdown_delay",
+   "trip_id": null,
+   "fields": {
+    "location": "beyond Nashik",
+    "truck_no": null,
+    "issue": "road blocked by police, traffic jam for 3 hours"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.4,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S033": {
+   "language": "hi",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T1",
+   "fields": {
+    "location": "Malegaon ke aage (Nashik-Indore route)",
+    "truck_no": "MH15GH4521",
+    "issue": "Road blocked by police, traffic jam for about 3 hours; earlier brake failure near Nashik reported in S031"
+   },
+   "transcript": null,
+   "action": {
+    "type": "consignee_warning",
+    "amount_inr": null,
+    "confidence": 0.7,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S034": {
+   "language": "hi",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T3",
+   "fields": {
+    "location": "Malegaon",
+    "truck_no": "MH15JK9034",
+    "issue": "brake failure, mechanic called"
+   },
+   "transcript": null,
+   "action": {
+    "type": "consignee_warning",
+    "amount_inr": null,
+    "confidence": 0.85,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S035": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": null,
+   "fields": {
+    "location": "Nashik ke aage (near Nashik, on route)",
+    "truck_no": null,
+    "issue": "Road blocked by police for 3+ hours, traffic jam",
+    "driver": "Sunil Pawar"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.5,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S036": {
+   "language": "hi",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T4",
+   "fields": {
+    "location": "Malegaon",
+    "truck_no": "MH15EF2210",
+    "issue": "tyre puncture near Malegaon, tyre being replaced"
+   },
+   "transcript": null,
+   "action": {
+    "type": "consignee_warning",
+    "amount_inr": null,
+    "confidence": 0.8,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S037": {
+   "language": "en",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T4",
+   "fields": {
+    "location": "Dhule",
+    "truck_no": "MH15EF2210",
+    "issue": "brake failure, mechanic called",
+    "note": "Driver's S036 at 21:08 reported a puncture near Malegaon; S037 places the brake failure near Dhule 16 minutes later. Location needs confirmation."
+   },
+   "transcript": null,
+   "action": {
+    "type": "consignee_warning",
+    "amount_inr": null,
+    "confidence": 0.6,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S038": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T1",
+   "fields": {
+    "location": "Dhule",
+    "truck_no": "MH15GH4521",
+    "issue": "tyre puncture near Dhule, tyre being changed"
+   },
+   "transcript": null,
+   "action": {
+    "type": "consignee_warning",
+    "amount_inr": null,
+    "confidence": 0.85,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S039": {
+   "language": "hi",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T5",
+   "fields": {
+    "location": "Ahmednagar (claimed, road ahead blocked)",
+    "truck_no": "MH12PQ3345",
+    "issue": "Road blocked by police, jam for 3 hours ahead of Ahmednagar. Location conflicts with driver's 17:29 message saying Jalna was passed. ETA 2026-12-06 12:00 already missed."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.6,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S040": {
+   "language": "hi",
+   "msg_type": "breakdown_delay",
+   "trip_id": null,
+   "fields": {
+    "location": "Saputara",
+    "issue": "puncture, tyre being changed",
+    "truck_no": null
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.5,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S041": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T6",
+   "fields": {
+    "location": "Panvel",
+    "issue": "brake failure, mechanic called",
+    "truck_no": "MH12RS6677"
+   },
+   "transcript": null,
+   "action": {
+    "type": "consignee_warning",
+    "amount_inr": null,
+    "confidence": 0.8,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S042": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": null,
+   "fields": {
+    "location": "Saputara",
+    "issue": "brake failure, mechanic called",
+    "truck_no": null
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.4,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S043": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": null,
+   "fields": {
+    "location": "Saputara",
+    "issue": "brake failure, mechanic called",
+    "truck_no": null,
+    "driver": "Sunil Pawar (+919000000032)"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.35,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S044": {
+   "language": "en",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T5",
+   "fields": {
+    "location": "Aurangabad (ahead of)",
+    "truck_no": "MH12PQ3345",
+    "issue": "Traffic jam ~3 hours, police blocked road ahead of Aurangabad; delay expected at delivery"
+   },
+   "transcript": null,
+   "action": {
+    "type": "consignee_warning",
+    "amount_inr": null,
+    "confidence": 0.8,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S045": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T1",
+   "fields": {
+    "location": "Shirpur",
+    "issue": "tyre puncture near Shirpur, tyre being changed"
+   },
+   "transcript": null,
+   "action": {
+    "type": "consignee_warning",
+    "amount_inr": null,
+    "confidence": 0.8,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S046": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T6",
+   "fields": {
+    "location": "Panvel (ahead)",
+    "truck_no": "MH12RS6677",
+    "issue": "Traffic jam for 3 hours, road blocked by police"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.5,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S047": {
+   "language": "hi",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T3",
+   "fields": {
+    "location": "Malegaon",
+    "truck_no": "MH15JK9034",
+    "issue": "brake failure near Malegaon, mechanic called; duplicate of S034 (20:02 Dec 6); trip ETA 2026-12-05 18:00 already overdue"
+   },
+   "transcript": null,
+   "action": {
+    "type": "consignee_warning",
+    "amount_inr": null,
+    "confidence": 0.7,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S048": {
+   "language": "pa",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T4",
+   "fields": {
+    "location": "Dhule",
+    "truck_no": "MH15EF2210",
+    "issue": "brake failure, mechanic called"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.6,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S049": {
+   "language": "hi",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T5",
+   "fields": {
+    "location": "Ahead of Aurangabad",
+    "truck_no": "MH12PQ3345",
+    "issue": "Police-blocked road, about 3 hours jam. Near-identical to S044 sent at 23:38, so this may be a repeat. T5 ETA (06 Dec 12:00) has already passed."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.6,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S050": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T6",
+   "fields": {
+    "location": "Lonavala",
+    "issue": "puncture, tyre being changed"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.6,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S051": {
+   "language": "en",
+   "msg_type": "payment_query",
+   "trip_id": "T2",
+   "fields": {
+    "location": "Surat",
+    "truck_no": "MH41AK7788",
+    "issue": "Driver asks whether payment for Surat trip has arrived; invoice dated 2026-10-28, 30-day credit period exceeded"
+   },
+   "transcript": null,
+   "action": {
+    "type": "payment_followup",
+    "amount_inr": 38000,
+    "confidence": 0.8,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S052": {
+   "language": "hinglish",
+   "msg_type": "payment_query",
+   "trip_id": "T2",
+   "fields": {
+    "truck_no": "MH41AK7788",
+    "location": "Surat",
+    "amount_inr": 38000,
+    "issue": "Driver asking whether payment for Surat trip received; invoice dated 2026-10-28 with 30 credit days, due 2026-11-27, no payment recorded"
+   },
+   "transcript": null,
+   "action": {
+    "type": "payment_followup",
+    "amount_inr": 38000,
+    "confidence": 0.8,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S053": {
+   "language": "en",
+   "msg_type": "payment_query",
+   "trip_id": "T2",
+   "fields": {
+    "truck_no": "MH41AK7788",
+    "issue": "Driver asking whether Surat trip payment (freight INR 38000) has arrived; invoice dated 2026-10-28 is 40 days old, past the 30-day credit period"
+   },
+   "transcript": null,
+   "action": {
+    "type": "payment_followup",
+    "amount_inr": 38000,
+    "confidence": 0.85,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S054": {
+   "language": "pa",
+   "msg_type": "payment_query",
+   "trip_id": "T2",
+   "fields": {
+    "location": "Surat",
+    "truck_no": "MH41AK7788",
+    "amount_inr": 38000,
+    "issue": "Driver Sunil Pawar asks when Surat trip payment will come and requests advance. Invoice dated 2026-10-28 is past the 30-day credit period. Advance request is internal, not a customer matter."
+   },
+   "transcript": null,
+   "action": {
+    "type": "payment_followup",
+    "amount_inr": 38000,
+    "confidence": 0.85,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S055": {
+   "language": "pa",
+   "msg_type": "payment_query",
+   "trip_id": "T2",
+   "fields": {
+    "truck_no": "MH41AK7788",
+    "net_weight_kg": 16000,
+    "amount_inr": 38000,
+    "issue": "Freight unpaid past 30-day credit; invoice dated 2026-10-28, due about 2026-11-27, now about 10 days overdue. Driver asking for payment status (5th time today)."
+   },
+   "transcript": null,
+   "action": {
+    "type": "payment_followup",
+    "amount_inr": 38000,
+    "confidence": 0.85,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S056": {
+   "language": "pa",
+   "msg_type": "payment_query",
+   "trip_id": "T2",
+   "fields": {
+    "location": "Surat",
+    "truck_no": "MH41AK7788",
+    "issue": "Driver Sunil Pawar asks when the Surat trip payment will arrive and requests advance money. Same message repeated several times (S051-S056). Invoice dated 2026-10-28 is past the 30-day credit period for K-PATIL."
+   },
+   "transcript": null,
+   "action": {
+    "type": "payment_followup",
+    "amount_inr": 38000,
+    "confidence": 0.8,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S057": {
+   "language": "hinglish",
+   "msg_type": "payment_query",
+   "trip_id": "T2",
+   "fields": {
+    "location": "Surat",
+    "truck_no": "MH41AK7788",
+    "issue": "Driver Sunil Pawar asking whether payment for Lasalgaon-Surat trip (T2) has arrived; he needs money. Invoice dated 2026-10-28, 30-day credit (K-PATIL) expired 2026-11-27, so 10 days overdue as of 2026-12-07. Driver sent this query repeatedly (S051-S057)."
+   },
+   "transcript": null,
+   "action": {
+    "type": "payment_followup",
+    "amount_inr": 38000,
+    "confidence": 0.85,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S058": {
+   "language": "pa",
+   "msg_type": "payment_query",
+   "trip_id": "T2",
+   "fields": {
+    "location": "Surat",
+    "truck_no": "MH41AK7788",
+    "issue": "Driver asking whether payment for Surat trip (T2) has arrived; driver requests advance. Invoice dated 2026-10-28, 30-day credit (K-PATIL) has lapsed."
+   },
+   "transcript": null,
+   "action": {
+    "type": "payment_followup",
+    "amount_inr": 38000,
+    "confidence": 0.8,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S059": {
+   "language": "hi",
+   "msg_type": "shortage_claim",
+   "trip_id": "T1",
+   "fields": {
+    "location": "Indore",
+    "truck_no": null,
+    "net_weight_kg": null,
+    "gross_weight_kg": null,
+    "tare_weight_kg": null,
+    "slip_no": null,
+    "amount_inr": null,
+    "shortage_kg": 300,
+    "issue": "Consignee Sharma Traders reports 300 kg short on yesterday's delivery per their weighbridge and says they will deduct it. No truck number given. T4 (also to Sharma, soybean) is a possible match but its ETA was Dec 4, so T1 is the likelier trip. No own weighbridge slip is on record for T1."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.5,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S060": {
+   "language": "hi",
+   "msg_type": "shortage_claim",
+   "trip_id": "T1",
+   "fields": {
+    "location": "Indore",
+    "truck_no": "MH15GH4521",
+    "net_weight_kg": 18000,
+    "gross_weight_kg": null,
+    "tare_weight_kg": null,
+    "slip_no": null,
+    "amount_inr": null,
+    "shortage_kg": 150,
+    "issue": "Consignee Sharma Traders claims 150 kg short on yesterday's vehicle (earlier S059 said 300 kg). Their weighbridge reading is cited. No loading or unloading weighbridge slip for T1 is on record, and 150 kg (about 0.83%) is above the K-MAHA tolerance of 0.5% (about 90 kg). T1 is still marked in_transit with no unloaded event. T4 also goes to Sharma but its ETA was Dec 4, so T1 is the better match."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.6,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S061": {
+   "language": "hi",
+   "msg_type": "shortage_claim",
+   "trip_id": null,
+   "fields": {
+    "location": "Indore",
+    "truck_no": null,
+    "shortage_kg": 250,
+    "issue": "Consignee Sharma Traders claims 250 kg short on 'kal wali gaadi' (yesterday's truck). Their figures conflict across today's messages (300, 150, then 250 kg). Two Sharma trips could fit: T1 (MH15GH4521, onion, ETA 6 Dec) and T4 (MH15EF2210, soybean, ETA 4 Dec). No weighbridge slip or unloading event is on file for either. Contract K-MAHA tolerance is 0.5% (about 90 kg on 18,000 kg), so 250 kg would exceed tolerance if it applies to T1, but it cannot be disputed without our loading slip."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.45,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S062": {
+   "language": "hi",
+   "msg_type": "shortage_claim",
+   "trip_id": null,
+   "fields": {
+    "location": "Indore",
+    "truck_no": null,
+    "net_weight_kg": null,
+    "gross_weight_kg": null,
+    "tare_weight_kg": null,
+    "slip_no": null,
+    "amount_inr": null,
+    "shortage_kg": 250,
+    "issue": "Sharma Traders claims 250 kg short on 'kal wali gaadi'; S062 repeats S061 (250 kg). Earlier claims S059/S060 said 300 kg and 150 kg for the same delivery. Two Sharma trips could match (T1 MH15GH4521 in transit, T4 MH15EF2210 soybean, ETA 04 Dec, still open). No delivery or weighbridge slip on file."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.4,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S063": {
+   "language": "pa",
+   "msg_type": "shortage_claim",
+   "trip_id": "T3",
+   "fields": {
+    "location": "Jalgaon",
+    "truck_no": "MH15JK9034",
+    "shortage_kg": 200,
+    "issue": "Consignee reports 200 kg short against their weighbridge (kaanta); no loaded net weight or our weighbridge slip on record for T3"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.6,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S064": {
+   "language": "pa",
+   "msg_type": "shortage_claim",
+   "trip_id": "T3",
+   "fields": {
+    "location": "Mahajan Cold Storage, Jalgaon",
+    "truck_no": "MH15JK9034",
+    "net_weight_kg": null,
+    "gross_weight_kg": null,
+    "tare_weight_kg": null,
+    "slip_no": null,
+    "amount_inr": null,
+    "shortage_kg": 300,
+    "issue": "Consignee claims 300 kg short on 'yesterday's' truck. Their earlier message S063 said 200 kg, so the figure is inconsistent. No loaded_net_kg or loading weighbridge slip is on record for T3, so the shortage cannot be checked against our slip or the 0.5% tolerance in K-MAHA. Trip also shows in_transit with no arrival or unloading event. Possible mix-up with other Mahajan/Nashik trips was not confirmed."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.6,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S065": {
+   "language": "pa",
+   "msg_type": "shortage_claim",
+   "trip_id": "T3",
+   "fields": {
+    "location": "Jalgaon",
+    "truck_no": "MH15JK9034",
+    "shortage_kg": 200,
+    "issue": "Consignee reports 200 kg short on yesterday's truck (S063, S065 say 200 kg; S064 says 300 kg). Our loaded_net_kg for T3 is null, so no weighbridge slip is on file to compare against. Tolerance for K-MAHA is 0.5%."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.6,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S066": {
+   "language": "hi",
+   "msg_type": "shortage_claim",
+   "trip_id": null,
+   "fields": {
+    "location": "Indore",
+    "truck_no": null,
+    "net_weight_kg": null,
+    "gross_weight_kg": null,
+    "tare_weight_kg": null,
+    "slip_no": null,
+    "amount_inr": null,
+    "shortage_kg": 300,
+    "issue": "Consignee Sharma Traders claims 300 kg short on 'kal wali gaadi' (no truck number given). Earlier today they sent 150, 250, 250 and 300 kg for the same claim. Two open Sharma trips (T1 MH15GH4521 and T4 MH15EF2210) match; no arrival or weighbridge slip is on file for either."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.35,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S067": {
+   "language": "hi",
+   "msg_type": "shortage_claim",
+   "trip_id": null,
+   "fields": {
+    "location": "Indore",
+    "shortage_kg": 200,
+    "issue": "Consignee Sharma Traders claims 200 kg short for 'kal wali gaadi'. Six shortage claims from this party today (150, 200, 250, 250, 300, 300 kg), all for the same unnamed truck. Truck number and slip number not given. Candidate trips T1 (MH15GH4521, ETA 6 Dec) and T4 (MH15EF2210, ETA 4 Dec) are both to Sharma in Indore, and no weighbridge slip is on file to contradict the claim."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.5,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S068": {
+   "language": "hi",
+   "msg_type": "shortage_claim",
+   "trip_id": "T1",
+   "fields": {
+    "location": "Indore",
+    "truck_no": null,
+    "net_weight_kg": null,
+    "gross_weight_kg": null,
+    "tare_weight_kg": null,
+    "slip_no": null,
+    "shortage_kg": 300,
+    "issue": "Consignee claims 300 kg short on 'yesterday's truck' (Sharma Traders, Indore). Truck not named. T1 (MH15GH4521, loaded 18000 kg, ETA 2026-12-06) fits by date, but T1 has no arrival or unloading event and T4 also goes to Sharma. Repeated claims S059-S068 give varying shortages (150-300 kg) for the same truck. Our tolerance is 0.5% (about 90 kg). No dispatch or unloading weighbridge slip for this trip is on record, so the claim cannot be disputed yet."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.5,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S069": {
+   "language": "hinglish",
+   "msg_type": "other",
+   "trip_id": null,
+   "fields": {},
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.9,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S070": {
+   "language": "hinglish",
+   "msg_type": "other",
+   "trip_id": "T6",
+   "fields": {},
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.5,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S071": {
+   "language": "hinglish",
+   "msg_type": "other",
+   "trip_id": null,
+   "fields": {},
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.9,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S072": {
+   "language": "en",
+   "msg_type": "other",
+   "trip_id": "T2",
+   "fields": {},
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.6,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S073": {
+   "language": "en",
+   "msg_type": "other",
+   "trip_id": "T1",
+   "fields": {
+    "issue": "Greeting only (Jai Hind sahab), no trip update, location, or document"
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.6,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S074": {
+   "language": "hinglish",
+   "msg_type": "other",
+   "trip_id": "T1",
+   "fields": {},
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.85,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S075": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T5",
+   "fields": {
+    "location": "Jalna",
+    "truck_no": "MH48XX9391",
+    "issue": "none reported"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.5,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S076": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": null,
+   "fields": {
+    "location": "Panvel",
+    "truck_no": "MH38XX9325",
+    "issue": "Truck passed Panvel, all fine. Truck number does not match trip T6 (MH12RS6677). T6 shows arrived at Bhiwandi on 2026-12-04, which conflicts with a Panvel crossing reported on 2026-12-07."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.4,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S077": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T5",
+   "fields": {
+    "location": "Ahmednagar",
+    "truck_no": "MH43XX5253",
+    "issue": "Truck number does not match trip T5 (MH12PQ3345). Driver Imran's earlier message S075 also gave a different plate (MH48XX9391). Route position is consistent with T5 (Pune-Ahmednagar-Aurangabad-Nagpur)."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.55,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S078": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": null,
+   "fields": {
+    "location": "Malegaon",
+    "truck_no": "MH36XX2992",
+    "issue": "Driver reports truck crossed Malegaon, all fine. Truck number does not match trip T4 (MH15EF2210), which this driver is assigned to."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.5,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S079": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T4",
+   "fields": {
+    "location": "Dhule",
+    "truck_no": "MH14XX4942",
+    "issue": "Truck number MH14XX4942 does not match T4 truck MH15EF2210 (driver D-MOHAN's only trip). Verify with driver. Route checkpoint Dhule is on T4's route; earlier checkpoint Malegaon (S078, MH36XX2992) also has a mismatched truck number."
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.6,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S080": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T1",
+   "fields": {
+    "location": "Malegaon",
+    "truck_no": "MH29XX3004"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.5,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S081": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": null,
+   "fields": {
+    "location": "Panvel",
+    "truck_no": "MH19XX5146",
+    "issue": "none reported; truck number does not match any active trip"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.4,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S082": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": null,
+   "fields": {
+    "location": "Malegaon",
+    "truck_no": "MH16XX7525",
+    "issue": "truck number does not match driver's assigned trip T4 (MH15EF2210)"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.3,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S083": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": null,
+   "fields": {
+    "location": "Saputara",
+    "truck_no": "MH24XX3645",
+    "issue": "none reported"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.5,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S084": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": null,
+   "fields": {
+    "location": "Aurangabad",
+    "truck_no": "MH31XX7902",
+    "issue": "Truck MH31XX7902 does not match driver Imran Shaikh's assigned trip T5 (MH12PQ3345). Checkpoint report only; no delay or cargo issue stated."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.6,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S085": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T3",
+   "fields": {
+    "location": "Dhule",
+    "truck_no": "MH15XX6995",
+    "issue": "Truck number does not match T3 (MH15JK9034); sender is driver Ganesh Shinde, whose only trip is T3. Confirm truck and trip before filing."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.5,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S086": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": null,
+   "fields": {
+    "location": "Dhule",
+    "truck_no": "MH38XX1296",
+    "issue": "none reported; driver says all fine"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.6,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S087": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T3",
+   "fields": {
+    "location": "Dhule",
+    "truck_no": "MH15JK9034",
+    "issue": "Sender number +919811100001 is not in the party list; truck matches T3 (driver D-GANESH, +919000000033)"
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.7,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S088": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": null,
+   "fields": {
+    "location": "Lasalgaon",
+    "truck_no": "MH41AK7788"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.45,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S089": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T3",
+   "fields": {
+    "location": "Malegaon",
+    "truck_no": "MH15JK9034",
+    "issue": "Sender number +919822200002 is not in the party list; S087 reported the same truck past Dhule at 16:08, which conflicts with Malegaon (before Dhule on the route) at 16:55"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.5,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S090": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T2",
+   "fields": {
+    "location": "Nashik",
+    "truck_no": "MH41AK7788",
+    "issue": "Sender +919833300003 is not in the party list; trip T2 is already marked delivered (unloaded 2026-10-26), and a separate unknown sender (S088) reported the same truck at Lasalgaon today"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.3,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S091": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T2",
+   "fields": {
+    "location": "Saputara",
+    "truck_no": "MH41AK7788",
+    "issue": "Sender +917000000004 is not in the party or driver records. T2 is already marked delivered (unloaded 2026-10-26), but this message reports the truck in transit. S088 and S090 also came from unregistered numbers for the same truck."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.35,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S092": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T1",
+   "fields": {
+    "location": "Dhule",
+    "truck_no": "MH15GH4521",
+    "issue": "Sender +919811100001 is not a registered party or driver. Same sender also reported MH15JK9034 and MH41AK7788, which are other trips' trucks, so the source is unverified."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.45,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S093": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T4",
+   "fields": {
+    "location": "Malegaon",
+    "truck_no": "MH15EF2210",
+    "issue": "Sender +919833300003 is not a registered driver number; trip T4 driver is D-MOHAN (+919000000034). Route position matches T4."
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.6,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S094": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T6",
+   "fields": {
+    "location": "Lonavala",
+    "truck_no": "MH12RS6677"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.3,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S095": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T5",
+   "fields": {
+    "location": "Ahmednagar",
+    "truck_no": "MH12PQ3345"
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.75,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S096": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T1",
+   "fields": {
+    "location": "Shirpur",
+    "truck_no": "MH15GH4521",
+    "issue": "Sender +919811100001 is not in the party registry; T1's registered driver is D-RAMESH (+919000000031). Route position is consistent with the trip."
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.75,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S097": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T5",
+   "fields": {
+    "location": "Aurangabad",
+    "truck_no": "MH12PQ3345",
+    "issue": "Sender +919833300003 is not a registered party or driver; it has also reported other trucks today, so the source should be verified"
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.8,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S098": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T1",
+   "fields": {
+    "location": "Malegaon",
+    "truck_no": "MH15GH4521",
+    "issue": "Sequence mismatch: T1 already reported past Dhule (S092, 18:12) and Shirpur (S096, 19:23), but this message places it at Malegaon, which comes before Dhule on the route. Sender +919811100001 is not the registered driver number for T1 (D-RAMESH, +919000000031)."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.4,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S099": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T3",
+   "fields": {
+    "location": "Malegaon",
+    "truck_no": "MH15JK9034",
+    "issue": "brake failure near Malegaon, mechanic called"
+   },
+   "transcript": null,
+   "action": {
+    "type": "consignee_warning",
+    "amount_inr": null,
+    "confidence": 0.75,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S100": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T3",
+   "fields": {
+    "location": "beyond Dhule",
+    "truck_no": null,
+    "issue": "police closed road ahead of Dhule, about 4 hours jam (driver's sarcastic message, ambiguous)"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.5,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S101": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T3",
+   "fields": {
+    "location": "Dhule ke aage",
+    "truck_no": null,
+    "issue": "Police ne road band kiya, 4 ghante se jam (duplicate of S100)",
+    "net_weight_kg": null,
+    "gross_weight_kg": null,
+    "tare_weight_kg": null,
+    "slip_no": null,
+    "amount_inr": null,
+    "shortage_kg": null
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.55,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S102": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T3",
+   "fields": {
+    "location": "Dhule",
+    "truck_no": "MH15JK9034",
+    "issue": "brake failure, mechanic called; earlier message also mentioned Malegaon and a police road blockade near Dhule"
+   },
+   "transcript": null,
+   "action": {
+    "type": "consignee_warning",
+    "amount_inr": null,
+    "confidence": 0.6,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S103": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T1",
+   "fields": {
+    "location": "Nashik (driver's claim; last checkpoint was Malegaon at 19:55)",
+    "truck_no": "MH15GH4521",
+    "issue": "brake failure, mechanic called"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.6,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S104": {
+   "language": "pa",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T5",
+   "fields": {
+    "location": "Ahmednagar",
+    "truck_no": "MH12PQ3345",
+    "issue": "Police road blockade near Ahmednagar, about 4 hours jam (driver's message is sarcastic in tone but reports a real delay)"
+   },
+   "transcript": null,
+   "action": {
+    "type": "consignee_warning",
+    "amount_inr": null,
+    "confidence": 0.6,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S105": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": null,
+   "fields": {
+    "location": "Nashik",
+    "truck_no": null,
+    "issue": "brake failure reported near Nashik, mechanic called (sarcastic tone)"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.35,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S106": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T6",
+   "fields": {
+    "location": "Panvel",
+    "truck_no": null,
+    "issue": "Police road closure ahead of Panvel, about 4 hours of jam (sarcastic wording; literal meaning is a road block)"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.5,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S107": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T5",
+   "fields": {
+    "location": "Aurangabad (ahead)",
+    "truck_no": "MH12PQ3345",
+    "issue": "Police road blockade ahead of Aurangabad, about 4 hours of traffic jam (sarcastic phrasing)"
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.8,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S108": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": null,
+   "fields": {
+    "location": "Nashik",
+    "truck_no": null,
+    "issue": "brake failure reported near Nashik, mechanic called (sarcastic wording, no truck number given)",
+    "net_weight_kg": null,
+    "gross_weight_kg": null,
+    "tare_weight_kg": null,
+    "slip_no": null,
+    "amount_inr": null,
+    "shortage_kg": null
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.35,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S109": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T3",
+   "fields": {
+    "location": "Dhule (crossed, moving ahead)",
+    "truck_no": "MH15JK9034",
+    "issue": "Driver reports crossing Dhule and moving on. Earlier messages from this number (S099, S100/S101, S102) report a brake failure near Malegaon and a 4-hour police road block past Dhule, but they are sarcastic and unverified. Trip T3 ETA (2026-12-05 18:00) has already passed and the status is still in_transit."
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.8,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S110": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T1",
+   "fields": {
+    "location": "Malegaon (per driver, unverified)",
+    "truck_no": "MH15GH4521",
+    "issue": "brake failure; mechanic called"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.5,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S111": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T4",
+   "fields": {
+    "location": "Dhule (crossed)",
+    "truck_no": "MH15EF2210"
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.85,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S112": {
+   "language": "hi",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T1",
+   "fields": {
+    "location": "Malegaon",
+    "truck_no": "MH15GH4521",
+    "issue": "brake failure near Malegaon; mechanic called"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.7,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S113": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T4",
+   "fields": {
+    "location": "Dhule",
+    "truck_no": "MH15EF2210",
+    "issue": "Passed Dhule on route to Indore; trip ETA 2026-12-04 20:00 is overdue"
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.8,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S114": {
+   "language": "hi",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T4",
+   "fields": {
+    "location": "Dhule",
+    "truck_no": "MH15EF2210",
+    "issue": "brake failure, mechanic called; conflicts with earlier 01:07 and 01:58 messages saying Dhule was already crossed"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.55,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S115": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T4",
+   "fields": {
+    "location": "Dhule (crossed, moving ahead)",
+    "truck_no": "MH15EF2210"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.6,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S116": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T3",
+   "fields": {
+    "location": "Malegaon",
+    "truck_no": "MH15JK9034",
+    "issue": "brake failure, mechanic called"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.45,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S117": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T3",
+   "fields": {
+    "location": "Dhule (crossed, heading onward)",
+    "truck_no": "MH15JK9034",
+    "issue": "Conflicts with S116 (02:46): same driver reported brake failure near Malegaon, which is before Dhule on the route. Seven minutes cannot cover that distance. Brake status and actual position need confirmation."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.6,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S118": {
+   "language": "hi",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T3",
+   "fields": {
+    "location": "Dhule",
+    "truck_no": "MH15JK9034",
+    "issue": "brake failure, mechanic called; conflicts with S109/S117 saying Dhule was already crossed"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.45,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S119": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T4",
+   "fields": {
+    "location": "Dhule (crossed, proceeding onward)",
+    "truck_no": "MH15EF2210",
+    "issue": "Trip T4 ETA was 2026-12-04 20:00 and is already overdue; driver reports only that Dhule has been crossed"
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.9,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S120": {
+   "language": "hinglish",
+   "msg_type": "breakdown_delay",
+   "trip_id": "T1",
+   "fields": {
+    "location": "Dhule",
+    "truck_no": "MH15GH4521",
+    "issue": "brake failure reported, mechanic called"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.6,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S121": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T3",
+   "fields": {
+    "location": "Dhule",
+    "truck_no": "MH15JK9034",
+    "net_weight_kg": null,
+    "gross_weight_kg": null,
+    "tare_weight_kg": null,
+    "slip_no": null,
+    "amount_inr": null,
+    "shortage_kg": null,
+    "issue": "Sender says MH15JK9034 and MH41AK7788 both crossed Dhule. MH41AK7788 is T2, already delivered on 2026-10-26, so the second truck is inconsistent. T3 ETA (2026-12-05 18:00) has passed with no arrival logged. Earlier S106-S120 repeat brake-failure and road-block messages from several driver numbers with identical wording are unreliable."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.6,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S122": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T3",
+   "fields": {
+    "location": "Dhule",
+    "truck_no": "MH15JK9034, MH15EF2210",
+    "issue": "Sender reports both MH15JK9034 and MH15EF2210 crossed Dhule. MH15EF2210 is T4 (driver Mohan), not this sender's truck. Earlier messages today from several drivers report conflicting brake-failure locations (Malegaon/Dhule) and a police road block, none confirmed."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.5,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S123": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": null,
+   "fields": {
+    "location": "Dhule",
+    "truck_no": "MH15EF2210, MH15JK9034",
+    "issue": "Driver reports two trucks (T4 MH15EF2210 and T3 MH15JK9034) crossed Dhule; the message refers to two trips, and earlier messages today from several phones gave conflicting brake-failure reports."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.5,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S124": {
+   "language": "pa",
+   "msg_type": "status_update",
+   "trip_id": "T6",
+   "fields": {
+    "location": "Dhule",
+    "truck_no": "MH12RS6677",
+    "issue": "Driver reports Dhule crossing, but T6 (Pune to Bhiwandi, via Lonavala/Panvel) does not route through Dhule and is already marked at_unloading at Bhiwandi since 2026-12-04. Message also names MH41AK7788, which is T2 (already delivered, driver Sunil Pawar)."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.3,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S125": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": null,
+   "fields": {
+    "location": "Dhule",
+    "truck_no": "MH12PQ3345, MH15GH4521",
+    "issue": "Driver D-IMRAN reports two trucks crossed Dhule. MH12PQ3345 is on T5 (Pune-Nagpur, route does not pass Dhule). MH15GH4521 is on T1 (Nashik-Indore, passes Dhule). Message is ambiguous about which trip it concerns."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.35,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S126": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T3",
+   "fields": {
+    "location": "Dhule",
+    "truck_no": "MH15JK9034",
+    "issue": "Message also names MH15GH4521 (T1, driver Ramesh Yadav) as crossing Dhule. Earlier today several drivers sent near-identical brake-failure reports at Malegaon and Dhule, and the Dhule-crossing messages conflict with them."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.5,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S127": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": null,
+   "fields": {
+    "location": "Dhule",
+    "truck_no": "MH15EF2210, MH12PQ3345",
+    "issue": "Sender D-MOHAN (driver of T4, MH15EF2210) reports both MH15EF2210 and MH12PQ3345 crossed Dhule. MH12PQ3345 belongs to T5 (driver D-IMRAN), so the report is for two trips and may be relayed. Earlier messages today show the same Dhule/brake-fail wording repeated across several drivers and trucks, so verify before acting."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.5,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S128": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": null,
+   "fields": {
+    "location": "Dhule",
+    "truck_no": "MH15EF2210, MH15GH4521",
+    "issue": "Driver reports two trucks crossed Dhule; sender's own truck is MH15EF2210 (T4) but MH15GH4521 is assigned to Ramesh (T1); repeated similar Dhule/brake-fail messages from several drivers this morning"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.4,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S129": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T3",
+   "fields": {
+    "location": "Dhule",
+    "truck_no": "MH15JK9034",
+    "issue": "Message pairs MH15JK9034 with MH41AK7788, which is T2's truck (already delivered 26 Oct, driver Sunil). Earlier messages today from several drivers report brake failure and Dhule crossings with conflicting truck pairs."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.6,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S130": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": "T5",
+   "fields": {
+    "truck_no": "MH12PQ3345",
+    "location": "Dhule",
+    "other_truck_no": "MH12RS6677",
+    "issue": "Sender claims MH12PQ3345 and MH12RS6677 both crossed Dhule. T5 (MH12PQ3345) route is Pune-Ahmednagar-Aurangabad-Jalna-Amravati-Nagpur, which does not pass Dhule. T6 (MH12RS6677) is already at Bhiwandi unloading gate 3 since 2026-12-04. Same Dhule-cross text appears repeatedly today from several drivers, possibly a copy-paste or group-forward."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.3,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S131": {
+   "language": "en",
+   "msg_type": "other",
+   "trip_id": null,
+   "fields": {},
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.3,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S132": {
+   "language": "en",
+   "msg_type": "other",
+   "trip_id": null,
+   "fields": {},
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.9,
+    "status": "pending_approval",
+    "gate_reasons": []
+   }
+  },
+  "S133": {
+   "language": "hinglish",
+   "msg_type": "other",
+   "trip_id": null,
+   "fields": {
+    "issue": "Status inquiry about a truck with no truck number. Sender number is not in the parties list, so identity is unknown. May relate to the Dhule brake-failure reports (S118-S130), but this is unverified."
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.3,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S134": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": null,
+   "fields": {
+    "issue": "Status inquiry from unrecognised number; no truck number or trip reference given. Same sender also sent S132 earlier today.",
+    "truck_no": null,
+    "location": null
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.3,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S135": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": null,
+   "fields": {
+    "issue": "Asks about truck status ('gaadi ka kya hua'); truck number not given; sender number not in parties list; same sender asked at S133"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.3,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S136": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": null,
+   "fields": {
+    "issue": "Unknown sender asking repeatedly for truck location and ETA; no truck number given",
+    "truck_no": null
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.3,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S137": {
+   "language": "en",
+   "msg_type": "other",
+   "trip_id": null,
+   "fields": {
+    "issue": "Unknown sender asking for truck location; number +919822200002 is not a registered party and no truck number was given"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.3,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S138": {
+   "language": "hinglish",
+   "msg_type": "other",
+   "trip_id": null,
+   "fields": {
+    "issue": "ETA query for goods ('maal kab tak aayega'); sender not in parties list; no truck number or trip reference given"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.3,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S139": {
+   "language": "hinglish",
+   "msg_type": "status_update",
+   "trip_id": null,
+   "fields": {
+    "issue": "Repeated truck status enquiry from unidentified sender (+919811100001), no truck number given; 4 messages since 08:22 today",
+    "location": null,
+    "truck_no": null
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.2,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S140": {
+   "language": "en",
+   "msg_type": "other",
+   "trip_id": null,
+   "fields": {
+    "issue": "Repeated truck status inquiries from an unregistered number (+917000000004); no truck number or trip reference given",
+    "truck_no": null
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.3,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S141": {
+   "language": "unknown",
+   "msg_type": "other",
+   "trip_id": "T4",
+   "fields": {},
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.5,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S142": {
+   "language": "en",
+   "msg_type": "other",
+   "trip_id": "T5",
+   "fields": {
+    "truck_no": "MH12PQ3345",
+    "issue": "bare acknowledgment 'ok', no content"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.4,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S143": {
+   "language": "unknown",
+   "msg_type": "other",
+   "trip_id": null,
+   "fields": {},
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.15,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S144": {
+   "language": "unknown",
+   "msg_type": "other",
+   "trip_id": "T1",
+   "fields": {
+    "location": null,
+    "truck_no": "MH15GH4521",
+    "net_weight_kg": null,
+    "gross_weight_kg": null,
+    "tare_weight_kg": null,
+    "slip_no": null,
+    "amount_inr": null,
+    "shortage_kg": null,
+    "issue": "Empty message ('...') from driver; second unclear message from this driver today (S143 'asdf')"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.3,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S145": {
+   "language": "unknown",
+   "msg_type": "other",
+   "trip_id": "T6",
+   "fields": {
+    "issue": "emoji-only message, no operational content"
+   },
+   "transcript": null,
+   "action": {
+    "type": "record_evidence",
+    "amount_inr": null,
+    "confidence": 0.6,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S146": {
+   "language": "unknown",
+   "msg_type": "other",
+   "trip_id": null,
+   "fields": {},
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.3,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S147": {
+   "language": "unknown",
+   "msg_type": "other",
+   "trip_id": "T4",
+   "fields": {
+    "truck_no": "MH15EF2210",
+    "issue": "Message contains only 'ok' with no status, location, or delay information"
+   },
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.4,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S148": {
+   "language": "unknown",
+   "msg_type": "other",
+   "trip_id": "T6",
+   "fields": {},
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.3,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S149": {
+   "language": "unknown",
+   "msg_type": "other",
+   "trip_id": null,
+   "fields": {},
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.6,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  },
+  "S150": {
+   "language": "unknown",
+   "msg_type": "other",
+   "trip_id": "T5",
+   "fields": {},
+   "transcript": null,
+   "action": {
+    "type": "ask_human",
+    "amount_inr": null,
+    "confidence": 0.3,
+    "status": "pending_approval",
+    "gate_reasons": [
+     "low confidence"
+    ]
+   }
+  }
+ }
+}

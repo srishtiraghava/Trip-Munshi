@@ -1,0 +1,17 @@
+{
+ "entities": [
+  {
+   "text": "Aurangabad",
+   "label": "city",
+   "score": 0.83935546875,
+   "start": 22,
+   "end": 32,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

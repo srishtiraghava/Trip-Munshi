@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": null,
+ "fields": {
+  "location": "Panvel",
+  "truck_no": "MH19XX5146",
+  "issue": "none reported; truck number does not match any active trip"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.4,
+ "draft_text": "Raju ji, Balu Jadhav (+919000000036) ka message aaya hai: gaadi MH19XX5146 Panvel cross kar gayi, sab theek hai. Lekin is truck number ka koi active trip nahi mila. Balu ki assigned gaadi MH12RS6677 (T6, Pune to Bhiwandi) hai aur woh abhi unloading par dikh rahi hai. Kripya truck number confirm karein ya Balu se pucheyn ki kaun si gaadi hai. Tab tak ye status trip se link nahi kiya gaya hai."
+}

@@ -1,0 +1,14 @@
+{
+ "language": "hi",
+ "msg_type": "breakdown_delay",
+ "trip_id": "T1",
+ "fields": {
+  "location": "Malegaon",
+  "truck_no": "MH15GH4521",
+  "issue": "brake failure near Malegaon; mechanic called"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.7,
+ "draft_text": "Raju bhai, T1 (MH15GH4521, driver Ramesh Yadav) Malegaon ke paas brake fail ho gaya hai aur mistri bulaya gaya hai. Repair mein kitna time lagega, abhi pata nahi hai. Consignee Sharma Traders (Indore) ko delay ka warning bhejna hai ya nahi, please confirm karein. Ramesh se repair ka update bhi le lete hain."
+}

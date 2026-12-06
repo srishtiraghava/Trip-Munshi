@@ -1,0 +1,15 @@
+{
+ "model": "google/madlad400-3b-mt",
+ "text": "The brake of Ganesh's gari has failed near Dhule. The orange with the flames is good. The carpenter has been called. It will arrive by tomorrow.",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 43,
+  "completion_tokens": 41,
+  "total_tokens": 84,
+  "credits_charged": 25,
+  "rate_book_version": "2026-12-03-production-bootstrap-v70",
+  "credits_charged_decimal": "25.000000"
+ },
+ "attempt_id": "ce182cde8e664da3b07f38f894af381b",
+ "ttft_ms": 649.5127459999992
+}

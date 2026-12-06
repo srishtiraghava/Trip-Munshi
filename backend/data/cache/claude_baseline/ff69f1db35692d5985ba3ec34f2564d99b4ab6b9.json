@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": null,
+ "fields": {
+  "issue": "Status inquiry from unrecognised number; no truck number or trip reference given. Same sender also sent S132 earlier today.",
+  "truck_no": null,
+  "location": null
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.3,
+ "draft_text": "Namaste, aapka number hamare records mein nahi mil raha. Kripya apni gaadi ka number (truck no.) aur party ka naam bhejiye, taaki hum status check karke aapko bata sakein."
+}

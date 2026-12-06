@@ -1,0 +1,13 @@
+{
+ "language": "hinglish",
+ "msg_type": "status_update",
+ "trip_id": null,
+ "fields": {
+  "location": "Lasalgaon",
+  "truck_no": "MH41AK7788"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.45,
+ "draft_text": "Namaste, aap kaun bol rahe hain? Gaadi MH41AK7788 ka kaunsa trip hai? Ye number hamare driver list mein nahi hai, isliye confirm karna zaroori hai. Kripya apna naam aur trip ki details bhejiye. (Human approval ke bina na bhejein.)"
+}

@@ -1,0 +1,14 @@
+{
+ "language": "pa",
+ "msg_type": "status_update",
+ "trip_id": "T1",
+ "fields": {
+  "location": "Nashik (passed, going ahead)",
+  "truck_no": "MH15GH4521",
+  "issue": "Position conflicts with earlier records: Sendhwa toll for MH15GH4521 dated 05/12 16:02 (M16) and Nashik departure at 07:33 today (S004). Confirm location and the toll date. ETA was Indore 06/12 10:00, so the truck is likely to run late."
+ },
+ "action_type": "record_evidence",
+ "amount_inr": null,
+ "confidence": 0.7,
+ "draft_text": ""
+}

@@ -1,0 +1,15 @@
+{
+ "model": "google/madlad400-3b-mt",
+ "text": "Brother Dhule's brake has failed, mistri has called",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 20,
+  "completion_tokens": 15,
+  "total_tokens": 35,
+  "credits_charged": 10,
+  "rate_book_version": "2026-12-03-production-bootstrap-v70",
+  "credits_charged_decimal": "10.000000"
+ },
+ "attempt_id": "f9eefdb0dbde4fc693c7879d1aecef3f",
+ "ttft_ms": 254.28666700003077
+}

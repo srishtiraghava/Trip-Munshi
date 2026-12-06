@@ -1,0 +1,13 @@
+{
+ "language": "en",
+ "msg_type": "other",
+ "trip_id": "T5",
+ "fields": {
+  "truck_no": "MH12PQ3345",
+  "issue": "bare acknowledgment 'ok', no content"
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.4,
+ "draft_text": ""
+}

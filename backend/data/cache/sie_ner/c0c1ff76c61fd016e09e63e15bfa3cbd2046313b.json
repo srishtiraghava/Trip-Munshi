@@ -1,0 +1,25 @@
+{
+ "entities": [
+  {
+   "text": "Dust",
+   "label": "goods",
+   "score": 0.51611328125,
+   "start": 34,
+   "end": 38,
+   "bbox": null
+  },
+  {
+   "text": "food",
+   "label": "goods",
+   "score": 0.61767578125,
+   "start": 48,
+   "end": 52,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

@@ -1,0 +1,33 @@
+{
+ "entities": [
+  {
+   "text": "NH-52",
+   "label": "location",
+   "score": 0.56298828125,
+   "start": 19,
+   "end": 24,
+   "bbox": null
+  },
+  {
+   "text": "MH15GH4521",
+   "label": "truck number",
+   "score": 0.51513671875,
+   "start": 34,
+   "end": 44,
+   "bbox": null
+  },
+  {
+   "text": "₹785",
+   "label": "money amount",
+   "score": 0.87646484375,
+   "start": 67,
+   "end": 71,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

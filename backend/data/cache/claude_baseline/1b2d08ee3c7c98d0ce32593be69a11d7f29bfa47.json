@@ -1,0 +1,14 @@
+{
+ "language": "hi",
+ "msg_type": "shortage_claim",
+ "trip_id": null,
+ "fields": {
+  "location": "Indore",
+  "shortage_kg": 200,
+  "issue": "Consignee Sharma Traders claims 200 kg short for 'kal wali gaadi'. Six shortage claims from this party today (150, 200, 250, 250, 300, 300 kg), all for the same unnamed truck. Truck number and slip number not given. Candidate trips T1 (MH15GH4521, ETA 6 Dec) and T4 (MH15EF2210, ETA 4 Dec) are both to Sharma in Indore, and no weighbridge slip is on file to contradict the claim."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.5,
+ "draft_text": "नमस्ते, आपका संदेश मिला। कृपया बताइए कि कौन सी गाड़ी (ट्रक नंबर) और कितने किलो का माल है। हमारे कांटे की पर्ची (slip) जांचकर आपको जल्द जवाब देंगे। (Draft only: do not send until owner approves.)"
+}

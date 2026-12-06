@@ -1,0 +1,17 @@
+{
+ "entities": [
+  {
+   "text": "Lonavala",
+   "label": "city",
+   "score": 0.93115234375,
+   "start": 0,
+   "end": 8,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

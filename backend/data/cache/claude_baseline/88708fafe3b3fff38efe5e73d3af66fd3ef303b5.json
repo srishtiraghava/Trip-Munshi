@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "breakdown_delay",
+ "trip_id": "T1",
+ "fields": {
+  "location": "Dhule",
+  "truck_no": "MH15GH4521",
+  "issue": "tyre puncture near Dhule, tyre being changed"
+ },
+ "action_type": "consignee_warning",
+ "amount_inr": null,
+ "confidence": 0.85,
+ "draft_text": "नमस्ते, Sharma Traders जी। आपका माल (ट्रक MH15GH4521, Nashik से Indore) रास्ते में Dhule के पास टायर पंक्चर होने के कारण कुछ देरी से चल रहा है। ड्राइवर टायर बदल रहे हैं। नया अनुमानित समय (ETA) हम जल्द सूचित करेंगे। असुविधा के लिए खेद है। धन्यवाद, Mahalaxmi Agro Traders की ओर से transport desk।"
+}

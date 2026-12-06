@@ -1,0 +1,20 @@
+{
+ "language": "hinglish",
+ "msg_type": "breakdown_delay",
+ "trip_id": null,
+ "fields": {
+  "location": "Nashik",
+  "truck_no": null,
+  "issue": "brake failure reported near Nashik, mechanic called (sarcastic wording, no truck number given)",
+  "net_weight_kg": null,
+  "gross_weight_kg": null,
+  "tare_weight_kg": null,
+  "slip_no": null,
+  "amount_inr": null,
+  "shortage_kg": null
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.35,
+ "draft_text": "Sunil bhai, aapka message mila. Kaunsi gaadi hai (truck number batayein) aur abhi kahan ho? Brake ki problem kitni badi hai, mistri ne kya bola? Gaadi kab tak chalne layak hogi? Jaldi batayein taaki customer ko sahi update de sakein."
+}

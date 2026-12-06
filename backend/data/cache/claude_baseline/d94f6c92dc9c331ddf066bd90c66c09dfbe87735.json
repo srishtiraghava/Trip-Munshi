@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "breakdown_delay",
+ "trip_id": "T3",
+ "fields": {
+  "location": "Malegaon",
+  "truck_no": "MH15JK9034",
+  "issue": "brake failure near Malegaon, mechanic called"
+ },
+ "action_type": "consignee_warning",
+ "amount_inr": null,
+ "confidence": 0.75,
+ "draft_text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ। ਮਹਾਜਨ ਕੋਲਡ ਸਟੋਰੇਜ, ਜਲਗਾਓਂ ਵੱਲੋਂ ਸੂਚਨਾ: ਟਰੱਕ MH15JK9034 (ਅਨਾਰ ਦਾ ਲੋਡ) ਮਾਲੇਗਾਂਵ ਨੇੜੇ ਬ੍ਰੇਕ ਫੇਲ ਹੋਣ ਕਾਰਨ ਰੁਕ ਗਿਆ ਹੈ। ਮਕੈਨਿਕ ਬੁਲਾਇਆ ਗਿਆ ਹੈ। ਇਸ ਕਾਰਨ ਡਿਲੀਵਰੀ ਵਿੱਚ ਦੇਰੀ ਹੋ ਸਕਦੀ ਹੈ। ਮੁਰੰਮਤ ਤੋਂ ਬਾਅਦ ਅਗਲੀ ਜਾਣਕਾਰੀ ਦਿੱਤੀ ਜਾਵੇਗੀ। ਅਸੁਵਿਧਾ ਲਈ ਖ਼ੇਦ ਹੈ। ਧੰਨਵਾਦ।"
+}

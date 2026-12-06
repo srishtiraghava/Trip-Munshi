@@ -1,0 +1,15 @@
+{
+ "model": "google/madlad400-3b-mt",
+ "text": "We're out of Lasalgaon, brother, everything's fine.",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 15,
+  "completion_tokens": 16,
+  "total_tokens": 31,
+  "credits_charged": 10,
+  "rate_book_version": "2026-12-03-production-bootstrap-v70",
+  "credits_charged_decimal": "10.000000"
+ },
+ "attempt_id": "976c2f105f704e949e74f8ba6d8c78a8",
+ "ttft_ms": 262.71083500000003
+}

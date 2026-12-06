@@ -1,0 +1,7 @@
+{
+ "back_translation": "Namaste, Sharma Traders. You have claimed a shortage of 200 kg for truck MH15EF2210. Our slip number 4471 records the net weight as 24850 kg. Therefore this 200 kg claim cannot be accepted. Please check the slip and confirm. Thank you. – Shri Sai Roadlines, Nashik",
+ "fluency": 5,
+ "politeness": 4,
+ "faithfulness": 5,
+ "issues": "1) Whose slip is 'हमारी पर्ची' is clear only from the sign-off, not from the text; it could be read as a weighbridge or dispatch slip, and the message never names it. 2) The message does not say when the claim was made or reference a claim or invoice number, which makes it harder to act on. 3) 'स्वीकार नहीं किया जा सकता' is firm; a softer opener such as 'आपके दावे के संबंध में' or 'आपके पत्र के अनुसार' would read as more courteous. 4) No next step is stated beyond 'confirm', so it is unclear whether the sender expects the claim to be withdrawn or a joint recount to follow."
+}

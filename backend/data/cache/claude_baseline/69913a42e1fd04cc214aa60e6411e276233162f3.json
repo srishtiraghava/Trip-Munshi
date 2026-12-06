@@ -1,0 +1,14 @@
+{
+ "language": "hinglish",
+ "msg_type": "breakdown_delay",
+ "trip_id": "T5",
+ "fields": {
+  "location": "Aurangabad (ahead)",
+  "truck_no": "MH12PQ3345",
+  "issue": "Police road blockade ahead of Aurangabad, about 4 hours of traffic jam (sarcastic phrasing)"
+ },
+ "action_type": "record_evidence",
+ "amount_inr": null,
+ "confidence": 0.8,
+ "draft_text": ""
+}

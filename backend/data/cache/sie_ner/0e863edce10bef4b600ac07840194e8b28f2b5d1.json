@@ -1,0 +1,17 @@
+{
+ "entities": [
+  {
+   "text": "Saab",
+   "label": "company",
+   "score": 0.94287109375,
+   "start": 39,
+   "end": 43,
+   "bbox": null
+  }
+ ],
+ "relations": [],
+ "classifications": [],
+ "objects": [],
+ "id": "item-0",
+ "model": "urchade/gliner_multi-v2.1"
+}

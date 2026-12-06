@@ -1,0 +1,14 @@
+{
+ "language": "hi",
+ "msg_type": "breakdown_delay",
+ "trip_id": "T5",
+ "fields": {
+  "location": "Ahead of Aurangabad",
+  "truck_no": "MH12PQ3345",
+  "issue": "Police-blocked road, about 3 hours jam. Near-identical to S044 sent at 23:38, so this may be a repeat. T5 ETA (06 Dec 12:00) has already passed."
+ },
+ "action_type": "ask_human",
+ "amount_inr": null,
+ "confidence": 0.6,
+ "draft_text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ। ਟਰੱਕ MH12PQ3345 (ਸਟੀਲ ਰਾਡ, Pune ਤੋਂ Nagpur) ਔਰੰਗਾਬਾਦ ਕੋਲ ਪੁਲਿਸ ਵੱਲੋਂ ਸੜਕ ਬੰਦ ਹੋਣ ਕਾਰਨ ਲਗਭਗ 3 ਘੰਟੇ ਜਾਮ ਵਿੱਚ ਫਸਿਆ ਹੈ। ਇਸ ਕਾਰਨ ਡਿਲਿਵਰੀ ਵਿੱਚ ਦੇਰੀ ਹੋਵੇਗੀ। ਅਸੀਂ ਸਥਿਤੀ 'ਤੇ ਨਜ਼ਰ ਰੱਖ ਰਹੇ ਹਾਂ ਅਤੇ ਅਪਡੇਟ ਦੇਵਾਂਗੇ। ਧੰਨਵਾਦ।"
+}
