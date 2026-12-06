@@ -1,21 +1,21 @@
 {
   "parties": [
     {"id": "P-MAHA", "name": "Mahalaxmi Agro Traders", "role": "customer", "phone": "+919000000011", "language": "hi", "tone": "warm", "city": "Nashik"},
-    {"id": "P-PATIL", "name": "Patil Onion Company", "role": "customer", "phone": "+919000000012", "language": "mr", "tone": "warm", "city": "Lasalgaon"},
+    {"id": "P-PATIL", "name": "Patil Onion Company", "role": "customer", "phone": "+919000000012", "language": "pa", "tone": "warm", "city": "Lasalgaon"},
     {"id": "P-DECCAN", "name": "Deccan Steel Pvt Ltd", "role": "customer", "phone": "+919000000013", "language": "en", "tone": "formal", "city": "Pune"},
 
     {"id": "P-SHARMA", "name": "Sharma Traders", "role": "consignee", "phone": "+919000000021", "language": "hi", "tone": "formal", "city": "Indore"},
     {"id": "P-KHAN", "name": "Khan Brothers", "role": "consignee", "phone": "+919000000022", "language": "hi", "tone": "formal", "city": "Surat"},
-    {"id": "P-MAHAJAN", "name": "Mahajan Cold Storage", "role": "consignee", "phone": "+919000000023", "language": "mr", "tone": "formal", "city": "Jalgaon"},
-    {"id": "P-VIDARBHA", "name": "Vidarbha Infra Projects", "role": "consignee", "phone": "+919000000024", "language": "mr", "tone": "formal", "city": "Nagpur"},
+    {"id": "P-MAHAJAN", "name": "Mahajan Cold Storage", "role": "consignee", "phone": "+919000000023", "language": "pa", "tone": "formal", "city": "Jalgaon"},
+    {"id": "P-VIDARBHA", "name": "Vidarbha Infra Projects", "role": "consignee", "phone": "+919000000024", "language": "pa", "tone": "formal", "city": "Nagpur"},
     {"id": "P-BHIWANDI", "name": "Bhiwandi Warehousing", "role": "consignee", "phone": "+919000000025", "language": "en", "tone": "formal", "city": "Bhiwandi"},
 
     {"id": "D-RAMESH", "name": "Ramesh Yadav", "role": "driver", "phone": "+919000000031", "language": "hi"},
-    {"id": "D-SUNIL", "name": "Sunil Pawar", "role": "driver", "phone": "+919000000032", "language": "mr"},
-    {"id": "D-GANESH", "name": "Ganesh Shinde", "role": "driver", "phone": "+919000000033", "language": "mr"},
+    {"id": "D-SUNIL", "name": "Sunil Pawar", "role": "driver", "phone": "+919000000032", "language": "pa"},
+    {"id": "D-GANESH", "name": "Ganesh Shinde", "role": "driver", "phone": "+919000000033", "language": "pa"},
     {"id": "D-MOHAN", "name": "Mohan Lal", "role": "driver", "phone": "+919000000034", "language": "hi"},
     {"id": "D-IMRAN", "name": "Imran Shaikh", "role": "driver", "phone": "+919000000035", "language": "hinglish"},
-    {"id": "D-BALU", "name": "Balu Jadhav", "role": "driver", "phone": "+919000000036", "language": "mr"},
+    {"id": "D-BALU", "name": "Balu Jadhav", "role": "driver", "phone": "+919000000036", "language": "pa"},
 
     {"id": "P-RAJU", "name": "Raju (fleet supervisor)", "role": "owner", "phone": "+919000000099", "language": "hi"}
   ],
@@ -26,7 +26,7 @@
      "notes": "Old relationship (8 yrs). Seth prefers phone calls; munshi sends WhatsApp in Hindi."},
     {"id": "K-PATIL", "customer_id": "P-PATIL", "free_waiting_hours": 24, "detention_rate_per_day": 1200, "credit_days": 30,
      "shortage_tolerance_pct": 1.0, "late_grace_hours": 24, "late_penalty_per_day": 0,
-     "notes": "Seasonal onion loads. Pays late but always pays. Marathi only."},
+     "notes": "Seasonal onion loads. Pays late but always pays. Punjabi only."},
     {"id": "K-DECCAN", "customer_id": "P-DECCAN", "free_waiting_hours": 12, "detention_rate_per_day": 2400, "credit_days": 45,
      "shortage_tolerance_pct": 0.2, "late_grace_hours": 6, "late_penalty_per_day": 2000,
      "notes": "Corporate. Written English, invoice numbers required, strict penalties both ways."}

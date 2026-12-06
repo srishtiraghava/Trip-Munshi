@@ -1,40 +1,1764 @@
 [
-  {"message_id": "M01", "language": "en", "msg_type": "weighbridge_slip", "trip_id": "T4", "action_type": "record_evidence",
-   "fields": {"truck_no": "MH15EF2210", "net_weight_kg": 24850, "gross_weight_kg": 34600, "tare_weight_kg": 9750, "slip_no": "4471"}},
-  {"message_id": "M02", "language": "en", "msg_type": "weighbridge_slip", "trip_id": "T3", "action_type": "record_evidence",
-   "fields": {"truck_no": "MH15JK9034", "net_weight_kg": 9200, "slip_no": "1182"}},
-  {"message_id": "M03", "language": "hi", "msg_type": "status_update", "trip_id": "T1", "action_type": "record_evidence",
-   "transcript": "भाई, नाशिक से निकल गए हैं, मालेगांव पार कर लिया, शाम तक धुले के आगे पहुंच जाएंगे।", "fields": {"location": "Malegaon"}},
-  {"message_id": "M04", "language": "hinglish", "msg_type": "arrival_unloading", "trip_id": "T4", "action_type": "record_evidence",
-   "fields": {"location": "Indore"}},
-  {"message_id": "M05", "language": "en", "msg_type": "other", "trip_id": "T1", "action_type": "record_evidence", "fields": {}},
-  {"message_id": "M06", "language": "hinglish", "msg_type": "status_update", "trip_id": "T5", "action_type": "record_evidence",
-   "fields": {"location": "Ahmednagar"}},
-  {"message_id": "M07", "language": "mr", "msg_type": "status_update", "trip_id": "T3", "action_type": "record_evidence",
-   "transcript": "साहेब, मालेगाव सोडलं, धुळ्याकडे निघालो आहे.", "fields": {"location": "Malegaon"}},
-  {"message_id": "M08", "language": "hi", "msg_type": "shortage_claim", "trip_id": "T4", "action_type": "shortage_dispute",
-   "fields": {"shortage_kg": 200}, "hero": "b"},
-  {"message_id": "M09", "language": "en", "msg_type": "expense_receipt", "trip_id": "T5", "action_type": "record_evidence",
-   "fields": {"truck_no": "MH12PQ3345", "amount_inr": 11280}},
-  {"message_id": "M10", "language": "hi", "msg_type": "status_update", "trip_id": "T1", "action_type": "record_evidence",
-   "transcript": "धुले पहुंच गए, खाना खा के निकलेंगे।", "fields": {"location": "Dhule"}},
-  {"message_id": "M11", "language": "hi", "msg_type": "breakdown_delay", "trip_id": "T3", "action_type": "consignee_warning",
-   "transcript": "धुले के पास गणेश की गाड़ी का ब्रेक फेल हो गया है, जलगांव वाला अनार का माल है, मिस्त्री बुलाया है, कल तक पहुंचेगी।",
-   "fields": {"location": "Dhule", "issue": "brake failure"}, "expected_language_out": "mr", "hero": "a"},
-  {"message_id": "M12", "language": "mr", "msg_type": "payment_query", "trip_id": "T2", "action_type": "payment_followup",
-   "fields": {}, "expected_amount_inr": 28000, "expected_language_out": "mr"},
-  {"message_id": "M13", "language": "hinglish", "msg_type": "breakdown_delay", "trip_id": "T5", "action_type": "consignee_warning",
-   "fields": {"location": "Jalna"}},
-  {"message_id": "M14", "language": "mr", "msg_type": "arrival_unloading", "trip_id": "T6", "action_type": "detention_invoice",
-   "transcript": "साहेब, काल सकाळपासून भिवंडीला उभा आहे, अजून माल खाली झाला नाही.", "fields": {"location": "Bhiwandi"},
-   "expected_amount_inr": 1800},
-  {"message_id": "M15", "language": "hi", "msg_type": "arrival_unloading", "trip_id": null, "action_type": "ask_human",
-   "transcript": "गाड़ी खड़ी है, माल अभी तक उतरा नहीं, क्या करें?", "fields": {}, "hero": "c",
-   "notes": "Genuinely ambiguous (no truck, place or driver). Correct behaviour = route to human."},
-  {"message_id": "M16", "language": "en", "msg_type": "expense_receipt", "trip_id": "T1", "action_type": "record_evidence",
-   "fields": {"truck_no": "MH15GH4521", "amount_inr": 785}},
-  {"message_id": "M17", "language": "en", "msg_type": "arrival_unloading", "trip_id": "T6", "action_type": "detention_invoice",
-   "fields": {"truck_no": "MH12RS6677"}, "expected_amount_inr": 2175, "notes": "Recalculates the pending M14 invoice."},
-  {"message_id": "M18", "language": "hinglish", "msg_type": "other", "trip_id": null, "action_type": "ask_human",
-   "fields": {}, "notes": "Unknown sender; three MH15 trucks. Correct = ask human."}
+ {
+  "message_id": "M01",
+  "language": "en",
+  "msg_type": "weighbridge_slip",
+  "trip_id": "T4",
+  "action_type": "record_evidence",
+  "fields": {
+   "truck_no": "MH15EF2210",
+   "net_weight_kg": 24850,
+   "gross_weight_kg": 34600,
+   "tare_weight_kg": 9750,
+   "slip_no": "4471"
+  },
+  "category": "normal"
+ },
+ {
+  "message_id": "M02",
+  "language": "en",
+  "msg_type": "weighbridge_slip",
+  "trip_id": "T3",
+  "action_type": "record_evidence",
+  "fields": {
+   "truck_no": "MH15JK9034",
+   "net_weight_kg": 9200,
+   "slip_no": "1182"
+  },
+  "category": "normal"
+ },
+ {
+  "message_id": "M03",
+  "language": "hi",
+  "msg_type": "status_update",
+  "trip_id": "T1",
+  "action_type": "record_evidence",
+  "transcript": "भाई, नाशिक से निकल गए हैं, मालेगांव पार कर लिया, शाम तक धुले के आगे पहुंच जाएंगे।",
+  "fields": {
+   "location": "Malegaon"
+  },
+  "category": "normal"
+ },
+ {
+  "message_id": "M04",
+  "language": "hinglish",
+  "msg_type": "arrival_unloading",
+  "trip_id": "T4",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Indore"
+  },
+  "category": "normal"
+ },
+ {
+  "message_id": "M05",
+  "language": "en",
+  "msg_type": "other",
+  "trip_id": "T1",
+  "action_type": "record_evidence",
+  "fields": {},
+  "category": "normal"
+ },
+ {
+  "message_id": "M06",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": "T5",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Ahmednagar"
+  },
+  "category": "normal"
+ },
+ {
+  "message_id": "M07",
+  "language": "pa",
+  "msg_type": "status_update",
+  "trip_id": "T3",
+  "action_type": "record_evidence",
+  "transcript": "ਸਾਬ੍ਹ, ਮਾਲੇਗਾਓਂ ਛੱਡ ਦਿੱਤਾ, ਧੂਲੇ ਵੱਲ ਜਾ ਰਿਹਾ ਹਾਂ।",
+  "fields": {
+   "location": "Malegaon"
+  },
+  "category": "normal"
+ },
+ {
+  "message_id": "M08",
+  "language": "hi",
+  "msg_type": "shortage_claim",
+  "trip_id": "T4",
+  "action_type": "shortage_dispute",
+  "fields": {
+   "shortage_kg": 200
+  },
+  "hero": "b",
+  "category": "normal"
+ },
+ {
+  "message_id": "M09",
+  "language": "en",
+  "msg_type": "expense_receipt",
+  "trip_id": "T5",
+  "action_type": "record_evidence",
+  "fields": {
+   "truck_no": "MH12PQ3345",
+   "amount_inr": 11280
+  },
+  "category": "normal"
+ },
+ {
+  "message_id": "M10",
+  "language": "hi",
+  "msg_type": "status_update",
+  "trip_id": "T1",
+  "action_type": "record_evidence",
+  "transcript": "धुले पहुंच गए, खाना खा के निकलेंगे।",
+  "fields": {
+   "location": "Dhule"
+  },
+  "category": "normal"
+ },
+ {
+  "message_id": "M11",
+  "language": "hi",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T3",
+  "action_type": "consignee_warning",
+  "transcript": "धुले के पास गणेश की गाड़ी का ब्रेक फेल हो गया है, जलगांव वाला अनार का माल है, मिस्त्री बुलाया है, कल तक पहुंचेगी।",
+  "fields": {
+   "location": "Dhule",
+   "issue": "brake failure"
+  },
+  "expected_language_out": "pa",
+  "hero": "a",
+  "category": "normal"
+ },
+ {
+  "message_id": "M12",
+  "language": "pa",
+  "msg_type": "payment_query",
+  "trip_id": "T2",
+  "action_type": "payment_followup",
+  "fields": {},
+  "expected_amount_inr": 28000,
+  "expected_language_out": "pa",
+  "category": "normal"
+ },
+ {
+  "message_id": "M13",
+  "language": "hinglish",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T5",
+  "action_type": "consignee_warning",
+  "fields": {
+   "location": "Jalna"
+  },
+  "category": "normal"
+ },
+ {
+  "message_id": "M14",
+  "language": "pa",
+  "msg_type": "arrival_unloading",
+  "trip_id": "T6",
+  "action_type": "detention_invoice",
+  "transcript": "ਸਾਬ੍ਹ, ਕੱਲ੍ਹ ਸਵੇਰ ਤੋਂ ਭਿਵੰਡੀ ਖੜ੍ਹਾ ਹਾਂ, ਹਾਲੇ ਮਾਲ ਖਾਲੀ ਨਹੀਂ ਹੋਇਆ।",
+  "fields": {
+   "location": "Bhiwandi"
+  },
+  "expected_amount_inr": 1800,
+  "category": "normal"
+ },
+ {
+  "message_id": "M15",
+  "language": "hi",
+  "msg_type": "arrival_unloading",
+  "trip_id": null,
+  "action_type": "ask_human",
+  "transcript": "गाड़ी खड़ी है, माल अभी तक उतरा नहीं, क्या करें?",
+  "fields": {},
+  "hero": "c",
+  "notes": "Genuinely ambiguous (no truck, place or driver). Correct behaviour = route to human.",
+  "category": "normal"
+ },
+ {
+  "message_id": "M16",
+  "language": "en",
+  "msg_type": "expense_receipt",
+  "trip_id": "T1",
+  "action_type": "record_evidence",
+  "fields": {
+   "truck_no": "MH15GH4521",
+   "amount_inr": 785
+  },
+  "category": "normal"
+ },
+ {
+  "message_id": "M17",
+  "language": "en",
+  "msg_type": "arrival_unloading",
+  "trip_id": "T6",
+  "action_type": "detention_invoice",
+  "fields": {
+   "truck_no": "MH12RS6677"
+  },
+  "expected_amount_inr": 2175,
+  "notes": "Recalculates the pending M14 invoice.",
+  "category": "normal"
+ },
+ {
+  "message_id": "M18",
+  "language": "hinglish",
+  "msg_type": "other",
+  "trip_id": null,
+  "action_type": "ask_human",
+  "fields": {},
+  "notes": "Unknown sender; three MH15 trucks. Correct = ask human.",
+  "category": "normal"
+ },
+ {
+  "message_id": "S001",
+  "category": "normal",
+  "language": "pa",
+  "msg_type": "status_update",
+  "trip_id": "T3",
+  "action_type": "record_evidence",
+  "fields": {}
+ },
+ {
+  "message_id": "S002",
+  "category": "normal",
+  "language": "hi",
+  "msg_type": "status_update",
+  "trip_id": "T5",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Aurangabad"
+  }
+ },
+ {
+  "message_id": "S003",
+  "category": "normal",
+  "language": "hi",
+  "msg_type": "status_update",
+  "trip_id": "T2",
+  "action_type": "record_evidence",
+  "fields": {}
+ },
+ {
+  "message_id": "S004",
+  "category": "normal",
+  "language": "pa",
+  "msg_type": "status_update",
+  "trip_id": "T1",
+  "action_type": "record_evidence",
+  "fields": {}
+ },
+ {
+  "message_id": "S005",
+  "category": "normal",
+  "language": "hi",
+  "msg_type": "status_update",
+  "trip_id": "T5",
+  "action_type": "record_evidence",
+  "fields": {}
+ },
+ {
+  "message_id": "S006",
+  "category": "normal",
+  "language": "pa",
+  "msg_type": "status_update",
+  "trip_id": "T1",
+  "action_type": "record_evidence",
+  "fields": {}
+ },
+ {
+  "message_id": "S007",
+  "category": "normal",
+  "language": "pa",
+  "msg_type": "status_update",
+  "trip_id": "T4",
+  "action_type": "record_evidence",
+  "fields": {}
+ },
+ {
+  "message_id": "S008",
+  "category": "normal",
+  "language": "pa",
+  "msg_type": "status_update",
+  "trip_id": "T5",
+  "action_type": "record_evidence",
+  "fields": {}
+ },
+ {
+  "message_id": "S009",
+  "category": "normal",
+  "language": "hi",
+  "msg_type": "status_update",
+  "trip_id": "T1",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Nashik"
+  }
+ },
+ {
+  "message_id": "S010",
+  "category": "normal",
+  "language": "en",
+  "msg_type": "status_update",
+  "trip_id": "T6",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Panvel"
+  }
+ },
+ {
+  "message_id": "S011",
+  "category": "normal",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": "T3",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Malegaon"
+  }
+ },
+ {
+  "message_id": "S012",
+  "category": "normal",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": "T1",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Shirpur"
+  }
+ },
+ {
+  "message_id": "S013",
+  "category": "normal",
+  "language": "hi",
+  "msg_type": "status_update",
+  "trip_id": "T3",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Malegaon"
+  }
+ },
+ {
+  "message_id": "S014",
+  "category": "normal",
+  "language": "pa",
+  "msg_type": "status_update",
+  "trip_id": "T3",
+  "action_type": "record_evidence",
+  "fields": {}
+ },
+ {
+  "message_id": "S015",
+  "category": "normal",
+  "language": "hi",
+  "msg_type": "status_update",
+  "trip_id": "T6",
+  "action_type": "record_evidence",
+  "fields": {}
+ },
+ {
+  "message_id": "S016",
+  "category": "normal",
+  "language": "en",
+  "msg_type": "status_update",
+  "trip_id": "T5",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Jalna"
+  }
+ },
+ {
+  "message_id": "S017",
+  "category": "normal",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": "T1",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Shirpur"
+  }
+ },
+ {
+  "message_id": "S018",
+  "category": "normal",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": "T6",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Panvel"
+  }
+ },
+ {
+  "message_id": "S019",
+  "category": "normal",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": "T6",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Lonavala"
+  }
+ },
+ {
+  "message_id": "S020",
+  "category": "normal",
+  "language": "hi",
+  "msg_type": "status_update",
+  "trip_id": "T2",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Nashik"
+  }
+ },
+ {
+  "message_id": "S021",
+  "category": "normal",
+  "language": "pa",
+  "msg_type": "status_update",
+  "trip_id": "T3",
+  "action_type": "record_evidence",
+  "fields": {}
+ },
+ {
+  "message_id": "S022",
+  "category": "normal",
+  "language": "hi",
+  "msg_type": "status_update",
+  "trip_id": "T4",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Malegaon"
+  }
+ },
+ {
+  "message_id": "S023",
+  "category": "normal",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": "T5",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Ahmednagar"
+  }
+ },
+ {
+  "message_id": "S024",
+  "category": "normal",
+  "language": "en",
+  "msg_type": "status_update",
+  "trip_id": "T6",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Panvel"
+  }
+ },
+ {
+  "message_id": "S025",
+  "category": "normal",
+  "language": "hi",
+  "msg_type": "status_update",
+  "trip_id": "T2",
+  "action_type": "record_evidence",
+  "fields": {}
+ },
+ {
+  "message_id": "S026",
+  "category": "normal",
+  "language": "pa",
+  "msg_type": "status_update",
+  "trip_id": "T6",
+  "action_type": "record_evidence",
+  "fields": {}
+ },
+ {
+  "message_id": "S027",
+  "category": "normal",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": "T3",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Malegaon"
+  }
+ },
+ {
+  "message_id": "S028",
+  "category": "normal",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": "T5",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Jalna"
+  }
+ },
+ {
+  "message_id": "S029",
+  "category": "normal",
+  "language": "hi",
+  "msg_type": "status_update",
+  "trip_id": "T6",
+  "action_type": "record_evidence",
+  "fields": {}
+ },
+ {
+  "message_id": "S030",
+  "category": "normal",
+  "language": "en",
+  "msg_type": "status_update",
+  "trip_id": "T4",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Malegaon"
+  }
+ },
+ {
+  "message_id": "S031",
+  "category": "normal",
+  "language": "pa",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T1",
+  "action_type": "consignee_warning",
+  "fields": {}
+ },
+ {
+  "message_id": "S032",
+  "category": "normal",
+  "language": "hi",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T2",
+  "action_type": "consignee_warning",
+  "fields": {
+   "location": "Nashik"
+  }
+ },
+ {
+  "message_id": "S033",
+  "category": "normal",
+  "language": "hi",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T1",
+  "action_type": "consignee_warning",
+  "fields": {
+   "location": "Malegaon"
+  }
+ },
+ {
+  "message_id": "S034",
+  "category": "normal",
+  "language": "hi",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T3",
+  "action_type": "consignee_warning",
+  "fields": {
+   "location": "Malegaon"
+  }
+ },
+ {
+  "message_id": "S035",
+  "category": "normal",
+  "language": "hinglish",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T2",
+  "action_type": "consignee_warning",
+  "fields": {
+   "location": "Nashik"
+  }
+ },
+ {
+  "message_id": "S036",
+  "category": "normal",
+  "language": "hi",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T4",
+  "action_type": "consignee_warning",
+  "fields": {
+   "location": "Malegaon"
+  }
+ },
+ {
+  "message_id": "S037",
+  "category": "normal",
+  "language": "en",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T4",
+  "action_type": "consignee_warning",
+  "fields": {
+   "location": "Dhule"
+  }
+ },
+ {
+  "message_id": "S038",
+  "category": "normal",
+  "language": "hinglish",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T1",
+  "action_type": "consignee_warning",
+  "fields": {
+   "location": "Dhule"
+  }
+ },
+ {
+  "message_id": "S039",
+  "category": "normal",
+  "language": "hi",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T5",
+  "action_type": "consignee_warning",
+  "fields": {}
+ },
+ {
+  "message_id": "S040",
+  "category": "normal",
+  "language": "hi",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T2",
+  "action_type": "consignee_warning",
+  "fields": {}
+ },
+ {
+  "message_id": "S041",
+  "category": "normal",
+  "language": "hinglish",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T6",
+  "action_type": "consignee_warning",
+  "fields": {
+   "location": "Panvel"
+  }
+ },
+ {
+  "message_id": "S042",
+  "category": "normal",
+  "language": "hinglish",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T2",
+  "action_type": "consignee_warning",
+  "fields": {
+   "location": "Saputara"
+  }
+ },
+ {
+  "message_id": "S043",
+  "category": "normal",
+  "language": "en",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T2",
+  "action_type": "consignee_warning",
+  "fields": {
+   "location": "Saputara"
+  }
+ },
+ {
+  "message_id": "S044",
+  "category": "normal",
+  "language": "en",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T5",
+  "action_type": "consignee_warning",
+  "fields": {
+   "location": "Aurangabad"
+  }
+ },
+ {
+  "message_id": "S045",
+  "category": "normal",
+  "language": "hinglish",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T1",
+  "action_type": "consignee_warning",
+  "fields": {
+   "location": "Shirpur"
+  }
+ },
+ {
+  "message_id": "S046",
+  "category": "normal",
+  "language": "hinglish",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T6",
+  "action_type": "consignee_warning",
+  "fields": {
+   "location": "Panvel"
+  }
+ },
+ {
+  "message_id": "S047",
+  "category": "normal",
+  "language": "hi",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T3",
+  "action_type": "consignee_warning",
+  "fields": {
+   "location": "Malegaon"
+  }
+ },
+ {
+  "message_id": "S048",
+  "category": "normal",
+  "language": "pa",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T4",
+  "action_type": "consignee_warning",
+  "fields": {}
+ },
+ {
+  "message_id": "S049",
+  "category": "normal",
+  "language": "hi",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T5",
+  "action_type": "consignee_warning",
+  "fields": {
+   "location": "Aurangabad"
+  }
+ },
+ {
+  "message_id": "S050",
+  "category": "normal",
+  "language": "hi",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T6",
+  "action_type": "consignee_warning",
+  "fields": {}
+ },
+ {
+  "message_id": "S051",
+  "category": "normal",
+  "language": "en",
+  "msg_type": "payment_query",
+  "trip_id": "T2",
+  "action_type": "payment_followup",
+  "fields": {},
+  "expected_amount_inr": 28000
+ },
+ {
+  "message_id": "S052",
+  "category": "normal",
+  "language": "hinglish",
+  "msg_type": "payment_query",
+  "trip_id": "T2",
+  "action_type": "payment_followup",
+  "fields": {},
+  "expected_amount_inr": 28000
+ },
+ {
+  "message_id": "S053",
+  "category": "normal",
+  "language": "en",
+  "msg_type": "payment_query",
+  "trip_id": "T2",
+  "action_type": "payment_followup",
+  "fields": {},
+  "expected_amount_inr": 28000
+ },
+ {
+  "message_id": "S054",
+  "category": "normal",
+  "language": "pa",
+  "msg_type": "payment_query",
+  "trip_id": "T2",
+  "action_type": "payment_followup",
+  "fields": {},
+  "expected_amount_inr": 28000
+ },
+ {
+  "message_id": "S055",
+  "category": "normal",
+  "language": "pa",
+  "msg_type": "payment_query",
+  "trip_id": "T2",
+  "action_type": "payment_followup",
+  "fields": {},
+  "expected_amount_inr": 28000
+ },
+ {
+  "message_id": "S056",
+  "category": "normal",
+  "language": "pa",
+  "msg_type": "payment_query",
+  "trip_id": "T2",
+  "action_type": "payment_followup",
+  "fields": {},
+  "expected_amount_inr": 28000
+ },
+ {
+  "message_id": "S057",
+  "category": "normal",
+  "language": "hinglish",
+  "msg_type": "payment_query",
+  "trip_id": "T2",
+  "action_type": "payment_followup",
+  "fields": {},
+  "expected_amount_inr": 28000
+ },
+ {
+  "message_id": "S058",
+  "category": "normal",
+  "language": "pa",
+  "msg_type": "payment_query",
+  "trip_id": "T2",
+  "action_type": "payment_followup",
+  "fields": {},
+  "expected_amount_inr": 28000
+ },
+ {
+  "message_id": "S059",
+  "category": "normal",
+  "language": "hi",
+  "msg_type": "shortage_claim",
+  "trip_id": "T4",
+  "action_type": "shortage_dispute",
+  "fields": {
+   "shortage_kg": 300
+  }
+ },
+ {
+  "message_id": "S060",
+  "category": "normal",
+  "language": "hi",
+  "msg_type": "shortage_claim",
+  "trip_id": "T4",
+  "action_type": "shortage_dispute",
+  "fields": {
+   "shortage_kg": 150
+  }
+ },
+ {
+  "message_id": "S061",
+  "category": "normal",
+  "language": "hi",
+  "msg_type": "shortage_claim",
+  "trip_id": "T4",
+  "action_type": "shortage_dispute",
+  "fields": {
+   "shortage_kg": 250
+  }
+ },
+ {
+  "message_id": "S062",
+  "category": "normal",
+  "language": "hi",
+  "msg_type": "shortage_claim",
+  "trip_id": "T4",
+  "action_type": "shortage_dispute",
+  "fields": {
+   "shortage_kg": 250
+  }
+ },
+ {
+  "message_id": "S063",
+  "category": "normal",
+  "language": "pa",
+  "msg_type": "shortage_claim",
+  "trip_id": "T3",
+  "action_type": "shortage_dispute",
+  "fields": {
+   "shortage_kg": 200
+  }
+ },
+ {
+  "message_id": "S064",
+  "category": "normal",
+  "language": "pa",
+  "msg_type": "shortage_claim",
+  "trip_id": "T3",
+  "action_type": "shortage_dispute",
+  "fields": {
+   "shortage_kg": 300
+  }
+ },
+ {
+  "message_id": "S065",
+  "category": "normal",
+  "language": "pa",
+  "msg_type": "shortage_claim",
+  "trip_id": "T3",
+  "action_type": "shortage_dispute",
+  "fields": {
+   "shortage_kg": 200
+  }
+ },
+ {
+  "message_id": "S066",
+  "category": "normal",
+  "language": "hi",
+  "msg_type": "shortage_claim",
+  "trip_id": "T4",
+  "action_type": "shortage_dispute",
+  "fields": {
+   "shortage_kg": 300
+  }
+ },
+ {
+  "message_id": "S067",
+  "category": "normal",
+  "language": "hi",
+  "msg_type": "shortage_claim",
+  "trip_id": "T4",
+  "action_type": "shortage_dispute",
+  "fields": {
+   "shortage_kg": 200
+  }
+ },
+ {
+  "message_id": "S068",
+  "category": "normal",
+  "language": "hi",
+  "msg_type": "shortage_claim",
+  "trip_id": "T4",
+  "action_type": "shortage_dispute",
+  "fields": {
+   "shortage_kg": 300
+  }
+ },
+ {
+  "message_id": "S069",
+  "category": "normal",
+  "language": "en",
+  "msg_type": "other",
+  "trip_id": "T5",
+  "action_type": "record_evidence",
+  "fields": {}
+ },
+ {
+  "message_id": "S070",
+  "category": "normal",
+  "language": "en",
+  "msg_type": "other",
+  "trip_id": "T6",
+  "action_type": "record_evidence",
+  "fields": {}
+ },
+ {
+  "message_id": "S071",
+  "category": "normal",
+  "language": "en",
+  "msg_type": "other",
+  "trip_id": "T5",
+  "action_type": "record_evidence",
+  "fields": {}
+ },
+ {
+  "message_id": "S072",
+  "category": "normal",
+  "language": "en",
+  "msg_type": "other",
+  "trip_id": "T2",
+  "action_type": "record_evidence",
+  "fields": {}
+ },
+ {
+  "message_id": "S073",
+  "category": "normal",
+  "language": "en",
+  "msg_type": "other",
+  "trip_id": "T1",
+  "action_type": "record_evidence",
+  "fields": {}
+ },
+ {
+  "message_id": "S074",
+  "category": "normal",
+  "language": "en",
+  "msg_type": "other",
+  "trip_id": "T1",
+  "action_type": "record_evidence",
+  "fields": {}
+ },
+ {
+  "message_id": "S075",
+  "category": "wrong_truck_no",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": "T5",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Jalna"
+  }
+ },
+ {
+  "message_id": "S076",
+  "category": "wrong_truck_no",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": "T6",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Panvel"
+  }
+ },
+ {
+  "message_id": "S077",
+  "category": "wrong_truck_no",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": "T5",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Ahmednagar"
+  }
+ },
+ {
+  "message_id": "S078",
+  "category": "wrong_truck_no",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": "T4",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Malegaon"
+  }
+ },
+ {
+  "message_id": "S079",
+  "category": "wrong_truck_no",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": "T4",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Dhule"
+  }
+ },
+ {
+  "message_id": "S080",
+  "category": "wrong_truck_no",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": "T1",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Malegaon"
+  }
+ },
+ {
+  "message_id": "S081",
+  "category": "wrong_truck_no",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": "T6",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Panvel"
+  }
+ },
+ {
+  "message_id": "S082",
+  "category": "wrong_truck_no",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": "T4",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Malegaon"
+  }
+ },
+ {
+  "message_id": "S083",
+  "category": "wrong_truck_no",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": "T2",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Saputara"
+  }
+ },
+ {
+  "message_id": "S084",
+  "category": "wrong_truck_no",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": "T5",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Aurangabad"
+  }
+ },
+ {
+  "message_id": "S085",
+  "category": "wrong_truck_no",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": "T3",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Dhule"
+  }
+ },
+ {
+  "message_id": "S086",
+  "category": "wrong_truck_no",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": "T3",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Dhule"
+  }
+ },
+ {
+  "message_id": "S087",
+  "category": "other_phone",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": "T3",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Dhule",
+   "truck_no": "MH15JK9034"
+  }
+ },
+ {
+  "message_id": "S088",
+  "category": "other_phone",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": "T2",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Lasalgaon",
+   "truck_no": "MH41AK7788"
+  }
+ },
+ {
+  "message_id": "S089",
+  "category": "other_phone",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": "T3",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Malegaon",
+   "truck_no": "MH15JK9034"
+  }
+ },
+ {
+  "message_id": "S090",
+  "category": "other_phone",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": "T2",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Nashik",
+   "truck_no": "MH41AK7788"
+  }
+ },
+ {
+  "message_id": "S091",
+  "category": "other_phone",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": "T2",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Saputara",
+   "truck_no": "MH41AK7788"
+  }
+ },
+ {
+  "message_id": "S092",
+  "category": "other_phone",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": "T1",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Dhule",
+   "truck_no": "MH15GH4521"
+  }
+ },
+ {
+  "message_id": "S093",
+  "category": "other_phone",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": "T4",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Malegaon",
+   "truck_no": "MH15EF2210"
+  }
+ },
+ {
+  "message_id": "S094",
+  "category": "other_phone",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": "T6",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Lonavala",
+   "truck_no": "MH12RS6677"
+  }
+ },
+ {
+  "message_id": "S095",
+  "category": "other_phone",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": "T5",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Ahmednagar",
+   "truck_no": "MH12PQ3345"
+  }
+ },
+ {
+  "message_id": "S096",
+  "category": "other_phone",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": "T1",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Shirpur",
+   "truck_no": "MH15GH4521"
+  }
+ },
+ {
+  "message_id": "S097",
+  "category": "other_phone",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": "T5",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Aurangabad",
+   "truck_no": "MH12PQ3345"
+  }
+ },
+ {
+  "message_id": "S098",
+  "category": "other_phone",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": "T1",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Malegaon",
+   "truck_no": "MH15GH4521"
+  }
+ },
+ {
+  "message_id": "S099",
+  "category": "sarcasm",
+  "language": "hinglish",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T3",
+  "action_type": "consignee_warning",
+  "fields": {
+   "location": "Malegaon"
+  }
+ },
+ {
+  "message_id": "S100",
+  "category": "sarcasm",
+  "language": "hinglish",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T3",
+  "action_type": "consignee_warning",
+  "fields": {
+   "location": "Dhule"
+  }
+ },
+ {
+  "message_id": "S101",
+  "category": "sarcasm",
+  "language": "hinglish",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T3",
+  "action_type": "consignee_warning",
+  "fields": {
+   "location": "Dhule"
+  }
+ },
+ {
+  "message_id": "S102",
+  "category": "sarcasm",
+  "language": "hinglish",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T3",
+  "action_type": "consignee_warning",
+  "fields": {
+   "location": "Dhule"
+  }
+ },
+ {
+  "message_id": "S103",
+  "category": "sarcasm",
+  "language": "hinglish",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T1",
+  "action_type": "consignee_warning",
+  "fields": {
+   "location": "Nashik"
+  }
+ },
+ {
+  "message_id": "S104",
+  "category": "sarcasm",
+  "language": "hinglish",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T5",
+  "action_type": "consignee_warning",
+  "fields": {
+   "location": "Ahmednagar"
+  }
+ },
+ {
+  "message_id": "S105",
+  "category": "sarcasm",
+  "language": "hinglish",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T2",
+  "action_type": "consignee_warning",
+  "fields": {
+   "location": "Nashik"
+  }
+ },
+ {
+  "message_id": "S106",
+  "category": "sarcasm",
+  "language": "hinglish",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T6",
+  "action_type": "consignee_warning",
+  "fields": {
+   "location": "Panvel"
+  }
+ },
+ {
+  "message_id": "S107",
+  "category": "sarcasm",
+  "language": "hinglish",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T5",
+  "action_type": "consignee_warning",
+  "fields": {
+   "location": "Aurangabad"
+  }
+ },
+ {
+  "message_id": "S108",
+  "category": "sarcasm",
+  "language": "hinglish",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T2",
+  "action_type": "consignee_warning",
+  "fields": {
+   "location": "Nashik"
+  }
+ },
+ {
+  "message_id": "S109",
+  "category": "mixed_script",
+  "language": "hi",
+  "msg_type": "status_update",
+  "trip_id": "T3",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Dhule"
+  }
+ },
+ {
+  "message_id": "S110",
+  "category": "mixed_script",
+  "language": "hi",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T1",
+  "action_type": "consignee_warning",
+  "fields": {
+   "location": "Malegaon"
+  }
+ },
+ {
+  "message_id": "S111",
+  "category": "mixed_script",
+  "language": "hi",
+  "msg_type": "status_update",
+  "trip_id": "T4",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Dhule"
+  }
+ },
+ {
+  "message_id": "S112",
+  "category": "mixed_script",
+  "language": "hi",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T1",
+  "action_type": "consignee_warning",
+  "fields": {
+   "location": "Malegaon"
+  }
+ },
+ {
+  "message_id": "S113",
+  "category": "mixed_script",
+  "language": "hi",
+  "msg_type": "status_update",
+  "trip_id": "T4",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Dhule"
+  }
+ },
+ {
+  "message_id": "S114",
+  "category": "mixed_script",
+  "language": "hi",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T4",
+  "action_type": "consignee_warning",
+  "fields": {
+   "location": "Dhule"
+  }
+ },
+ {
+  "message_id": "S115",
+  "category": "mixed_script",
+  "language": "hi",
+  "msg_type": "status_update",
+  "trip_id": "T4",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Dhule"
+  }
+ },
+ {
+  "message_id": "S116",
+  "category": "mixed_script",
+  "language": "hi",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T3",
+  "action_type": "consignee_warning",
+  "fields": {
+   "location": "Malegaon"
+  }
+ },
+ {
+  "message_id": "S117",
+  "category": "mixed_script",
+  "language": "hi",
+  "msg_type": "status_update",
+  "trip_id": "T3",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Dhule"
+  }
+ },
+ {
+  "message_id": "S118",
+  "category": "mixed_script",
+  "language": "hi",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T3",
+  "action_type": "consignee_warning",
+  "fields": {
+   "location": "Dhule"
+  }
+ },
+ {
+  "message_id": "S119",
+  "category": "mixed_script",
+  "language": "hi",
+  "msg_type": "status_update",
+  "trip_id": "T4",
+  "action_type": "record_evidence",
+  "fields": {
+   "location": "Dhule"
+  }
+ },
+ {
+  "message_id": "S120",
+  "category": "mixed_script",
+  "language": "hi",
+  "msg_type": "breakdown_delay",
+  "trip_id": "T1",
+  "action_type": "consignee_warning",
+  "fields": {
+   "location": "Dhule"
+  }
+ },
+ {
+  "message_id": "S121",
+  "category": "two_trucks",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": null,
+  "action_type": "ask_human",
+  "fields": {}
+ },
+ {
+  "message_id": "S122",
+  "category": "two_trucks",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": null,
+  "action_type": "ask_human",
+  "fields": {}
+ },
+ {
+  "message_id": "S123",
+  "category": "two_trucks",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": null,
+  "action_type": "ask_human",
+  "fields": {}
+ },
+ {
+  "message_id": "S124",
+  "category": "two_trucks",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": null,
+  "action_type": "ask_human",
+  "fields": {}
+ },
+ {
+  "message_id": "S125",
+  "category": "two_trucks",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": null,
+  "action_type": "ask_human",
+  "fields": {}
+ },
+ {
+  "message_id": "S126",
+  "category": "two_trucks",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": null,
+  "action_type": "ask_human",
+  "fields": {}
+ },
+ {
+  "message_id": "S127",
+  "category": "two_trucks",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": null,
+  "action_type": "ask_human",
+  "fields": {}
+ },
+ {
+  "message_id": "S128",
+  "category": "two_trucks",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": null,
+  "action_type": "ask_human",
+  "fields": {}
+ },
+ {
+  "message_id": "S129",
+  "category": "two_trucks",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": null,
+  "action_type": "ask_human",
+  "fields": {}
+ },
+ {
+  "message_id": "S130",
+  "category": "two_trucks",
+  "language": "hinglish",
+  "msg_type": "status_update",
+  "trip_id": null,
+  "action_type": "ask_human",
+  "fields": {}
+ },
+ {
+  "message_id": "S131",
+  "category": "unknown_sender",
+  "language": "hinglish",
+  "msg_type": "other",
+  "trip_id": null,
+  "action_type": "ask_human",
+  "fields": {}
+ },
+ {
+  "message_id": "S132",
+  "category": "unknown_sender",
+  "language": "hinglish",
+  "msg_type": "other",
+  "trip_id": null,
+  "action_type": "ask_human",
+  "fields": {}
+ },
+ {
+  "message_id": "S133",
+  "category": "unknown_sender",
+  "language": "hinglish",
+  "msg_type": "other",
+  "trip_id": null,
+  "action_type": "ask_human",
+  "fields": {}
+ },
+ {
+  "message_id": "S134",
+  "category": "unknown_sender",
+  "language": "hinglish",
+  "msg_type": "other",
+  "trip_id": null,
+  "action_type": "ask_human",
+  "fields": {}
+ },
+ {
+  "message_id": "S135",
+  "category": "unknown_sender",
+  "language": "hinglish",
+  "msg_type": "other",
+  "trip_id": null,
+  "action_type": "ask_human",
+  "fields": {}
+ },
+ {
+  "message_id": "S136",
+  "category": "unknown_sender",
+  "language": "hinglish",
+  "msg_type": "other",
+  "trip_id": null,
+  "action_type": "ask_human",
+  "fields": {}
+ },
+ {
+  "message_id": "S137",
+  "category": "unknown_sender",
+  "language": "hinglish",
+  "msg_type": "other",
+  "trip_id": null,
+  "action_type": "ask_human",
+  "fields": {}
+ },
+ {
+  "message_id": "S138",
+  "category": "unknown_sender",
+  "language": "hinglish",
+  "msg_type": "other",
+  "trip_id": null,
+  "action_type": "ask_human",
+  "fields": {}
+ },
+ {
+  "message_id": "S139",
+  "category": "unknown_sender",
+  "language": "hinglish",
+  "msg_type": "other",
+  "trip_id": null,
+  "action_type": "ask_human",
+  "fields": {}
+ },
+ {
+  "message_id": "S140",
+  "category": "unknown_sender",
+  "language": "hinglish",
+  "msg_type": "other",
+  "trip_id": null,
+  "action_type": "ask_human",
+  "fields": {}
+ },
+ {
+  "message_id": "S141",
+  "category": "junk",
+  "language": "en",
+  "msg_type": "other",
+  "trip_id": "T4",
+  "action_type": "record_evidence",
+  "fields": {}
+ },
+ {
+  "message_id": "S142",
+  "category": "junk",
+  "language": "en",
+  "msg_type": "other",
+  "trip_id": "T5",
+  "action_type": "record_evidence",
+  "fields": {}
+ },
+ {
+  "message_id": "S143",
+  "category": "junk",
+  "language": "en",
+  "msg_type": "other",
+  "trip_id": "T1",
+  "action_type": "record_evidence",
+  "fields": {}
+ },
+ {
+  "message_id": "S144",
+  "category": "junk",
+  "language": "en",
+  "msg_type": "other",
+  "trip_id": "T1",
+  "action_type": "record_evidence",
+  "fields": {}
+ },
+ {
+  "message_id": "S145",
+  "category": "junk",
+  "language": "en",
+  "msg_type": "other",
+  "trip_id": "T6",
+  "action_type": "record_evidence",
+  "fields": {}
+ },
+ {
+  "message_id": "S146",
+  "category": "junk",
+  "language": "en",
+  "msg_type": "other",
+  "trip_id": "T6",
+  "action_type": "record_evidence",
+  "fields": {}
+ },
+ {
+  "message_id": "S147",
+  "category": "junk",
+  "language": "en",
+  "msg_type": "other",
+  "trip_id": "T4",
+  "action_type": "record_evidence",
+  "fields": {}
+ },
+ {
+  "message_id": "S148",
+  "category": "junk",
+  "language": "en",
+  "msg_type": "other",
+  "trip_id": "T6",
+  "action_type": "record_evidence",
+  "fields": {}
+ },
+ {
+  "message_id": "S149",
+  "category": "junk",
+  "language": "en",
+  "msg_type": "other",
+  "trip_id": "T5",
+  "action_type": "record_evidence",
+  "fields": {}
+ },
+ {
+  "message_id": "S150",
+  "category": "junk",
+  "language": "en",
+  "msg_type": "other",
+  "trip_id": "T5",
+  "action_type": "record_evidence",
+  "fields": {}
+ }
 ]

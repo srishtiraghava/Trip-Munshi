@@ -1,20 +1,1198 @@
 [
-  {"id": "M01", "sender_phone": "+919000000034", "received_at": "2026-12-03T09:10:00+05:30", "kind": "image", "text": null, "media_path": "data/media/images/M01_slip_T4.jpg", "media_content_type": "image/jpeg"},
-  {"id": "M02", "sender_phone": "+919000000033", "received_at": "2026-12-05T05:20:00+05:30", "kind": "image", "text": "kaanta parchi", "media_path": "data/media/images/M02_slip_T3.jpg", "media_content_type": "image/jpeg"},
-  {"id": "M03", "sender_phone": "+919000000031", "received_at": "2026-12-05T06:40:00+05:30", "kind": "audio", "text": null, "media_path": "data/media/audio/M03.ogg", "media_content_type": "audio/ogg"},
-  {"id": "M04", "sender_phone": "+919000000034", "received_at": "2026-12-05T07:15:00+05:30", "kind": "text", "text": "Indore pahunch gaye, Sharma traders pe khali ho gaya. Sab theek."},
-  {"id": "M05", "sender_phone": "+919000000031", "received_at": "2026-12-05T07:30:00+05:30", "kind": "text", "text": "Good morning sahab 🙏"},
-  {"id": "M06", "sender_phone": "+919000000035", "received_at": "2026-12-05T08:05:00+05:30", "kind": "text", "text": "Bhai Ahmednagar cross kiya, Aurangabad ki taraf ja rahe"},
-  {"id": "M07", "sender_phone": "+919000000033", "received_at": "2026-12-05T08:30:00+05:30", "kind": "audio", "text": null, "media_path": "data/media/audio/M07.ogg", "media_content_type": "audio/ogg"},
-  {"id": "M08", "sender_phone": "+919000000021", "received_at": "2026-12-05T09:20:00+05:30", "kind": "text", "text": "नमस्ते, कल वाली सोयाबीन की गाड़ी में 2 क्विंटल माल कम आया है। हमारे कांटे पर कम निकला। हिसाब में काट रहे हैं।"},
-  {"id": "M09", "sender_phone": "+919000000035", "received_at": "2026-12-05T10:05:00+05:30", "kind": "image", "text": "diesel", "media_path": "data/media/images/M09_diesel_T5.jpg", "media_content_type": "image/jpeg"},
-  {"id": "M10", "sender_phone": "+919000000031", "received_at": "2026-12-05T10:40:00+05:30", "kind": "audio", "text": null, "media_path": "data/media/audio/M10.ogg", "media_content_type": "audio/ogg"},
-  {"id": "M11", "sender_phone": "+919000000099", "received_at": "2026-12-05T11:30:00+05:30", "kind": "audio", "text": null, "media_path": "data/media/audio/M11.ogg", "media_content_type": "audio/ogg"},
-  {"id": "M12", "sender_phone": "+919000000032", "received_at": "2026-12-05T12:10:00+05:30", "kind": "text", "text": "साहेब, सुरतच्या ट्रिपचे पैसे आले का? मला ॲडव्हान्स हवा आहे."},
-  {"id": "M13", "sender_phone": "+919000000035", "received_at": "2026-12-05T13:00:00+05:30", "kind": "text", "text": "Jalna ke aage 2 ghante se jam hai bhai, police ne road band kiya"},
-  {"id": "M14", "sender_phone": "+919000000036", "received_at": "2026-12-05T14:00:00+05:30", "kind": "audio", "text": null, "media_path": "data/media/audio/M14.ogg", "media_content_type": "audio/ogg"},
-  {"id": "M15", "sender_phone": "+919000000099", "received_at": "2026-12-05T15:10:00+05:30", "kind": "audio", "text": null, "media_path": "data/media/audio/M15.ogg", "media_content_type": "audio/ogg"},
-  {"id": "M16", "sender_phone": "+919000000031", "received_at": "2026-12-05T16:20:00+05:30", "kind": "image", "text": null, "media_path": "data/media/images/M16_toll_T1.jpg", "media_content_type": "image/jpeg"},
-  {"id": "M17", "sender_phone": "+919000000025", "received_at": "2026-12-05T17:45:00+05:30", "kind": "text", "text": "Unloading of MH12RS6677 will start tomorrow morning only, no labour today."},
-  {"id": "M18", "sender_phone": "+919000000077", "received_at": "2026-12-05T18:30:00+05:30", "kind": "text", "text": "Bhai MH15 wali gaadi kahan hai? Kab tak aayegi?"}
+ {
+  "id": "M01",
+  "sender_phone": "+919000000034",
+  "received_at": "2026-12-03T09:10:00+05:30",
+  "kind": "image",
+  "text": null,
+  "media_path": "data/media/images/M01_slip_T4.jpg",
+  "media_content_type": "image/jpeg"
+ },
+ {
+  "id": "M02",
+  "sender_phone": "+919000000033",
+  "received_at": "2026-12-05T05:20:00+05:30",
+  "kind": "image",
+  "text": "kaanta parchi",
+  "media_path": "data/media/images/M02_slip_T3.jpg",
+  "media_content_type": "image/jpeg"
+ },
+ {
+  "id": "M03",
+  "sender_phone": "+919000000031",
+  "received_at": "2026-12-05T06:40:00+05:30",
+  "kind": "audio",
+  "text": null,
+  "media_path": "data/media/audio/M03.ogg",
+  "media_content_type": "audio/ogg"
+ },
+ {
+  "id": "M04",
+  "sender_phone": "+919000000034",
+  "received_at": "2026-12-05T07:15:00+05:30",
+  "kind": "text",
+  "text": "Indore pahunch gaye, Sharma traders pe khali ho gaya. Sab theek."
+ },
+ {
+  "id": "M05",
+  "sender_phone": "+919000000031",
+  "received_at": "2026-12-05T07:30:00+05:30",
+  "kind": "text",
+  "text": "Good morning sahab 🙏"
+ },
+ {
+  "id": "M06",
+  "sender_phone": "+919000000035",
+  "received_at": "2026-12-05T08:05:00+05:30",
+  "kind": "text",
+  "text": "Bhai Ahmednagar cross kiya, Aurangabad ki taraf ja rahe"
+ },
+ {
+  "id": "M07",
+  "sender_phone": "+919000000033",
+  "received_at": "2026-12-05T08:30:00+05:30",
+  "kind": "audio",
+  "text": null,
+  "media_path": "data/media/audio/M07.ogg",
+  "media_content_type": "audio/ogg"
+ },
+ {
+  "id": "M08",
+  "sender_phone": "+919000000021",
+  "received_at": "2026-12-05T09:20:00+05:30",
+  "kind": "text",
+  "text": "नमस्ते, कल वाली सोयाबीन की गाड़ी में 2 क्विंटल माल कम आया है। हमारे कांटे पर कम निकला। हिसाब में काट रहे हैं।"
+ },
+ {
+  "id": "M09",
+  "sender_phone": "+919000000035",
+  "received_at": "2026-12-05T10:05:00+05:30",
+  "kind": "image",
+  "text": "diesel",
+  "media_path": "data/media/images/M09_diesel_T5.jpg",
+  "media_content_type": "image/jpeg"
+ },
+ {
+  "id": "M10",
+  "sender_phone": "+919000000031",
+  "received_at": "2026-12-05T10:40:00+05:30",
+  "kind": "audio",
+  "text": null,
+  "media_path": "data/media/audio/M10.ogg",
+  "media_content_type": "audio/ogg"
+ },
+ {
+  "id": "M11",
+  "sender_phone": "+919000000099",
+  "received_at": "2026-12-05T11:30:00+05:30",
+  "kind": "audio",
+  "text": null,
+  "media_path": "data/media/audio/M11.ogg",
+  "media_content_type": "audio/ogg"
+ },
+ {
+  "id": "M12",
+  "sender_phone": "+919000000032",
+  "received_at": "2026-12-05T12:10:00+05:30",
+  "kind": "text",
+  "text": "ਸਾਬ੍ਹ, ਸੂਰਤ ਵਾਲੇ ਟ੍ਰਿਪ ਦੇ ਪੈਸੇ ਆ ਗਏ ਕੀ? ਮੈਨੂੰ ਐਡਵਾਂਸ ਚਾਹੀਦਾ ਹੈ।"
+ },
+ {
+  "id": "M13",
+  "sender_phone": "+919000000035",
+  "received_at": "2026-12-05T13:00:00+05:30",
+  "kind": "text",
+  "text": "Jalna ke aage 2 ghante se jam hai bhai, police ne road band kiya"
+ },
+ {
+  "id": "M14",
+  "sender_phone": "+919000000036",
+  "received_at": "2026-12-05T14:00:00+05:30",
+  "kind": "audio",
+  "text": null,
+  "media_path": "data/media/audio/M14.ogg",
+  "media_content_type": "audio/ogg"
+ },
+ {
+  "id": "M15",
+  "sender_phone": "+919000000099",
+  "received_at": "2026-12-05T15:10:00+05:30",
+  "kind": "audio",
+  "text": null,
+  "media_path": "data/media/audio/M15.ogg",
+  "media_content_type": "audio/ogg"
+ },
+ {
+  "id": "M16",
+  "sender_phone": "+919000000031",
+  "received_at": "2026-12-05T16:20:00+05:30",
+  "kind": "image",
+  "text": null,
+  "media_path": "data/media/images/M16_toll_T1.jpg",
+  "media_content_type": "image/jpeg"
+ },
+ {
+  "id": "M17",
+  "sender_phone": "+919000000025",
+  "received_at": "2026-12-05T17:45:00+05:30",
+  "kind": "text",
+  "text": "Unloading of MH12RS6677 will start tomorrow morning only, no labour today."
+ },
+ {
+  "id": "M18",
+  "sender_phone": "+919000000077",
+  "received_at": "2026-12-05T18:30:00+05:30",
+  "kind": "text",
+  "text": "Bhai MH15 wali gaadi kahan hai? Kab tak aayegi?"
+ },
+ {
+  "id": "S001",
+  "sender_phone": "+919000000033",
+  "received_at": "2026-12-06T06:11:00+05:30",
+  "kind": "text",
+  "text": "ਸਾਬ੍ਹ, ਧੂਲੇ ਲੰਘ ਗਏ ਹਾਂ, ਅੱਗੇ ਜਾ ਰਹੇ ਹਾਂ"
+ },
+ {
+  "id": "S002",
+  "sender_phone": "+919000000035",
+  "received_at": "2026-12-06T06:50:00+05:30",
+  "kind": "text",
+  "text": "औरंगाबाद पार कर लिया, आगे निकल गए हैं"
+ },
+ {
+  "id": "S003",
+  "sender_phone": "+919000000032",
+  "received_at": "2026-12-06T07:23:00+05:30",
+  "kind": "text",
+  "text": "Lasalgaon से निकल गए हैं भाई, सब ठीक है"
+ },
+ {
+  "id": "S004",
+  "sender_phone": "+919000000031",
+  "received_at": "2026-12-06T07:33:00+05:30",
+  "kind": "text",
+  "text": "ਨਾਸਿਕ ਤੋਂ ਨਿਕਲ ਪਏ ਹਾਂ, ਸਭ ਠੀਕ ਹੈ"
+ },
+ {
+  "id": "S005",
+  "sender_phone": "+919000000035",
+  "received_at": "2026-12-06T08:05:00+05:30",
+  "kind": "text",
+  "text": "Ahmednagar पार कर लिया, आगे निकल गए हैं"
+ },
+ {
+  "id": "S006",
+  "sender_phone": "+919000000031",
+  "received_at": "2026-12-06T08:30:00+05:30",
+  "kind": "text",
+  "text": "ਸਾਬ੍ਹ, ਨਾਸਿਕ ਲੰਘ ਗਏ ਹਾਂ, ਅੱਗੇ ਜਾ ਰਹੇ ਹਾਂ"
+ },
+ {
+  "id": "S007",
+  "sender_phone": "+919000000034",
+  "received_at": "2026-12-06T08:56:00+05:30",
+  "kind": "text",
+  "text": "ਸਾਬ੍ਹ, ਸ਼ਿਰਪੁਰ ਲੰਘ ਗਏ ਹਾਂ, ਅੱਗੇ ਜਾ ਰਹੇ ਹਾਂ"
+ },
+ {
+  "id": "S008",
+  "sender_phone": "+919000000035",
+  "received_at": "2026-12-06T09:26:00+05:30",
+  "kind": "text",
+  "text": "ਸਾਬ੍ਹ, ਅਹਿਮਦਨਗਰ ਲੰਘ ਗਏ ਹਾਂ, ਅੱਗੇ ਜਾ ਰਹੇ ਹਾਂ"
+ },
+ {
+  "id": "S009",
+  "sender_phone": "+919000000031",
+  "received_at": "2026-12-06T10:04:00+05:30",
+  "kind": "text",
+  "text": "नाशिक पार कर लिया, आगे निकल गए हैं"
+ },
+ {
+  "id": "S010",
+  "sender_phone": "+919000000036",
+  "received_at": "2026-12-06T10:40:00+05:30",
+  "kind": "text",
+  "text": "Left Panvel just now, moving ahead"
+ },
+ {
+  "id": "S011",
+  "sender_phone": "+919000000033",
+  "received_at": "2026-12-06T11:02:00+05:30",
+  "kind": "text",
+  "text": "Bhai Malegaon cross kar liya, aage nikal gaye hai"
+ },
+ {
+  "id": "S012",
+  "sender_phone": "+919000000031",
+  "received_at": "2026-12-06T11:37:00+05:30",
+  "kind": "text",
+  "text": "Shirpur se nikal gaye bhai, sab theek hai"
+ },
+ {
+  "id": "S013",
+  "sender_phone": "+919000000033",
+  "received_at": "2026-12-06T11:54:00+05:30",
+  "kind": "text",
+  "text": "मालेगांव से निकल गए हैं भाई, सब ठीक है"
+ },
+ {
+  "id": "S014",
+  "sender_phone": "+919000000033",
+  "received_at": "2026-12-06T12:03:00+05:30",
+  "kind": "text",
+  "text": "ਧੂਲੇ ਤੋਂ ਨਿਕਲ ਪਏ ਹਾਂ, ਸਭ ਠੀਕ ਹੈ"
+ },
+ {
+  "id": "S015",
+  "sender_phone": "+919000000036",
+  "received_at": "2026-12-06T12:32:00+05:30",
+  "kind": "text",
+  "text": "Panvel से निकल गए हैं भाई, सब ठीक है"
+ },
+ {
+  "id": "S016",
+  "sender_phone": "+919000000035",
+  "received_at": "2026-12-06T12:43:00+05:30",
+  "kind": "text",
+  "text": "Left Jalna just now, moving ahead"
+ },
+ {
+  "id": "S017",
+  "sender_phone": "+919000000031",
+  "received_at": "2026-12-06T12:53:00+05:30",
+  "kind": "text",
+  "text": "Bhai Shirpur cross kar liya, aage nikal gaye hai"
+ },
+ {
+  "id": "S018",
+  "sender_phone": "+919000000036",
+  "received_at": "2026-12-06T13:24:00+05:30",
+  "kind": "text",
+  "text": "Panvel se nikal gaye bhai, sab theek hai"
+ },
+ {
+  "id": "S019",
+  "sender_phone": "+919000000036",
+  "received_at": "2026-12-06T13:53:00+05:30",
+  "kind": "text",
+  "text": "Lonavala se nikal gaye bhai, sab theek hai"
+ },
+ {
+  "id": "S020",
+  "sender_phone": "+919000000032",
+  "received_at": "2026-12-06T14:13:00+05:30",
+  "kind": "text",
+  "text": "नाशिक पार कर लिया, आगे निकल गए हैं"
+ },
+ {
+  "id": "S021",
+  "sender_phone": "+919000000033",
+  "received_at": "2026-12-06T14:45:00+05:30",
+  "kind": "text",
+  "text": "ਮਾਲੇਗਾਓਂ ਤੋਂ ਨਿਕਲ ਪਏ ਹਾਂ, ਸਭ ਠੀਕ ਹੈ"
+ },
+ {
+  "id": "S022",
+  "sender_phone": "+919000000034",
+  "received_at": "2026-12-06T15:17:00+05:30",
+  "kind": "text",
+  "text": "मालेगांव से निकल गए हैं भाई, सब ठीक है"
+ },
+ {
+  "id": "S023",
+  "sender_phone": "+919000000035",
+  "received_at": "2026-12-06T15:41:00+05:30",
+  "kind": "text",
+  "text": "Ahmednagar se nikal gaye bhai, sab theek hai"
+ },
+ {
+  "id": "S024",
+  "sender_phone": "+919000000036",
+  "received_at": "2026-12-06T16:02:00+05:30",
+  "kind": "text",
+  "text": "Left Panvel just now, moving ahead"
+ },
+ {
+  "id": "S025",
+  "sender_phone": "+919000000032",
+  "received_at": "2026-12-06T16:23:00+05:30",
+  "kind": "text",
+  "text": "Lasalgaon पार कर लिया, आगे निकल गए हैं"
+ },
+ {
+  "id": "S026",
+  "sender_phone": "+919000000036",
+  "received_at": "2026-12-06T16:41:00+05:30",
+  "kind": "text",
+  "text": "ਲੋਨਾਵਲਾ ਤੋਂ ਨਿਕਲ ਪਏ ਹਾਂ, ਸਭ ਠੀਕ ਹੈ"
+ },
+ {
+  "id": "S027",
+  "sender_phone": "+919000000033",
+  "received_at": "2026-12-06T17:14:00+05:30",
+  "kind": "text",
+  "text": "Bhai Malegaon cross kar liya, aage nikal gaye hai"
+ },
+ {
+  "id": "S028",
+  "sender_phone": "+919000000035",
+  "received_at": "2026-12-06T17:29:00+05:30",
+  "kind": "text",
+  "text": "Jalna se nikal gaye bhai, sab theek hai"
+ },
+ {
+  "id": "S029",
+  "sender_phone": "+919000000036",
+  "received_at": "2026-12-06T18:01:00+05:30",
+  "kind": "text",
+  "text": "Panvel से निकल गए हैं भाई, सब ठीक है"
+ },
+ {
+  "id": "S030",
+  "sender_phone": "+919000000034",
+  "received_at": "2026-12-06T18:33:00+05:30",
+  "kind": "text",
+  "text": "Left Malegaon just now, moving ahead"
+ },
+ {
+  "id": "S031",
+  "sender_phone": "+919000000031",
+  "received_at": "2026-12-06T19:08:00+05:30",
+  "kind": "text",
+  "text": "ਨਾਸਿਕ ਕੋਲ ਬ੍ਰੇਕ ਫੇਲ ਹੋ ਗਈ ਹੈ, ਮਿਸਤਰੀ ਸੱਦਿਆ ਹੈ"
+ },
+ {
+  "id": "S032",
+  "sender_phone": "+919000000032",
+  "received_at": "2026-12-06T19:18:00+05:30",
+  "kind": "text",
+  "text": "नाशिक के आगे 3 घंटे से जाम है, पुलिस ने रोड बंद किया"
+ },
+ {
+  "id": "S033",
+  "sender_phone": "+919000000031",
+  "received_at": "2026-12-06T19:31:00+05:30",
+  "kind": "text",
+  "text": "मालेगांव के आगे 3 घंटे से जाम है, पुलिस ने रोड बंद किया"
+ },
+ {
+  "id": "S034",
+  "sender_phone": "+919000000033",
+  "received_at": "2026-12-06T20:02:00+05:30",
+  "kind": "text",
+  "text": "मालेगांव के पास ब्रेक फेल हो गया है, मिस्त्री बुलाया है"
+ },
+ {
+  "id": "S035",
+  "sender_phone": "+919000000032",
+  "received_at": "2026-12-06T20:32:00+05:30",
+  "kind": "text",
+  "text": "Nashik ke aage 3 ghante se jam hai bhai, police ne road band kiya"
+ },
+ {
+  "id": "S036",
+  "sender_phone": "+919000000034",
+  "received_at": "2026-12-06T21:08:00+05:30",
+  "kind": "text",
+  "text": "मालेगांव के पास पंक्चर हो गया, टायर बदल रहे हैं"
+ },
+ {
+  "id": "S037",
+  "sender_phone": "+919000000034",
+  "received_at": "2026-12-06T21:24:00+05:30",
+  "kind": "text",
+  "text": "Brake failure near Dhule, mechanic called"
+ },
+ {
+  "id": "S038",
+  "sender_phone": "+919000000031",
+  "received_at": "2026-12-06T21:41:00+05:30",
+  "kind": "text",
+  "text": "Dhule ke paas puncture ho gaya, tyre badal rahe hai"
+ },
+ {
+  "id": "S039",
+  "sender_phone": "+919000000035",
+  "received_at": "2026-12-06T22:11:00+05:30",
+  "kind": "text",
+  "text": "Ahmednagar के आगे 3 घंटे से जाम है, पुलिस ने रोड बंद किया"
+ },
+ {
+  "id": "S040",
+  "sender_phone": "+919000000032",
+  "received_at": "2026-12-06T22:23:00+05:30",
+  "kind": "text",
+  "text": "Saputara के पास पंक्चर हो गया, टायर बदल रहे हैं"
+ },
+ {
+  "id": "S041",
+  "sender_phone": "+919000000036",
+  "received_at": "2026-12-06T22:52:00+05:30",
+  "kind": "text",
+  "text": "Panvel ke paas brake fail ho gaya bhai, mistri bulaya hai"
+ },
+ {
+  "id": "S042",
+  "sender_phone": "+919000000032",
+  "received_at": "2026-12-06T23:11:00+05:30",
+  "kind": "text",
+  "text": "Saputara ke paas brake fail ho gaya bhai, mistri bulaya hai"
+ },
+ {
+  "id": "S043",
+  "sender_phone": "+919000000032",
+  "received_at": "2026-12-06T23:30:00+05:30",
+  "kind": "text",
+  "text": "Brake failure near Saputara, mechanic called"
+ },
+ {
+  "id": "S044",
+  "sender_phone": "+919000000035",
+  "received_at": "2026-12-06T23:38:00+05:30",
+  "kind": "text",
+  "text": "Stuck in a traffic jam ahead of Aurangabad for 3 hours, police blocked the road"
+ },
+ {
+  "id": "S045",
+  "sender_phone": "+919000000031",
+  "received_at": "2026-12-06T23:57:00+05:30",
+  "kind": "text",
+  "text": "Shirpur ke paas puncture ho gaya, tyre badal rahe hai"
+ },
+ {
+  "id": "S046",
+  "sender_phone": "+919000000036",
+  "received_at": "2026-12-07T00:26:00+05:30",
+  "kind": "text",
+  "text": "Panvel ke aage 3 ghante se jam hai bhai, police ne road band kiya"
+ },
+ {
+  "id": "S047",
+  "sender_phone": "+919000000033",
+  "received_at": "2026-12-07T00:47:00+05:30",
+  "kind": "text",
+  "text": "मालेगांव के पास ब्रेक फेल हो गया है, मिस्त्री बुलाया है"
+ },
+ {
+  "id": "S048",
+  "sender_phone": "+919000000034",
+  "received_at": "2026-12-07T01:24:00+05:30",
+  "kind": "text",
+  "text": "ਧੂਲੇ ਕੋਲ ਬ੍ਰੇਕ ਫੇਲ ਹੋ ਗਈ ਹੈ, ਮਿਸਤਰੀ ਸੱਦਿਆ ਹੈ"
+ },
+ {
+  "id": "S049",
+  "sender_phone": "+919000000035",
+  "received_at": "2026-12-07T01:53:00+05:30",
+  "kind": "text",
+  "text": "औरंगाबाद के आगे 3 घंटे से जाम है, पुलिस ने रोड बंद किया"
+ },
+ {
+  "id": "S050",
+  "sender_phone": "+919000000036",
+  "received_at": "2026-12-07T02:12:00+05:30",
+  "kind": "text",
+  "text": "Lonavala के पास पंक्चर हो गया, टायर बदल रहे हैं"
+ },
+ {
+  "id": "S051",
+  "sender_phone": "+919000000032",
+  "received_at": "2026-12-07T02:46:00+05:30",
+  "kind": "text",
+  "text": "Sir, has the payment for the Surat trip come? I need money"
+ },
+ {
+  "id": "S052",
+  "sender_phone": "+919000000032",
+  "received_at": "2026-12-07T03:18:00+05:30",
+  "kind": "text",
+  "text": "Sir, Surat trip ka payment aaya kya? Paisa chahiye bhai"
+ },
+ {
+  "id": "S053",
+  "sender_phone": "+919000000032",
+  "received_at": "2026-12-07T03:30:00+05:30",
+  "kind": "text",
+  "text": "Sir, has the payment for the Surat trip come? I need money"
+ },
+ {
+  "id": "S054",
+  "sender_phone": "+919000000032",
+  "received_at": "2026-12-07T03:45:00+05:30",
+  "kind": "text",
+  "text": "ਸਾਬ੍ਹ, ਪੈਸੇ ਕਦੋਂ ਮਿਲਣਗੇ, ਮੈਨੂੰ ਐਡਵਾਂਸ ਚਾਹੀਦਾ ਹੈ"
+ },
+ {
+  "id": "S055",
+  "sender_phone": "+919000000032",
+  "received_at": "2026-12-07T04:21:00+05:30",
+  "kind": "text",
+  "text": "ਸਾਬ੍ਹ, ਸੂਰਤ ਵਾਲੇ ਟ੍ਰਿਪ ਦੇ ਪੈਸੇ ਆ ਗਏ ਕੀ?"
+ },
+ {
+  "id": "S056",
+  "sender_phone": "+919000000032",
+  "received_at": "2026-12-07T04:58:00+05:30",
+  "kind": "text",
+  "text": "ਸਾਬ੍ਹ, ਪੈਸੇ ਕਦੋਂ ਮਿਲਣਗੇ, ਮੈਨੂੰ ਐਡਵਾਂਸ ਚਾਹੀਦਾ ਹੈ"
+ },
+ {
+  "id": "S057",
+  "sender_phone": "+919000000032",
+  "received_at": "2026-12-07T05:13:00+05:30",
+  "kind": "text",
+  "text": "Sir, Surat trip ka payment aaya kya? Paisa chahiye bhai"
+ },
+ {
+  "id": "S058",
+  "sender_phone": "+919000000032",
+  "received_at": "2026-12-07T05:26:00+05:30",
+  "kind": "text",
+  "text": "ਸਾਬ੍ਹ, ਸੂਰਤ ਵਾਲੇ ਟ੍ਰਿਪ ਦੇ ਪੈਸੇ ਆ ਗਏ ਕੀ?"
+ },
+ {
+  "id": "S059",
+  "sender_phone": "+919000000021",
+  "received_at": "2026-12-07T05:45:00+05:30",
+  "kind": "text",
+  "text": "नमस्ते, कल वाली गाड़ी में 300 किलो माल कम आया है, हमारे कांटे पर कम निकला, कटौती करेंगे"
+ },
+ {
+  "id": "S060",
+  "sender_phone": "+919000000021",
+  "received_at": "2026-12-07T06:08:00+05:30",
+  "kind": "text",
+  "text": "नमस्ते, कल वाली गाड़ी में 150 किलो माल कम आया है, हमारे कांटे पर कम निकला, कटौती करेंगे"
+ },
+ {
+  "id": "S061",
+  "sender_phone": "+919000000021",
+  "received_at": "2026-12-07T06:47:00+05:30",
+  "kind": "text",
+  "text": "नमस्ते, कल वाली गाड़ी में 250 किलो माल कम आया है, हमारे कांटे पर कम निकला, कटौती करेंगे"
+ },
+ {
+  "id": "S062",
+  "sender_phone": "+919000000021",
+  "received_at": "2026-12-07T07:10:00+05:30",
+  "kind": "text",
+  "text": "नमस्ते, कल वाली गाड़ी में 250 किलो माल कम आया है, हमारे कांटे पर कम निकला, कटौती करेंगे"
+ },
+ {
+  "id": "S063",
+  "sender_phone": "+919000000023",
+  "received_at": "2026-12-07T07:20:00+05:30",
+  "kind": "text",
+  "text": "ਸਤ ਸ੍ਰੀ ਅਕਾਲ, ਕੱਲ੍ਹ ਵਾਲੀ ਗੱਡੀ ਵਿੱਚ 200 ਕਿੱਲੋ ਮਾਲ ਘੱਟ ਆਇਆ ਹੈ, ਸਾਡੇ ਕੰਡੇ ਤੇ ਘੱਟ ਨਿਕਲਿਆ"
+ },
+ {
+  "id": "S064",
+  "sender_phone": "+919000000023",
+  "received_at": "2026-12-07T08:00:00+05:30",
+  "kind": "text",
+  "text": "ਸਤ ਸ੍ਰੀ ਅਕਾਲ, ਕੱਲ੍ਹ ਵਾਲੀ ਗੱਡੀ ਵਿੱਚ 300 ਕਿੱਲੋ ਮਾਲ ਘੱਟ ਆਇਆ ਹੈ, ਸਾਡੇ ਕੰਡੇ ਤੇ ਘੱਟ ਨਿਕਲਿਆ"
+ },
+ {
+  "id": "S065",
+  "sender_phone": "+919000000023",
+  "received_at": "2026-12-07T08:16:00+05:30",
+  "kind": "text",
+  "text": "ਸਤ ਸ੍ਰੀ ਅਕਾਲ, ਕੱਲ੍ਹ ਵਾਲੀ ਗੱਡੀ ਵਿੱਚ 200 ਕਿੱਲੋ ਮਾਲ ਘੱਟ ਆਇਆ ਹੈ, ਸਾਡੇ ਕੰਡੇ ਤੇ ਘੱਟ ਨਿਕਲਿਆ"
+ },
+ {
+  "id": "S066",
+  "sender_phone": "+919000000021",
+  "received_at": "2026-12-07T08:34:00+05:30",
+  "kind": "text",
+  "text": "नमस्ते, कल वाली गाड़ी में 300 किलो माल कम आया है, हमारे कांटे पर कम निकला, कटौती करेंगे"
+ },
+ {
+  "id": "S067",
+  "sender_phone": "+919000000021",
+  "received_at": "2026-12-07T08:52:00+05:30",
+  "kind": "text",
+  "text": "नमस्ते, कल वाली गाड़ी में 200 किलो माल कम आया है, हमारे कांटे पर कम निकला, कटौती करेंगे"
+ },
+ {
+  "id": "S068",
+  "sender_phone": "+919000000021",
+  "received_at": "2026-12-07T09:06:00+05:30",
+  "kind": "text",
+  "text": "नमस्ते, कल वाली गाड़ी में 300 किलो माल कम आया है, हमारे कांटे पर कम निकला, कटौती करेंगे"
+ },
+ {
+  "id": "S069",
+  "sender_phone": "+919000000035",
+  "received_at": "2026-12-07T09:33:00+05:30",
+  "kind": "text",
+  "text": "Good morning sahab 🙏"
+ },
+ {
+  "id": "S070",
+  "sender_phone": "+919000000036",
+  "received_at": "2026-12-07T09:46:00+05:30",
+  "kind": "text",
+  "text": "Jai Hind sahab"
+ },
+ {
+  "id": "S071",
+  "sender_phone": "+919000000035",
+  "received_at": "2026-12-07T10:08:00+05:30",
+  "kind": "text",
+  "text": "Good morning sahab 🙏"
+ },
+ {
+  "id": "S072",
+  "sender_phone": "+919000000032",
+  "received_at": "2026-12-07T10:17:00+05:30",
+  "kind": "text",
+  "text": "Namaste sir"
+ },
+ {
+  "id": "S073",
+  "sender_phone": "+919000000031",
+  "received_at": "2026-12-07T10:25:00+05:30",
+  "kind": "text",
+  "text": "Jai Hind sahab"
+ },
+ {
+  "id": "S074",
+  "sender_phone": "+919000000031",
+  "received_at": "2026-12-07T10:52:00+05:30",
+  "kind": "text",
+  "text": "Jai Hind sahab"
+ },
+ {
+  "id": "S075",
+  "sender_phone": "+919000000035",
+  "received_at": "2026-12-07T11:11:00+05:30",
+  "kind": "text",
+  "text": "Bhai gaadi MH48XX9391 Jalna cross kar gayi hai, sab theek hai"
+ },
+ {
+  "id": "S076",
+  "sender_phone": "+919000000036",
+  "received_at": "2026-12-07T11:48:00+05:30",
+  "kind": "text",
+  "text": "Bhai gaadi MH38XX9325 Panvel cross kar gayi hai, sab theek hai"
+ },
+ {
+  "id": "S077",
+  "sender_phone": "+919000000035",
+  "received_at": "2026-12-07T12:07:00+05:30",
+  "kind": "text",
+  "text": "Bhai gaadi MH43XX5253 Ahmednagar cross kar gayi hai, sab theek hai"
+ },
+ {
+  "id": "S078",
+  "sender_phone": "+919000000034",
+  "received_at": "2026-12-07T12:39:00+05:30",
+  "kind": "text",
+  "text": "Bhai gaadi MH36XX2992 Malegaon cross kar gayi hai, sab theek hai"
+ },
+ {
+  "id": "S079",
+  "sender_phone": "+919000000034",
+  "received_at": "2026-12-07T13:13:00+05:30",
+  "kind": "text",
+  "text": "Bhai gaadi MH14XX4942 Dhule cross kar gayi hai, sab theek hai"
+ },
+ {
+  "id": "S080",
+  "sender_phone": "+919000000031",
+  "received_at": "2026-12-07T13:29:00+05:30",
+  "kind": "text",
+  "text": "Bhai gaadi MH29XX3004 Malegaon cross kar gayi hai, sab theek hai"
+ },
+ {
+  "id": "S081",
+  "sender_phone": "+919000000036",
+  "received_at": "2026-12-07T13:44:00+05:30",
+  "kind": "text",
+  "text": "Bhai gaadi MH19XX5146 Panvel cross kar gayi hai, sab theek hai"
+ },
+ {
+  "id": "S082",
+  "sender_phone": "+919000000034",
+  "received_at": "2026-12-07T14:22:00+05:30",
+  "kind": "text",
+  "text": "Bhai gaadi MH16XX7525 Malegaon cross kar gayi hai, sab theek hai"
+ },
+ {
+  "id": "S083",
+  "sender_phone": "+919000000032",
+  "received_at": "2026-12-07T14:56:00+05:30",
+  "kind": "text",
+  "text": "Bhai gaadi MH24XX3645 Saputara cross kar gayi hai, sab theek hai"
+ },
+ {
+  "id": "S084",
+  "sender_phone": "+919000000035",
+  "received_at": "2026-12-07T15:15:00+05:30",
+  "kind": "text",
+  "text": "Bhai gaadi MH31XX7902 Aurangabad cross kar gayi hai, sab theek hai"
+ },
+ {
+  "id": "S085",
+  "sender_phone": "+919000000033",
+  "received_at": "2026-12-07T15:23:00+05:30",
+  "kind": "text",
+  "text": "Bhai gaadi MH15XX6995 Dhule cross kar gayi hai, sab theek hai"
+ },
+ {
+  "id": "S086",
+  "sender_phone": "+919000000033",
+  "received_at": "2026-12-07T15:54:00+05:30",
+  "kind": "text",
+  "text": "Bhai gaadi MH38XX1296 Dhule cross kar gayi hai, sab theek hai"
+ },
+ {
+  "id": "S087",
+  "sender_phone": "+919811100001",
+  "received_at": "2026-12-07T16:08:00+05:30",
+  "kind": "text",
+  "text": "Bhai MH15JK9034 Dhule cross kar gayi hai, ja rahe hai"
+ },
+ {
+  "id": "S088",
+  "sender_phone": "+919811100001",
+  "received_at": "2026-12-07T16:31:00+05:30",
+  "kind": "text",
+  "text": "Bhai MH41AK7788 Lasalgaon cross kar gayi hai, ja rahe hai"
+ },
+ {
+  "id": "S089",
+  "sender_phone": "+919822200002",
+  "received_at": "2026-12-07T16:55:00+05:30",
+  "kind": "text",
+  "text": "Bhai MH15JK9034 Malegaon cross kar gayi hai, ja rahe hai"
+ },
+ {
+  "id": "S090",
+  "sender_phone": "+919833300003",
+  "received_at": "2026-12-07T17:27:00+05:30",
+  "kind": "text",
+  "text": "Bhai MH41AK7788 Nashik cross kar gayi hai, ja rahe hai"
+ },
+ {
+  "id": "S091",
+  "sender_phone": "+917000000004",
+  "received_at": "2026-12-07T17:54:00+05:30",
+  "kind": "text",
+  "text": "Bhai MH41AK7788 Saputara cross kar gayi hai, ja rahe hai"
+ },
+ {
+  "id": "S092",
+  "sender_phone": "+919811100001",
+  "received_at": "2026-12-07T18:12:00+05:30",
+  "kind": "text",
+  "text": "Bhai MH15GH4521 Dhule cross kar gayi hai, ja rahe hai"
+ },
+ {
+  "id": "S093",
+  "sender_phone": "+919833300003",
+  "received_at": "2026-12-07T18:20:00+05:30",
+  "kind": "text",
+  "text": "Bhai MH15EF2210 Malegaon cross kar gayi hai, ja rahe hai"
+ },
+ {
+  "id": "S094",
+  "sender_phone": "+919833300003",
+  "received_at": "2026-12-07T18:32:00+05:30",
+  "kind": "text",
+  "text": "Bhai MH12RS6677 Lonavala cross kar gayi hai, ja rahe hai"
+ },
+ {
+  "id": "S095",
+  "sender_phone": "+919811100001",
+  "received_at": "2026-12-07T18:55:00+05:30",
+  "kind": "text",
+  "text": "Bhai MH12PQ3345 Ahmednagar cross kar gayi hai, ja rahe hai"
+ },
+ {
+  "id": "S096",
+  "sender_phone": "+919811100001",
+  "received_at": "2026-12-07T19:23:00+05:30",
+  "kind": "text",
+  "text": "Bhai MH15GH4521 Shirpur cross kar gayi hai, ja rahe hai"
+ },
+ {
+  "id": "S097",
+  "sender_phone": "+919833300003",
+  "received_at": "2026-12-07T19:38:00+05:30",
+  "kind": "text",
+  "text": "Bhai MH12PQ3345 Aurangabad cross kar gayi hai, ja rahe hai"
+ },
+ {
+  "id": "S098",
+  "sender_phone": "+919811100001",
+  "received_at": "2026-12-07T19:55:00+05:30",
+  "kind": "text",
+  "text": "Bhai MH15GH4521 Malegaon cross kar gayi hai, ja rahe hai"
+ },
+ {
+  "id": "S099",
+  "sender_phone": "+919000000033",
+  "received_at": "2026-12-07T20:14:00+05:30",
+  "kind": "text",
+  "text": "Wah bhai wah, Malegaon ke paas brake fail ho gaya, kya kamaal ki gaadi hai, mistri bulaya hai"
+ },
+ {
+  "id": "S100",
+  "sender_phone": "+919000000033",
+  "received_at": "2026-12-07T20:34:00+05:30",
+  "kind": "text",
+  "text": "Shabash, Dhule ke aage police ne road band kiya hai, 4 ghante se jam hai, maza aa raha hai"
+ },
+ {
+  "id": "S101",
+  "sender_phone": "+919000000033",
+  "received_at": "2026-12-07T20:52:00+05:30",
+  "kind": "text",
+  "text": "Shabash, Dhule ke aage police ne road band kiya hai, 4 ghante se jam hai, maza aa raha hai"
+ },
+ {
+  "id": "S102",
+  "sender_phone": "+919000000033",
+  "received_at": "2026-12-07T21:15:00+05:30",
+  "kind": "text",
+  "text": "Wah bhai wah, Dhule ke paas brake fail ho gaya, kya kamaal ki gaadi hai, mistri bulaya hai"
+ },
+ {
+  "id": "S103",
+  "sender_phone": "+919000000031",
+  "received_at": "2026-12-07T21:54:00+05:30",
+  "kind": "text",
+  "text": "Wah bhai wah, Nashik ke paas brake fail ho gaya, kya kamaal ki gaadi hai, mistri bulaya hai"
+ },
+ {
+  "id": "S104",
+  "sender_phone": "+919000000035",
+  "received_at": "2026-12-07T22:31:00+05:30",
+  "kind": "text",
+  "text": "Shabash, Ahmednagar ke aage police ne road band kiya hai, 4 ghante se jam hai, maza aa raha hai"
+ },
+ {
+  "id": "S105",
+  "sender_phone": "+919000000032",
+  "received_at": "2026-12-07T23:05:00+05:30",
+  "kind": "text",
+  "text": "Wah bhai wah, Nashik ke paas brake fail ho gaya, kya kamaal ki gaadi hai, mistri bulaya hai"
+ },
+ {
+  "id": "S106",
+  "sender_phone": "+919000000036",
+  "received_at": "2026-12-07T23:37:00+05:30",
+  "kind": "text",
+  "text": "Shabash, Panvel ke aage police ne road band kiya hai, 4 ghante se jam hai, maza aa raha hai"
+ },
+ {
+  "id": "S107",
+  "sender_phone": "+919000000035",
+  "received_at": "2026-12-07T23:57:00+05:30",
+  "kind": "text",
+  "text": "Shabash, Aurangabad ke aage police ne road band kiya hai, 4 ghante se jam hai, maza aa raha hai"
+ },
+ {
+  "id": "S108",
+  "sender_phone": "+919000000032",
+  "received_at": "2026-12-08T00:12:00+05:30",
+  "kind": "text",
+  "text": "Wah bhai wah, Nashik ke paas brake fail ho gaya, kya kamaal ki gaadi hai, mistri bulaya hai"
+ },
+ {
+  "id": "S109",
+  "sender_phone": "+919000000033",
+  "received_at": "2026-12-08T00:22:00+05:30",
+  "kind": "text",
+  "text": "धुले cross kar liya bhai, aage nikal gaye hai"
+ },
+ {
+  "id": "S110",
+  "sender_phone": "+919000000031",
+  "received_at": "2026-12-08T00:33:00+05:30",
+  "kind": "text",
+  "text": "भाई Malegaon ke paas brake fail हो गया hai, mistri बुलाया hai"
+ },
+ {
+  "id": "S111",
+  "sender_phone": "+919000000034",
+  "received_at": "2026-12-08T01:07:00+05:30",
+  "kind": "text",
+  "text": "धुले cross kar liya bhai, aage nikal gaye hai"
+ },
+ {
+  "id": "S112",
+  "sender_phone": "+919000000031",
+  "received_at": "2026-12-08T01:19:00+05:30",
+  "kind": "text",
+  "text": "भाई Malegaon ke paas brake fail हो गया hai, mistri बुलाया hai"
+ },
+ {
+  "id": "S113",
+  "sender_phone": "+919000000034",
+  "received_at": "2026-12-08T01:58:00+05:30",
+  "kind": "text",
+  "text": "धुले cross kar liya bhai, aage nikal gaye hai"
+ },
+ {
+  "id": "S114",
+  "sender_phone": "+919000000034",
+  "received_at": "2026-12-08T02:20:00+05:30",
+  "kind": "text",
+  "text": "भाई Dhule ke paas brake fail हो गया hai, mistri बुलाया hai"
+ },
+ {
+  "id": "S115",
+  "sender_phone": "+919000000034",
+  "received_at": "2026-12-08T02:29:00+05:30",
+  "kind": "text",
+  "text": "धुले cross kar liya bhai, aage nikal gaye hai"
+ },
+ {
+  "id": "S116",
+  "sender_phone": "+919000000033",
+  "received_at": "2026-12-08T02:46:00+05:30",
+  "kind": "text",
+  "text": "भाई Malegaon ke paas brake fail हो गया hai, mistri बुलाया hai"
+ },
+ {
+  "id": "S117",
+  "sender_phone": "+919000000033",
+  "received_at": "2026-12-08T02:53:00+05:30",
+  "kind": "text",
+  "text": "धुले cross kar liya bhai, aage nikal gaye hai"
+ },
+ {
+  "id": "S118",
+  "sender_phone": "+919000000033",
+  "received_at": "2026-12-08T03:21:00+05:30",
+  "kind": "text",
+  "text": "भाई Dhule ke paas brake fail हो गया hai, mistri बुलाया hai"
+ },
+ {
+  "id": "S119",
+  "sender_phone": "+919000000034",
+  "received_at": "2026-12-08T03:43:00+05:30",
+  "kind": "text",
+  "text": "धुले cross kar liya bhai, aage nikal gaye hai"
+ },
+ {
+  "id": "S120",
+  "sender_phone": "+919000000031",
+  "received_at": "2026-12-08T04:03:00+05:30",
+  "kind": "text",
+  "text": "भाई Dhule ke paas brake fail हो गया hai, mistri बुलाया hai"
+ },
+ {
+  "id": "S121",
+  "sender_phone": "+919000000033",
+  "received_at": "2026-12-08T04:10:00+05:30",
+  "kind": "text",
+  "text": "Bhai MH15JK9034 aur MH41AK7788 dono Dhule cross kar gayi hai"
+ },
+ {
+  "id": "S122",
+  "sender_phone": "+919000000033",
+  "received_at": "2026-12-08T04:22:00+05:30",
+  "kind": "text",
+  "text": "Bhai MH15JK9034 aur MH15EF2210 dono Dhule cross kar gayi hai"
+ },
+ {
+  "id": "S123",
+  "sender_phone": "+919000000034",
+  "received_at": "2026-12-08T05:01:00+05:30",
+  "kind": "text",
+  "text": "Bhai MH15EF2210 aur MH15JK9034 dono Dhule cross kar gayi hai"
+ },
+ {
+  "id": "S124",
+  "sender_phone": "+919000000036",
+  "received_at": "2026-12-08T05:23:00+05:30",
+  "kind": "text",
+  "text": "Bhai MH12RS6677 aur MH41AK7788 dono Dhule cross kar gayi hai"
+ },
+ {
+  "id": "S125",
+  "sender_phone": "+919000000035",
+  "received_at": "2026-12-08T05:35:00+05:30",
+  "kind": "text",
+  "text": "Bhai MH12PQ3345 aur MH15GH4521 dono Dhule cross kar gayi hai"
+ },
+ {
+  "id": "S126",
+  "sender_phone": "+919000000033",
+  "received_at": "2026-12-08T05:51:00+05:30",
+  "kind": "text",
+  "text": "Bhai MH15JK9034 aur MH15GH4521 dono Dhule cross kar gayi hai"
+ },
+ {
+  "id": "S127",
+  "sender_phone": "+919000000034",
+  "received_at": "2026-12-08T06:00:00+05:30",
+  "kind": "text",
+  "text": "Bhai MH15EF2210 aur MH12PQ3345 dono Dhule cross kar gayi hai"
+ },
+ {
+  "id": "S128",
+  "sender_phone": "+919000000034",
+  "received_at": "2026-12-08T06:26:00+05:30",
+  "kind": "text",
+  "text": "Bhai MH15EF2210 aur MH15GH4521 dono Dhule cross kar gayi hai"
+ },
+ {
+  "id": "S129",
+  "sender_phone": "+919000000033",
+  "received_at": "2026-12-08T06:38:00+05:30",
+  "kind": "text",
+  "text": "Bhai MH15JK9034 aur MH41AK7788 dono Dhule cross kar gayi hai"
+ },
+ {
+  "id": "S130",
+  "sender_phone": "+919000000035",
+  "received_at": "2026-12-08T06:54:00+05:30",
+  "kind": "text",
+  "text": "Bhai MH12PQ3345 aur MH12RS6677 dono Dhule cross kar gayi hai"
+ },
+ {
+  "id": "S131",
+  "sender_phone": "+917000000004",
+  "received_at": "2026-12-08T07:32:00+05:30",
+  "kind": "text",
+  "text": "Where is my truck? Please update"
+ },
+ {
+  "id": "S132",
+  "sender_phone": "+919822200002",
+  "received_at": "2026-12-08T07:48:00+05:30",
+  "kind": "text",
+  "text": "Where is my truck? Please update"
+ },
+ {
+  "id": "S133",
+  "sender_phone": "+919811100001",
+  "received_at": "2026-12-08T08:22:00+05:30",
+  "kind": "text",
+  "text": "Gaadi ka kya hua, koi khabar nahi"
+ },
+ {
+  "id": "S134",
+  "sender_phone": "+919822200002",
+  "received_at": "2026-12-08T09:01:00+05:30",
+  "kind": "text",
+  "text": "Gaadi ka kya hua, koi khabar nahi"
+ },
+ {
+  "id": "S135",
+  "sender_phone": "+919811100001",
+  "received_at": "2026-12-08T09:22:00+05:30",
+  "kind": "text",
+  "text": "Gaadi ka kya hua, koi khabar nahi"
+ },
+ {
+  "id": "S136",
+  "sender_phone": "+919811100001",
+  "received_at": "2026-12-08T09:31:00+05:30",
+  "kind": "text",
+  "text": "Bhai gaadi kahan hai? Kab tak aayegi?"
+ },
+ {
+  "id": "S137",
+  "sender_phone": "+919822200002",
+  "received_at": "2026-12-08T09:44:00+05:30",
+  "kind": "text",
+  "text": "Where is my truck? Please update"
+ },
+ {
+  "id": "S138",
+  "sender_phone": "+917000000004",
+  "received_at": "2026-12-08T09:54:00+05:30",
+  "kind": "text",
+  "text": "Maal kab tak aayega bhai kya?"
+ },
+ {
+  "id": "S139",
+  "sender_phone": "+919811100001",
+  "received_at": "2026-12-08T10:16:00+05:30",
+  "kind": "text",
+  "text": "Gaadi ka kya hua, koi khabar nahi"
+ },
+ {
+  "id": "S140",
+  "sender_phone": "+917000000004",
+  "received_at": "2026-12-08T10:23:00+05:30",
+  "kind": "text",
+  "text": "Where is my truck? Please update"
+ },
+ {
+  "id": "S141",
+  "sender_phone": "+919000000034",
+  "received_at": "2026-12-08T11:02:00+05:30",
+  "kind": "text",
+  "text": "ok"
+ },
+ {
+  "id": "S142",
+  "sender_phone": "+919000000035",
+  "received_at": "2026-12-08T11:42:00+05:30",
+  "kind": "text",
+  "text": "ok"
+ },
+ {
+  "id": "S143",
+  "sender_phone": "+919000000031",
+  "received_at": "2026-12-08T12:05:00+05:30",
+  "kind": "text",
+  "text": "asdf"
+ },
+ {
+  "id": "S144",
+  "sender_phone": "+919000000031",
+  "received_at": "2026-12-08T12:27:00+05:30",
+  "kind": "text",
+  "text": "..."
+ },
+ {
+  "id": "S145",
+  "sender_phone": "+919000000036",
+  "received_at": "2026-12-08T12:48:00+05:30",
+  "kind": "text",
+  "text": "😂😂"
+ },
+ {
+  "id": "S146",
+  "sender_phone": "+919000000036",
+  "received_at": "2026-12-08T13:26:00+05:30",
+  "kind": "text",
+  "text": "asdf"
+ },
+ {
+  "id": "S147",
+  "sender_phone": "+919000000034",
+  "received_at": "2026-12-08T14:03:00+05:30",
+  "kind": "text",
+  "text": "ok"
+ },
+ {
+  "id": "S148",
+  "sender_phone": "+919000000036",
+  "received_at": "2026-12-08T14:12:00+05:30",
+  "kind": "text",
+  "text": "..."
+ },
+ {
+  "id": "S149",
+  "sender_phone": "+919000000035",
+  "received_at": "2026-12-08T14:23:00+05:30",
+  "kind": "text",
+  "text": "😂😂"
+ },
+ {
+  "id": "S150",
+  "sender_phone": "+919000000035",
+  "received_at": "2026-12-08T14:51:00+05:30",
+  "kind": "text",
+  "text": "hmm"
+ }
 ]
