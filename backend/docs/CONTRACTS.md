@@ -42,7 +42,7 @@ Canonical field keys: `location, truck_no, net_weight_kg, gross_weight_kg, tare_
 ```json
 {"id":"A-1f3c9a2e","trip_id":"T3","message_id":"M11","type":"consignee_warning",
  "to_party_id":"P-MAHAJAN","to_phone":"+919000000023","language":"mr",
- "draft_text":"नमस्कार Mahajan Cold Storage, गाडी MH15JK9034 ...","amount_inr":null,
+ "draft_text":"नमस्कार Mahajan Cold Storage, गाडी MH15JK9034 ...","amount_inr":null,"value_inr":null,"proactive":false,"dedupe_key":null,
  "evidence":[{"message_id":"M11","kind":"voice_note","summary":"धुले के पास गणेश की गाड़ी का ब्रेक फेल...","media_path":"data/media/audio/M11.ogg"},
              {"message_id":"M11","kind":"computed","summary":"ETA 05 Dec 18:00 -> 06 Dec 18:00, 24h late, penalty exposure INR 500"}],
  "confidence":0.78,"gate_reasons":[],"status":"pending_approval","created_at":"2026-12-05T11:30:00+05:30"}
@@ -99,3 +99,18 @@ Rule: **every stage must return something valid even when its model call fails**
 - `data/seed/messages.json`: `Message[]` in time order (`media_path` relative to the repo root)
 - `data/seed/stub_outputs.json`: `{message_id: {transcript, transcript_en, language} | {ocr} | {text_en}}`, the "perfect model" stand-in
 - `data/labels/labels.json`: ground truth (schema in `EVAL.md`)
+
+
+## Phase 2 additions
+- `Action.value_inr` (INR at stake: detention amount, shortage kg x freight/kg, overdue balance), `Action.proactive`, `Action.dedupe_key` (`type:trip:day`).
+- New `ActionType`s: `silent_truck_check`, `morning_brief` (internal, to owner).
+- `GET /api/clock`, `POST /api/clock/reset`, `POST /api/tick?to=<ISO | +Nh | +Nd>` -> `{now, new_actions[]}` (idempotent).
+- `GET /api/money` -> `{total_inr, count, by_type}`; counts only human-approved actions (`sent`/`approved`/`edited`).
+
+
+## Phase 3 additions
+- `Message.source` = `simulator | whatsapp_live`.
+- `POST /api/actions/{id}/decision` body gains `correct_trip_id`; response gains `learned: ["phone"|"phrase+"|"phrase-"|"wording"]`.
+- `GET /api/actions/{id}/pack` -> `{action, trip, to, customer, slip_media, timeline, clause, calculation[], draft, reported_by, disclaimer}`.
+- `GET /api/product/whatsapp` -> `{number, join_text, configured, link}`; `GET /api/product/whatsapp/qr.svg`. Set `TWILIO_SANDBOX_JOIN_CODE` in `.env`.
+- DB table `corrections(kind phone|phrase|wording, key, body)`; `brain/learning.py`.
