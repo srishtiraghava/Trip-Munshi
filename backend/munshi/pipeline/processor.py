@@ -6,6 +6,7 @@ Each stage is wrapped so a failure degrades to an ask_human action instead of cr
 from __future__ import annotations
 
 import time
+from concurrent.futures import ThreadPoolExecutor
 
 from munshi.adapters import database as db
 from munshi import fixtures
@@ -34,11 +35,15 @@ def process(msg: Message) -> PipelineResult:
     text = " ".join(x for x in [msg.text, r.transcript.text if r.transcript else None,
                                 r.ocr.text if r.ocr else None] if x)
     text_en = r.transcript.text_en if r.transcript else fixtures.for_message(msg.id).get("text_en")
+    if not text_en and msg.text and not msg.text.isascii():
+        text_en = transcribe._safe_translate(msg.text)  # live/replay only; None offline
     # Original + English: Devanagari names (गणेश, जलगांव) and their English forms both get a chance to match.
     text_all = " ".join(x for x in [text, text_en] if x)
     input_conf = min([x.confidence for x in (r.transcript, r.ocr) if x] or [1.0])
 
-    # 2-3. understand
+    # 2-3. understand (rerank is independent of classification: run it concurrently, it only warms the cache)
+    pool = ThreadPoolExecutor(max_workers=1)
+    pool.submit(matcher.prefetch, text_all)
     r.classification = stage("classify", lambda: classify.classify(msg, text, text_en)) or \
         Classification(message_id=msg.id, msg_type="other", language="unknown", confidence=0.0)
     r.fields = stage("extract", lambda: extract.extract(msg, text_all, r.classification)) or \
@@ -47,6 +52,7 @@ def process(msg: Message) -> PipelineResult:
     # 4. match
     r.match = stage("match", lambda: matcher.match(msg, text_all, r.fields, r.classification)) or \
         MatchResult(message_id=msg.id, trip_id=None, confidence=0.0)
+    pool.shutdown(wait=False)
 
     # save before actions so _find_slip etc. can see earlier results consistently
     db.save_result(r)

@@ -36,7 +36,7 @@ def from_twilio(form: dict) -> Message:
     if n:
         media_path = _download_twilio_media(form["MediaUrl0"], sid, ctype)
     return Message(
-        id=sid, channel="whatsapp", sender_phone=phone,
+        id=sid, channel="whatsapp", source="whatsapp_live", sender_phone=phone,
         received_at=datetime.now(timezone.utc), kind=kind_for(ctype, form.get("Body")),
         text=form.get("Body") or None, media_path=media_path, media_content_type=ctype,
     )

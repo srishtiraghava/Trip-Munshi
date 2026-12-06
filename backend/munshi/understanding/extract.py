@@ -42,8 +42,12 @@ def _num(s: str) -> float:
 
 def regex_fields(text: str) -> dict[str, FieldValue]:
     f: dict[str, FieldValue] = {}
-    if m := TRUCK_RE.search(text or ""):
-        f["truck_no"] = FieldValue(value="".join(m.groups()).upper(), score=0.95, span=m.group(0))
+    trucks = list(dict.fromkeys("".join(m.groups()).upper() for m in TRUCK_RE.finditer(text or "")))
+    if trucks:
+        m = TRUCK_RE.search(text)
+        f["truck_no"] = FieldValue(value=trucks[0], score=0.95, span=m.group(0))
+        if len(trucks) > 1:  # two trucks in one message: matcher must not guess
+            f["extra_truck_no"] = FieldValue(value=",".join(trucks[1:]), score=0.95, span=None)
     for key, pat in [("gross_weight_kg", rf"gross[^\d]{{0,20}}{NUM}"), ("tare_weight_kg", rf"tare[^\d]{{0,20}}{NUM}"),
                      ("net_weight_kg", rf"net[^\d]{{0,20}}{NUM}"), ("slip_no", r"slip\s*(?:no\.?|#)\s*[:\-]?\s*(\w+)"),
                      ("amount_inr", rf"(?:rs\.?|₹|inr|amount|total)\s*[:\-]?\s*{NUM}")]:
@@ -52,7 +56,7 @@ def regex_fields(text: str) -> dict[str, FieldValue]:
             f[key] = FieldValue(value=v if key == "slip_no" else _num(v), score=0.9, span=m.group(0))
     if m := re.search(rf"{NUM}\s*(quintal|qtl|क्विंटल)", text or "", re.I):
         f["shortage_kg"] = FieldValue(value=_num(m.group(1)) * 100, score=0.85, span=m.group(0))
-    elif m := re.search(rf"{NUM}\s*(kg|किलो)\s*(short|kam|कम|कमी)", text or "", re.I):
+    elif m := re.search(rf"{NUM}\s*(kg|किलो|ਕਿੱਲੋ|ਕਿਲੋ)\s*(?:\S+\s+){{0,2}}?(short|kam|कम|कमी|ਘੱਟ|ਘਾਟ)", text or "", re.I):
         f["shortage_kg"] = FieldValue(value=_num(m.group(1)), score=0.85, span=m.group(0))
     for pat, issue in ISSUES:
         if re.search(pat, text or "", re.I):
