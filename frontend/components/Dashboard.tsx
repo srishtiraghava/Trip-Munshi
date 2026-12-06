@@ -4,11 +4,14 @@ import { useCallback, useEffect, useState } from "react";
 import { get, post } from "@/lib/api";
 import type {
   Action,
+  ClockState,
   DecisionKind,
   Health,
+  Money,
   Party,
   PipelineResult,
   Trip,
+  WhatsAppInfo,
 } from "@/lib/types";
 
 const CONFIDENCE_THRESHOLD = 0.75;
@@ -110,7 +113,10 @@ function FeedColumn({
         return (
           <div className={`card msg ${seen.has(message.id) ? "" : "flash"}`} key={message.id}>
             <div className="row">
-              <b>{who}</b>
+              <b>
+                {who}{" "}
+                {message.source === "whatsapp_live" && <span className="pill live">● LIVE WhatsApp</span>}
+              </b>
               <span className="mute">
                 {message.id} · {fmt(message.received_at)}
               </span>
@@ -158,10 +164,14 @@ function ActionCard({
   party,
   draft,
   busy,
+  why,
+  sendResults,
   onEdit,
   onDecide,
 }: {
   action: Action;
+  why?: PipelineResult;
+  sendResults: Record<string, string>;
   editable: boolean;
   party?: Party;
   draft: string;
@@ -169,16 +179,46 @@ function ActionCard({
   onEdit: (id: string, text: string) => void;
   onDecide: (action: Action, decision: DecisionKind) => void;
 }) {
+  const [showWhy, setShowWhy] = useState(false);
   return (
-    <div className="card action">
+    <div className={`card action ${action.proactive ? "proactive" : ""}`}>
       <div className="row">
-        <b>{action.type.replace(/_/g, " ")}</b>
+        <b>
+          {action.proactive && <span title="Proactive: raised by the clock, not by a message">⏰ </span>}
+          {action.type.replace(/_/g, " ")}
+        </b>
         {confPill(action.confidence, action.gate_reasons)}
       </div>
       <div className="mute">
         {action.trip_id ?? "no trip"} · to {party?.name ?? "—"} · {action.language}
         {action.amount_inr != null ? ` · ${money(action.amount_inr)}` : ""}
+        {action.value_inr != null ? ` · at stake ${money(action.value_inr)}` : ""}
       </div>
+      {["detention_invoice", "shortage_dispute", "payment_followup"].includes(action.type) && (
+        <a className="packlink" href={`/pack/${encodeURIComponent(action.id)}`} target="_blank" rel="noreferrer">
+          📄 Open evidence pack
+        </a>
+      )}
+      {why?.match && (
+        <>
+          <button className="ghost small" onClick={() => setShowWhy((v) => !v)}>
+            {showWhy ? "Hide" : "Why this trip?"}
+          </button>
+          {showWhy && (
+            <div className="cands">
+              {why.match.candidates.map((candidate) => (
+                <div key={candidate.trip_id}>
+                  <b>{candidate.trip_id}</b> {Math.round(candidate.score * 100)}%{" "}
+                  <span className="mute">{candidate.reasons.join("; ") || "no signal"}</span>
+                  <div className="bar">
+                    <i style={{ width: `${Math.round(candidate.score * 100)}%` }} />
+                  </div>
+                </div>
+              ))}
+            </div>
+          )}
+        </>
+      )}
       {action.gate_reasons.length > 0 && (
         <div className="reasons">⚠ {action.gate_reasons.join(" · ")}</div>
       )}
@@ -219,6 +259,11 @@ function ActionCard({
       ) : (
         <div className="mute">
           {action.status} — {action.draft_text.slice(0, 120)}
+          {action.status === "sent" && action.id in sendResults && (
+            <div className={sendResults[action.id].startsWith("SM") ? "ok-text" : "reasons"}>
+              {sendResults[action.id].startsWith("SM") ? "✓ Delivered via WhatsApp" : `Outbox: ${sendResults[action.id]}`}
+            </div>
+          )}
         </div>
       )}
     </div>
@@ -234,16 +279,24 @@ export default function Dashboard() {
   const [edits, setEdits] = useState<Record<string, string>>({});
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState<string | null>(null);
+  const [moneyTotal, setMoneyTotal] = useState<Money | null>(null);
+  const [clock, setClock] = useState<ClockState | null>(null);
+  const [wa, setWa] = useState<WhatsAppInfo | null>(null);
+  const [sendResults, setSendResults] = useState<Record<string, string>>({});
   const [seen, setSeen] = useState<ReadonlySet<string>>(() => new Set<string>());
 
   const refresh = useCallback(async () => {
     try {
-      const [status, tripList, results, actionList] = await Promise.all([
+      const [status, tripList, results, actionList, moneyNow, clockNow] = await Promise.all([
         get<Health>("/api/health"),
         get<Trip[]>("/api/trips"),
         get<PipelineResult[]>("/api/feed"),
         get<Action[]>("/api/actions"),
+        get<Money>("/api/money"),
+        get<ClockState>("/api/clock"),
       ]);
+      setMoneyTotal(moneyNow);
+      setClock(clockNow);
       setHealth(status);
       setTrips(tripList);
       setFeed(results);
@@ -262,6 +315,7 @@ export default function Dashboard() {
   useEffect(() => {
     void (async () => {
       try {
+        get<WhatsAppInfo>("/api/product/whatsapp").then(setWa).catch(() => undefined);
         const list = await get<Party[]>("/api/parties");
         setParties(Object.fromEntries(list.map((party) => [party.id, party])));
       } catch {
@@ -278,7 +332,12 @@ export default function Dashboard() {
     async (key: string, path: string, body: object = {}) => {
       setBusy(key);
       try {
-        await post(path, body);
+        const res = await post<{ action?: { id: string }; event?: { send_result: string | null } }>(path, body);
+        if (res?.action && res.event?.send_result) {
+          const { id } = res.action;
+          const sr = res.event.send_result;
+          setSendResults((cur) => ({ ...cur, [id]: sr }));
+        }
         await refresh();
       } catch (cause) {
         setError(cause instanceof Error ? cause.message : String(cause));
@@ -307,6 +366,7 @@ export default function Dashboard() {
     [edits, run],
   );
 
+  const byMessage = Object.fromEntries(feed.map((result) => [result.message.id, result]));
   const pending = actions
     .filter((action) => action.status === "pending_approval")
     .sort(
@@ -330,6 +390,20 @@ export default function Dashboard() {
           <span className="pill">
             {health ? `${health.mode} · send:${health.send_mode}` : "connecting…"}
           </span>
+          <span className="pill" title="Simulated clock">
+            🕒 {fmt(clock?.now)}
+            {clock?.simulated ? " (sim)" : ""}
+          </span>
+          {["+6h", "+1d", "+3d"].map((step) => (
+            <button
+              key={step}
+              className="ghost"
+              disabled={busy !== null}
+              onClick={() => void run(`tick${step}`, `/api/tick?to=${encodeURIComponent(step)}`)}
+            >
+              ⏰ {step}
+            </button>
+          ))}
           <button disabled={busy !== null} onClick={() => void run("next", "/api/simulate/next")}>
             ▶ Next message
           </button>
@@ -349,6 +423,11 @@ export default function Dashboard() {
           </button>
         </div>
       </header>
+      <div className="money" aria-live="polite">
+        <span className="mute">Money recovered / protected (approved only)</span>
+        <strong>{money(moneyTotal?.total_inr ?? 0)}</strong>
+        <span className="mute">{moneyTotal?.count ?? 0} approved actions</span>
+      </div>
       {error && (
         <div className="error">
           Backend unreachable: {error}. Start it from <code>backend/</code> with <code>make run</code>.
@@ -368,12 +447,25 @@ export default function Dashboard() {
               action={action}
               editable
               party={parties[action.to_party_id ?? ""]}
+              why={byMessage[action.message_id]}
+              sendResults={sendResults}
               draft={edits[action.id] ?? action.draft_text}
               busy={busy === `action:${action.id}`}
               onEdit={handleEdit}
               onDecide={handleDecide}
             />
           ))}
+          {wa && (
+            <details className="card wa">
+              <summary>📱 Judges: join the WhatsApp demo</summary>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/api/product/whatsapp/qr.svg" alt="QR code to join the WhatsApp sandbox" width={160} height={160} />
+              <div>
+                Send <code>{wa.join_text}</code> to <b>{wa.number}</b>
+              </div>
+              {!wa.configured && <div className="mute">Set TWILIO_SANDBOX_JOIN_CODE in backend/.env</div>}
+            </details>
+          )}
           <h3>Done</h3>
           {done.map((action) => (
             <ActionCard
@@ -382,6 +474,7 @@ export default function Dashboard() {
               editable={false}
               party={parties[action.to_party_id ?? ""]}
               draft={action.draft_text}
+              sendResults={sendResults}
               busy={false}
               onEdit={handleEdit}
               onDecide={handleDecide}

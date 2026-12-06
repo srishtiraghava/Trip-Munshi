@@ -22,3 +22,4 @@ frontend/.env*.local
 
 # Re-created automatically by `next dev` in Next 16; root CLAUDE.md is the single agent guide.
 frontend/AGENTS.md
+.pi/

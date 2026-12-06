@@ -1,6 +1,6 @@
 # Trip Munshi
 
-A digital clerk for small Indian truck operators. Drivers send Hindi/Marathi voice
+A digital clerk for small Indian truck operators. Drivers send Hindi/Punjabi voice
 notes and slip photos on WhatsApp. Trip Munshi transcribes and reads them, **matches
 each one to the right trip without a trip ID**, applies the customer's contract,
 and drafts the right action (delay warning, detention invoice, shortage dispute,
@@ -10,6 +10,10 @@ payment follow-up) with a **confidence score**. A human approves every send.
 WhatsApp (Twilio) ─┐                  SIE: Whisper · GLM-OCR · MADLAD · GLiClass · GLiNER · Qwen3-Reranker · Granite Guardian
 Simulator replay ──┴─► intake ─► transcribe/OCR ─► classify ─► extract ─► match trip ─► contract engine ─► draft (Claude) ─► gate ─► approval queue ─► send
 ```
+
+![Architecture](docs/img/architecture.svg)
+
+Source: [`docs/img/architecture.svg`](docs/img/architecture.svg) (PNG alongside). Offline demo: `MUNSHI_MODE=replay` reads the committed `backend/data/cache/`.
 
 ## Repository layout
 
@@ -66,7 +70,7 @@ messages through the pipeline, then use the dashboard's **Next message** /
 |---|---|---|
 | Speech-to-text | `openai/whisper-large-v3-turbo` | Voice notes are the main input |
 | OCR | `zai-org/GLM-OCR` | Weighbridge slips, diesel/toll receipts |
-| Translation | `google/madlad400-3b-mt` | Hindi/Marathi → English for the classifiers |
+| Translation | `google/madlad400-3b-mt` | Hindi/Punjabi → English for the classifiers |
 | Zero-shot classification | `knowledgator/gliclass-instruct-large-v1.0` | Message type, with scores used by the gate |
 | Zero-shot NER | `urchade/gliner_multi-v2.1` | Places, issues, parties, amounts, with per-field scores |
 | Rerank | `Qwen/Qwen3-Reranker-0.6B` | Message vs. "trip cards" for matching without an ID |
